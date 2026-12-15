@@ -1,12 +1,12 @@
 ---
-title: "10 Things 🥥 You Should Never Put on Your Face ..."
+title: "10 Things You Should Never Put on Your Face ..."
 description: "Glycolic Acid; Soap; Lemon or Lime; Coconut Oil; DIY Exfoliating Masks"
 url: "https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face-2/"
 category: "skincare"
 last_updated: "2026-12-15"
 ---
 
-# 10 Things 🥥 You Should Never Put on Your Face ...
+# 10 Things You Should Never Put on Your Face ...
 
 Thanks to the internet and its unpoliced nature, there is a hell of a lot of ridiculous false information and fake news floating around about pretty much any topic you can think of! One of the biggest areas of false facts online is definitely the health and beauty industry, with so many DIY solutions to skin issues that stand to do more damage to you than good! It’s always best to stick to trusted authorities when it comes to skincare, in particular. Don’t make the mistake of believing old wives tales and untested trends. Here are ten **things you should never put on your face**.
 

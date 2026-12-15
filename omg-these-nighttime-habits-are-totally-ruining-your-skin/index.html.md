@@ -1,12 +1,12 @@
 ---
-title: "OMG : Nighttime Habits That You Didn't Know 🤔 Are Ruining Your Skin ..."
+title: "OMG : Nighttime Habits That You Didn't Know Are Ruining Your Skin ..."
 description: "Turning up the Heater is Terrible for Your Skin; Never Talk on the Phone in Bed; Quit Staying up so Late; No More Cocktails before You Hit the Sack"
 url: "https://skincare.allwomenstalk.com/omg-these-nighttime-habits-are-totally-ruining-your-skin/"
 category: "skincare"
 last_updated: "2026-12-15"
 ---
 
-# OMG : Nighttime Habits That You Didn't Know 🤔 Are Ruining Your Skin ...
+# OMG : Nighttime Habits That You Didn't Know Are Ruining Your Skin ...
 
 Who knew that you could be doing terrible things to your skin while you sleep? I don’t want to think that while I’m supposed to be relaxing and refreshing for the next day that my skin is actually suffering, and I bet you feel the same way. The best way to be sure you’re doing the best for your skin all the time is to understand what you’re doing wrong. So, here I am setting an example for you of what not to do at night so that you can wake up with the best skin ever, each and every day.
 

@@ -1,12 +1,12 @@
 ---
-title: "What to 🤔 do after Popping a Zit so Your Skin Doesn't Get Worse ..."
+title: "What to do after Popping a Zit so Your Skin Doesn't Get Worse ..."
 description: "Place a Warm Cloth on the Area; Swipe the Blemish with a Cleanser; Apply Something with Salicyclic Acid to the Spot"
 url: "https://skincare.allwomenstalk.com/what-should-you-do-after-pimple-popping/"
 category: "skincare"
 last_updated: "2026-12-15"
 ---
 
-# What to 🤔 do after Popping a Zit so Your Skin Doesn't Get Worse ...
+# What to do after Popping a Zit so Your Skin Doesn't Get Worse ...
 
 Most skincare experts strongly discourage popping your pimples because you run the risk of a worse breakout or an infection. However, I still pop mine from time to time and I bet I’m not the only one. If you’re going to pop those zits, make sure you are doing it as safely as possible so that you can get rid of the blemish without making things worse. Here’s a guide to what you need to do after popping that pimple. Good luck!
 

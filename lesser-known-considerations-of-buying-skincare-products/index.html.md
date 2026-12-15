@@ -1,5 +1,5 @@
 ---
-title: "Lesser-Known Considerations 🤔 when Purchasing Skincare Products ..."
+title: "Lesser-Known Considerations when Purchasing Skincare Products ..."
 description: "Packaging; Inclusion of Fragrance; PH Level"
 url: "https://skincare.allwomenstalk.com/lesser-known-considerations-of-buying-skincare-products/"
 category: "skincare"

@@ -1,5 +1,5 @@
 ---
-title: "Super-Effective Natural Remedies to Banish Blackheads Instantly ⏱ ..."
+title: "Super-Effective Natural Remedies to Banish Blackheads Instantly ..."
 description: "Mix up Some Cinnamon and Lemon Juice; Oatmeal Combined with Rose Water is Easy and Fast; Combine Turmeric and Mint and Get Ready for a Clear up"
 url: "https://skincare.allwomenstalk.com/natural-remedies-for-banishing-blackheads/"
 category: "skincare"

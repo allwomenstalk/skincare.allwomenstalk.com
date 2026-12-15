@@ -1,5 +1,5 @@
 ---
-title: "Remarkable anti-Aging Tips for Women Who Want Gorgeous Skin Forever ⌛️ ..."
+title: "Remarkable anti-Aging Tips for Women Who Want Gorgeous Skin Forever ..."
 description: "Eat Lots of Fruits and Veggies in All Colors of the Rainbow; Wear Sunscreen Every Single Day – and Reapply It Often"
 url: "https://skincare.allwomenstalk.com/this-is-how-any-girl-can-anti-age-her-skin/"
 category: "skincare"

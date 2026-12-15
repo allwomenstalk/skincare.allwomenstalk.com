@@ -1,12 +1,12 @@
 ---
-title: "Do You 🤔 Wash Your Sunglasses ?"
+title: "Do You Wash Your Sunglasses ?"
 description: "Wet the Glasses under Running Tepid Water; Dab a Drop of Washing up Liquid (dishwashing Soap) onto Each Lens"
 url: "https://skincare.allwomenstalk.com/do-you-wash-your-sunglasses/"
 category: "skincare"
 last_updated: "2026-12-15"
 ---
 
-# Do You 🤔 Wash Your Sunglasses ?
+# Do You Wash Your Sunglasses ?
 
 We are all really good at washing our own bodies and our own clothing? But have you ever taken a second to think about how often and how effectively you actually wash your various accessories? In particular, I’m talking about something like sunglasses. They aren’t something that you have to wear all year round, which make them an easy thing to have on for a few months and throw in a drawer without any care and attention. Here are the reasons **why you should wash your sunglasses**, and how to wash them!
 

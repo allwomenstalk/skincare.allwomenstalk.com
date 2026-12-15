@@ -1,12 +1,12 @@
 ---
-title: "DIY 🥄 Whipped Coconut 🥥 Oil Body Butter for Soft Skin 🤗 ..."
+title: "DIY Whipped Coconut Oil Body Butter for Soft Skin ..."
 description: "Easy; Luxurious; DIY; Pleasing"
 url: "https://skincare.allwomenstalk.com/diy-whipped-coconut-oil-body-butter-for-soft-skin/"
 category: "skincare"
 last_updated: "2026-12-15"
 ---
 
-# DIY 🥄 Whipped Coconut 🥥 Oil Body Butter for Soft Skin 🤗 ...
+# DIY Whipped Coconut Oil Body Butter for Soft Skin ...
 
 An easy and luxurious DIY, sure to please any woman!
 
