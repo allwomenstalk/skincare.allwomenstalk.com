@@ -3,7 +3,7 @@ title: "4 Luxurious Gifts from Sulwhasoo’s 2025 Holiday Collection to Indulge 
 description: "Cult Classics Set – $190 (Retail Value: $249); Concentrated Ginseng Rejuvenating Eye Cream Set – $123 (Retail Value: $158)"
 url: "https://skincare.allwomenstalk.com/luxurious-gifts-sulwhasoo-2025-holiday-collection/"
 category: "gifts"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 4 Luxurious Gifts from Sulwhasoo’s 2025 Holiday Collection to Indulge in …

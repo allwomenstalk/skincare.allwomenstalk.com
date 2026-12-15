@@ -3,7 +3,7 @@ title: "3 Must-Have Augustinus Bader Serums That Will Nourish Your Skin This Win
 description: "The Vitamin C Serum - For the Glow-Seekers; The Elixir - For Those Who Crave Renewal and Lift; The Retinol Serum - For the Texture-Refiners and Line-Reducers"
 url: "https://skincare.allwomenstalk.com/augustinus-bader-serums-nourish-skin-winter/"
 category: "skincare"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 3 Must\-Have Augustinus Bader Serums That Will Nourish Your Skin This Winter …
