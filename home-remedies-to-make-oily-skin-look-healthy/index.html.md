@@ -44,14 +44,14 @@ The next time you are frustrated by your oily skin, don’t stand and stare at t
 
 - [Prevent Breakouts with These Awesome Tips ...](https://skincare.allwomenstalk.com/prevent-breakouts-with-these-awesome-tips/)
 - [worst scars](https://skincare.allwomenstalk.com/this-is-how-people-get-rid-of-the-worst-scars/)
-- [7 Steps That Will Make Backne a Thing of the past ...](https://skincare.allwomenstalk.com/steps-that-will-make-backne-a-thing-of-the-past/)
 - [7 Ways to Get Rid of Shiny Skin ...](https://skincare.allwomenstalk.com/ways-to-get-rid-of-shiny-skin/)
+- [The Trick to Using Tinted Moisturizer for a Natura...](https://skincare.allwomenstalk.com/the-trick-to-using-tinted-moisturizer-for-a-natural-summer-glow/)
 - [Is Your Skin at Its Healthiest? Here's How to Tell...](https://skincare.allwomenstalk.com/is-your-skin-at-its-healthiest-heres-how-to-tell/)
 - [How to Stop Stress from Affecting Your Skin ...](https://skincare.allwomenstalk.com/how-to-stop-stress-from-affecting-your-skin/)
-- [The Trick to Using Tinted Moisturizer for a Natura...](https://skincare.allwomenstalk.com/the-trick-to-using-tinted-moisturizer-for-a-natural-summer-glow/)
+- [7 Steps That Will Make Backne a Thing of the past ...](https://skincare.allwomenstalk.com/steps-that-will-make-backne-a-thing-of-the-past/)
+- [How Can Green Tea Strengthen Your Skin ...](https://skincare.allwomenstalk.com/how-can-green-tea-strengthen-your-skin/)
 - [Here's How the Environment Takes a Toll on Your Be...](https://beauty.allwomenstalk.com/heres-how-the-environment-takes-a-toll-on-your-beauty-and-how-you-can-prevent-or-undo-the-damage/)
 - [Sun Goddesses Share Their Best SPF Tips with You ....](https://skincare.allwomenstalk.com/sun-goddesses-share-their-best-spf-tips-with-you/)
-- [How Can Green Tea Strengthen Your Skin ...](https://skincare.allwomenstalk.com/how-can-green-tea-strengthen-your-skin/)
 - [7 Tips to Combat Oily Skin ...](https://skincare.allwomenstalk.com/7-tips-to-combat-oily-skin/)
 - [7 Effective Home Remedies for Acne ...](https://allwomenstalk.com/effective-home-remedies-for-acne/)
 

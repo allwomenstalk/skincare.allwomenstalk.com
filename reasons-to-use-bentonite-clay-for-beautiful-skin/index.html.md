@@ -44,15 +44,15 @@ When I started using bentonite clay this past winter as a facial mask I was plea
 
 ## Related Posts
 
+- [burt's bees sunburn treatment](https://skincare.allwomenstalk.com/amazing-after-care-lotions-to-treat-sunburn-this-summer/)
 - [paris riche stylo smoky paradise enchanted](https://makeup.allwomenstalk.com/perfect-powders-for-a-shine-free-face/)
 - [expensive serum for face](https://skincare.allwomenstalk.com/expensive-face-serums-treatments-that-are-totally-worth-it/)
-- [carla facciolo soap](https://skincare.allwomenstalk.com/great-online-stores-that-sell-handmade-soap/)
-- [burt's bees sunburn treatment](https://skincare.allwomenstalk.com/amazing-after-care-lotions-to-treat-sunburn-this-summer/)
+- [best cooling body lotion](https://skincare.allwomenstalk.com/cooling-beauty-products-thatll-keep-you-cool-and-calm/)
+- [natural skin exfoliants](https://skincare.allwomenstalk.com/kinds-of-natural-exfoliants-for-your-skin/)
+- [bath salts luxury](https://beauty.allwomenstalk.com/luxurious-bath-salts-on-etsy-that-will-have-your-body-thank-you/)
 - [natural skin care ingredients](https://skincare.allwomenstalk.com/natural-skincare-ingredients-youll-love/)
 - [best bb cream for asian skin](https://makeup.allwomenstalk.com/brilliant-korean-bb-creams-for-glowing-summer-skin/)
-- [natural skin exfoliants](https://skincare.allwomenstalk.com/kinds-of-natural-exfoliants-for-your-skin/)
-- [best cooling body lotion](https://skincare.allwomenstalk.com/cooling-beauty-products-thatll-keep-you-cool-and-calm/)
-- [bath salts luxury](https://beauty.allwomenstalk.com/luxurious-bath-salts-on-etsy-that-will-have-your-body-thank-you/)
+- [carla facciolo soap](https://skincare.allwomenstalk.com/great-online-stores-that-sell-handmade-soap/)
 - [shea butter vitamins](https://skincare.allwomenstalk.com/reasons-to-use-shea-butter-for-your-skin/)
 - [10 Tips for a Lifetime of Beautiful Skin ...](https://skincare.allwomenstalk.com/tips-for-a-lifetime-of-beautiful-skin/)
 - [8 Things That Are Good for Your Skin ...](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)

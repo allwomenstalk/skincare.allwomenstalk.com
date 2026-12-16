@@ -68,16 +68,16 @@ I am definitely gonna try some of these products! Which product do you think you
 
 ## Related Posts
 
-- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
-- [chola makeup](https://makeup.allwomenstalk.com/the-history-of-cosmetics/)
-- [fun makeup products](https://makeup.allwomenstalk.com/best-natural-makeup-products/)
 - [sephora volcanic sand scrub](https://skincare.allwomenstalk.com/best-skincare-products-at-sephora/)
+- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
+- [fun makeup products](https://makeup.allwomenstalk.com/best-natural-makeup-products/)
 - [best affordable highlighters](https://makeup.allwomenstalk.com/affordable-highlighters-under-30/)
 - [dessert palette](https://makeup.allwomenstalk.com/dessert-inspired-eyeshadow-palettes/)
-- [kylie jenner funny picture](https://makeup.allwomenstalk.com/facts-about-kylie-jenners-cosmetic-business/)
-- [color riche stylo smoky timeless spark](https://beauty.allwomenstalk.com/best-budget-beauty-brands/)
+- [chola makeup](https://makeup.allwomenstalk.com/the-history-of-cosmetics/)
 - [most pigmented highlighter](https://makeup.allwomenstalk.com/worlds-most-blinding-highlighters/)
+- [color riche stylo smoky timeless spark](https://beauty.allwomenstalk.com/best-budget-beauty-brands/)
 - [best dollar tree makeup](https://makeup.allwomenstalk.com/1-makeup-products-at-dollar-tree/)
+- [kylie jenner funny picture](https://makeup.allwomenstalk.com/facts-about-kylie-jenners-cosmetic-business/)
 - [7 Cult-Classic Beauty Products ...](https://allwomenstalk.com/7-cult-classic-beauty-products/)
 - [8 Cult Beauty Products Every Girl Must Own ...](https://beauty.allwomenstalk.com/cult-beauty-products-every-girl-must-own/)
 

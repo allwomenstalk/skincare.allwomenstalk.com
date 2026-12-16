@@ -44,16 +44,16 @@ Do you give your hands enough TLC?
 
 ## Related Posts
 
-- [manicure tools](https://nails.allwomenstalk.com/dont-give-yourself-a-manicure-without-these-tools/)
-- [funny bunny bubble bath](https://nails.allwomenstalk.com/keep-your-cuticles-clean-with-these-nail-products/)
-- [dip nail shape](https://nails.allwomenstalk.com/what-does-your-nail-shape-say-about-you/)
+- [what does nails tell about your health](https://nails.allwomenstalk.com/things-your-fingernails-can-tell-you-about-your-health/)
+- [how to open nail polish that won't open](https://nails.allwomenstalk.com/signs-its-time-to-throw-out-your-nail-polish/)
 - [marbling nail polish](https://nails.allwomenstalk.com/tutorials-thatll-teach-you-how-to-make-marble-nail-art/)
+- [funny bunny bubble bath](https://nails.allwomenstalk.com/keep-your-cuticles-clean-with-these-nail-products/)
 - [ingredients nail polish](https://nails.allwomenstalk.com/you-never-want-these-ingredients-in-your-nail-polish/)
-- [dark nail cuticles](https://skincare.allwomenstalk.com/these-things-are-damaging-your-cuticles/)
 - [how to take off glitter nail polish](https://nails.allwomenstalk.com/how-to-remove-pesky-glitter-polish/)
 - [keep nails strong](https://nails.allwomenstalk.com/easy-ways-to-keep-your-nails-healthy/)
-- [how to open nail polish that won't open](https://nails.allwomenstalk.com/signs-its-time-to-throw-out-your-nail-polish/)
-- [what does nails tell about your health](https://nails.allwomenstalk.com/things-your-fingernails-can-tell-you-about-your-health/)
+- [dark nail cuticles](https://skincare.allwomenstalk.com/these-things-are-damaging-your-cuticles/)
+- [manicure tools](https://nails.allwomenstalk.com/dont-give-yourself-a-manicure-without-these-tools/)
+- [dip nail shape](https://nails.allwomenstalk.com/what-does-your-nail-shape-say-about-you/)
 - [7 Summer Beauty Tips ...](https://makeup.allwomenstalk.com/summer-beauty-tips-2/)
 - [Hand Care Tips and Recipes ...](https://allwomenstalk.com/hand-care-tips-and-recipes/)
 

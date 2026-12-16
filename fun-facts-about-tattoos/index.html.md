@@ -44,16 +44,16 @@ Top Image Source: [jamiey.com](https://jamiey.com/badass-bubble-gum-bride-tattoo
 
 ## Related Posts
 
+- [important dates in the united states](https://lifestyle.allwomenstalk.com/key-dates-in-history-every-american-should-know-part-to/)
 - [what is the flattest continent](https://travel.allwomenstalk.com/geographical-facts-of-australia/)
 - [about the uk](https://travel.allwomenstalk.com/geographical-facts-about-the-uk/)
-- [important dates in the united states](https://lifestyle.allwomenstalk.com/key-dates-in-history-every-american-should-know-part-to/)
 - [grace kelly facts](https://movies.allwomenstalk.com/interesting-facts-about-grace-kelly/)
-- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
-- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
-- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
-- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
-- [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
 - [american indian custom](https://travel.allwomenstalk.com/fascinating-native-american-customs/)
+- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
+- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
+- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
+- [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
+- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
 - [7 Weird Pregnancy Facts ...](https://parenting.allwomenstalk.com/7-weird-pregnancy-facts/)
 - [7 Pregnancy Facts You Should Know ...](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
 

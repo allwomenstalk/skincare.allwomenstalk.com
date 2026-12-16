@@ -46,16 +46,16 @@ Caring for your skin is an important part of your beauty routine, so make sure y
 
 ## Related Posts
 
-- [in which food is zinc found](https://food.allwomenstalk.com/fabulous-sources-of-vitamins-and-minerals-to-keep-your-skin-in-great-shape/)
-- [neostrata toning solution level 2](https://skincare.allwomenstalk.com/possible-reasons-for-adult-acne-and-how-to-treat-it/)
-- [suzy shuster instagram](https://skincare.allwomenstalk.com/dietary-solutions-to-reduce-acne-in-just-two-weeks/)
 - [dry climate skin care](https://skincare.allwomenstalk.com/lifestyle-and-skin-care-tips-for-dry-climates/)
-- [cortisone cream razor bumps](https://skincare.allwomenstalk.com/honest-to-goodness-tips-on-preventing-and-treating-bikini-bumps/)
-- [sunglasses causing acne](https://skincare.allwomenstalk.com/common-ways-you-could-be-making-acne-worse/)
-- [peanuts acne](https://food.allwomenstalk.com/seemingly-healthy-foods-that-can-cause-acne-and-bad-skin/)
 - [perfect skin close up](https://food.allwomenstalk.com/ingredients-in-your-pantry-that-can-give-you-clear-skin/)
 - [best moisturiser for swimmers](https://skincare.allwomenstalk.com/fabulous-skin-and-hair-care-tips-for-swimmers/)
+- [peanuts acne](https://food.allwomenstalk.com/seemingly-healthy-foods-that-can-cause-acne-and-bad-skin/)
+- [cortisone cream razor bumps](https://skincare.allwomenstalk.com/honest-to-goodness-tips-on-preventing-and-treating-bikini-bumps/)
+- [in which food is zinc found](https://food.allwomenstalk.com/fabulous-sources-of-vitamins-and-minerals-to-keep-your-skin-in-great-shape/)
+- [suzy shuster instagram](https://skincare.allwomenstalk.com/dietary-solutions-to-reduce-acne-in-just-two-weeks/)
+- [sunglasses causing acne](https://skincare.allwomenstalk.com/common-ways-you-could-be-making-acne-worse/)
 - [can cocoa powder cause acne](https://food.allwomenstalk.com/foods-that-naturally-prevent-and-treat-acne/)
+- [neostrata toning solution level 2](https://skincare.allwomenstalk.com/possible-reasons-for-adult-acne-and-how-to-treat-it/)
 - [8 Beach Skincare Tips ...](https://skincare.allwomenstalk.com/beach-skincare-tips/)
 - [7 Acne Myths You Should Know ...](https://skincare.allwomenstalk.com/acne-myths-you-should-know/)
 

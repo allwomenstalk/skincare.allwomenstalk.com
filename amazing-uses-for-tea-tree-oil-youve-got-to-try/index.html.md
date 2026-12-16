@@ -58,16 +58,16 @@ With tea tree oil you can recreate so many products you use on a regular basis f
 
 ## Related Posts
 
-- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
-- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
-- [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
-- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
-- [dark circles food](https://skincare.allwomenstalk.com/natural-ways-to-reduce-under-eye-circles/)
-- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
 - [gram lentil soup recipe to delay periods](https://health.allwomenstalk.com/ways-to-delay-your-period-that-are-worth-trying/)
-- [ways to eat honey](https://diy.allwomenstalk.com/ways-to-use-honey-other-than-eating-it/)
-- [7 Ways to Use Foods to Treat Parasites and Yeast i...](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
+- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
 - [honeymoon cysitis](https://wedding.allwomenstalk.com/tips-to-help-you-prevent-getting-honeymoon-cystitis-on-your-honeymoon/)
+- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
+- [dark circles food](https://skincare.allwomenstalk.com/natural-ways-to-reduce-under-eye-circles/)
+- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
+- [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
+- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
+- [7 Ways to Use Foods to Treat Parasites and Yeast i...](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
+- [ways to eat honey](https://diy.allwomenstalk.com/ways-to-use-honey-other-than-eating-it/)
 - [7 Ways I Love to Try Essential Oils ...](https://allwomenstalk.com/7-ways-i-love-to-try-essential-oils/)
 - [7 Unique Uses for Toothpaste ...](https://allwomenstalk.com/7-unique-uses-for-toothpaste/)
 

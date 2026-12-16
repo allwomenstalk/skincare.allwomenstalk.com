@@ -42,15 +42,15 @@ Our mouths go through a lot day to day. Face it. We use them. It's no wonder the
 
 ## Related Posts
 
-- [pucker lip balm](https://beauty.allwomenstalk.com/pucker-up-easy-lip-balm-recipes-to-make-at-home/)
-- [ruby lips meaning](https://makeup.allwomenstalk.com/all-you-need-to-know-to-rock-a-bold-lip-easy-steps/)
-- [what brand of lipstick stays on all day](https://makeup.allwomenstalk.com/lipstick-that-actually-lasts-the-best-brands-thatll-stay-on-all-day/)
-- [light pink lips](https://makeup.allwomenstalk.com/makeup-trend-pale-pink-lips-inspos-you-must-try-for-yourself/)
-- [softlips cube lip balm](https://beauty.allwomenstalk.com/lip-balms-to-keep-your-lips-soft-and-kissable/)
 - [is the kylie jenner challenge safe](https://beauty.allwomenstalk.com/the-anti-kyliejennerchallenge-here-is-all-you-need-to-know-to-have-healthy-sexy-lips/)
 - [how to find the right lipstick color](https://makeup.allwomenstalk.com/the-perfect-pout-lip-infographics-you-have-to-see/)
+- [softlips cube lip balm](https://beauty.allwomenstalk.com/lip-balms-to-keep-your-lips-soft-and-kissable/)
 - [dare riche lipstick](https://makeup.allwomenstalk.com/wear-if-you-dare-matte-lipstick-shades-we-love/)
+- [ruby lips meaning](https://makeup.allwomenstalk.com/all-you-need-to-know-to-rock-a-bold-lip-easy-steps/)
+- [light pink lips](https://makeup.allwomenstalk.com/makeup-trend-pale-pink-lips-inspos-you-must-try-for-yourself/)
+- [what brand of lipstick stays on all day](https://makeup.allwomenstalk.com/lipstick-that-actually-lasts-the-best-brands-thatll-stay-on-all-day/)
 - [is it rude to put lipstick on at the table](https://makeup.allwomenstalk.com/rules-of-lipstick-for-irresistibly-kissable-lips/)
+- [pucker lip balm](https://beauty.allwomenstalk.com/pucker-up-easy-lip-balm-recipes-to-make-at-home/)
 - [kiss kiss bee glow](https://makeup.allwomenstalk.com/best-tasting-lip-products-to-make-your-man-love-kissing-you/)
 - [7 Tips for a Great Lip Stain ...](https://makeup.allwomenstalk.com/tips-for-a-great-lip-stain/)
 - [7 Charmingly Useful Tips on How to Choose a Lipsti...](https://makeup.allwomenstalk.com/charmingly-useful-tips-on-how-to-choose-a-lipstick/)

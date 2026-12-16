@@ -74,16 +74,16 @@ I actually think that making homemade exfoliators is so much fun and can be grea
 
 ## Related Posts
 
-- [dermalogica tinted moisturizer](https://beauty.allwomenstalk.com/great-tinted-moisturisers/)
-- [teas that are good for your skin](https://skincare.allwomenstalk.com/terrific-teas-your-skin-will-love/)
-- [usage of vaseline](https://skincare.allwomenstalk.com/great-uses-for-vaseline/)
-- [fabulous foundations](https://makeup.allwomenstalk.com/fabulous-foundations-for-dry-skin/)
-- [most expensive skincare product ever](https://skincare.allwomenstalk.com/most-expensive-skin-care-products-on-the-market/)
 - [dangers of cosmetic ingredients](https://makeup.allwomenstalk.com/dangerous-cosmetic-ingredients-to-avoid/)
-- [homemade facials](https://skincare.allwomenstalk.com/skin-stimulating-diy-facials-to-try/)
 - [natural skincare for all skin types](https://skincare.allwomenstalk.com/natural-skincare-treatments-for-all-skin-types/)
+- [fabulous foundations](https://makeup.allwomenstalk.com/fabulous-foundations-for-dry-skin/)
+- [dermalogica tinted moisturizer](https://beauty.allwomenstalk.com/great-tinted-moisturisers/)
 - [clinique for kids](https://makeup.allwomenstalk.com/clinique-products-that-work-wonders/)
+- [most expensive skincare product ever](https://skincare.allwomenstalk.com/most-expensive-skin-care-products-on-the-market/)
+- [homemade facials](https://skincare.allwomenstalk.com/skin-stimulating-diy-facials-to-try/)
+- [teas that are good for your skin](https://skincare.allwomenstalk.com/terrific-teas-your-skin-will-love/)
 - [best tinted moisturiser for older skin uk](https://makeup.allwomenstalk.com/super-benefits-of-tinted-moisturizers/)
+- [usage of vaseline](https://skincare.allwomenstalk.com/great-uses-for-vaseline/)
 - [7 Great Exfoliants for Every Skin Type ...](https://skincare.allwomenstalk.com/7-great-exfoliants-for-every-skin-type/)
 - [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
 

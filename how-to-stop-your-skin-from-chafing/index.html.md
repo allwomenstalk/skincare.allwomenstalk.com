@@ -42,15 +42,15 @@ Where do you chafe the most? What’s your go-to solution for stopping it?
 
 ## Related Posts
 
-- [best full coverage foundation for acne scars](https://makeup.allwomenstalk.com/this-is-the-best-foundation-routine-to-cover-up-acne-and-scars/)
 - [girls with clear skin](https://skincare.allwomenstalk.com/hacks-for-to-get-clear-skin-for-girls-struggling-with-acne/)
+- [kale benefits for skin](https://skincare.allwomenstalk.com/how-can-you-use-kale-to-make-your-skin-more-beautiful/)
 - [what to do with pimples that hurt](https://skincare.allwomenstalk.com/how-to-deal-with-a-pimple-that-hurts-like-hell/)
 - [girls with clear skin](https://skincare.allwomenstalk.com/dietary-changes-thatll-clear-your-acne-right-up/)
-- [shiny look makeup](https://makeup.allwomenstalk.com/ways-to-reduce-shiny-skin-all-day-long/)
-- [how to get flawless skin](https://skincare.allwomenstalk.com/how-to-get-flawless-skin-on-a-college-girls-budget/)
-- [kale benefits for skin](https://skincare.allwomenstalk.com/how-can-you-use-kale-to-make-your-skin-more-beautiful/)
-- [cover stretch marks with makeup](https://skincare.allwomenstalk.com/ways-to-mask-your-stretch-marks-or-get-rid-of-them-altogether/)
+- [best full coverage foundation for acne scars](https://makeup.allwomenstalk.com/this-is-the-best-foundation-routine-to-cover-up-acne-and-scars/)
 - [chamomile tea bags on eyes](https://skincare.allwomenstalk.com/treat-your-fine-lines-and-crows-feet-with-these-anti-wrinkle-eye-masks/)
+- [how to get flawless skin](https://skincare.allwomenstalk.com/how-to-get-flawless-skin-on-a-college-girls-budget/)
+- [shiny look makeup](https://makeup.allwomenstalk.com/ways-to-reduce-shiny-skin-all-day-long/)
+- [cover stretch marks with makeup](https://skincare.allwomenstalk.com/ways-to-mask-your-stretch-marks-or-get-rid-of-them-altogether/)
 - [ways to brighten skin](https://skincare.allwomenstalk.com/how-to-brighten-your-skin-in-two-weeks-flat/)
 - [7 Tips on Preventing Dry Skin ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
 - [7 Tips on Preventing Razor Bumps ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-razor-bumps/)

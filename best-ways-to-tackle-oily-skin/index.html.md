@@ -56,16 +56,16 @@ What are some ways that you combat your oily skin? Any suggestions for me?
 
 ## Related Posts
 
-- [The Nitty Gritty on Wrinkles All Women Should Know...](https://skincare.allwomenstalk.com/what-every-woman-should-know-about-wrinkles/)
-- [glowing brown skin](https://skincare.allwomenstalk.com/tips-to-shrink-pores/)
 - [food that's bad for your skin](https://skincare.allwomenstalk.com/foods-that-are-good-for-your-skin/)
-- [how to have perfect skin](https://skincare.allwomenstalk.com/simple-tips-for-perfect-skin/)
+- [The Nitty Gritty on Wrinkles All Women Should Know...](https://skincare.allwomenstalk.com/what-every-woman-should-know-about-wrinkles/)
+- [nutrients needed for skin](https://beauty.allwomenstalk.com/the-most-important-nutrients-for-healthy-skin/)
 - [edith aiko](https://skincare.allwomenstalk.com/ways-to-deal-with-sensitive-skin/)
 - [wrinkled things](https://skincare.allwomenstalk.com/things-you-should-know-about-wrinkles/)
-- [homemade skin treatment](https://skincare.allwomenstalk.com/easy-diy-treatments-for-glowing-skin/)
 - [Brilliant Tips to Give You Gorgeous Skin ...](https://skincare.allwomenstalk.com/tips-for-gorgeous-skin/)
+- [glowing brown skin](https://skincare.allwomenstalk.com/tips-to-shrink-pores/)
+- [homemade skin treatment](https://skincare.allwomenstalk.com/easy-diy-treatments-for-glowing-skin/)
 - [steps to getting clear skin](https://skincare.allwomenstalk.com/simple-steps-to-clearer-skin/)
-- [nutrients needed for skin](https://beauty.allwomenstalk.com/the-most-important-nutrients-for-healthy-skin/)
+- [how to have perfect skin](https://skincare.allwomenstalk.com/simple-tips-for-perfect-skin/)
 - [Top Tips for Teens to Keep Their Skin Clean ...](https://teen.allwomenstalk.com/tips-for-teens-keeping-clean-skin/)
 - [Here is How to Transform Your Oily Skin into the D...](https://makeup.allwomenstalk.com/here-is-how-to-transform-your-oily-skin-into-the-dewy-glowy-type-of-skin-everyone-wants/)
 
