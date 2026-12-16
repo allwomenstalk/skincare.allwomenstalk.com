@@ -3,7 +3,7 @@ title: "La Roche-Posay’s Serum Wardrobe - The French Girl Approach to Anti-Agi
 description: "The Hydrator: Hyalu B5 Pure Hyaluronic Acid Serum; The Dark Spot Corrector: Mela B3 Dark Spot Serum with Melasyl™ + Niacinamide"
 url: "https://skincare.allwomenstalk.com/la-roche-posay-serums-french-pharmacy-must-haves/"
 category: "skincare"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # La Roche\-Posay’s Serum Wardrobe \- The French Girl Approach to Anti\-Aging …
