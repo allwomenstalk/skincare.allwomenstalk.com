@@ -3,7 +3,7 @@ title: "Sulwhasoo's Memorial Day Beauty Edit - 7 Korean Skincare Icons Worth Sto
 description: "Why Sulwhasoo Still Dominates the Korean Skincare Conversation; The First Step That Changed Everything: First Care Activating Serum VI"
 url: "https://skincare.allwomenstalk.com/sulwhasoo-korean-skincare-icons/"
 category: "skincare"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Sulwhasoo's Memorial Day Beauty Edit \- 7 Korean Skincare Icons Worth Stocking Up On
