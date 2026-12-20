@@ -3,7 +3,7 @@ title: "The Cleanser That Thinks It’s Skincare: Meet Sulwhasoo’s Concentrate
 description: "Why Cleansing Matters - According to Korea (and Your Skin); The Texture That Makes You Pause Mid-Rinse; Ginseng, Reimagined for Modern Skin"
 url: "https://skincare.allwomenstalk.com/cleanser-thinks-its-skincare-sulwhasoo-ginseng-foam/"
 category: "skincare"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # The Cleanser That Thinks It’s Skincare: Meet Sulwhasoo’s Concentrated Ginseng Rejuvenating Cleansing Foam
