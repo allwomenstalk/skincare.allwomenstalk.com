@@ -3,7 +3,7 @@ title: "7 Great Burt's Bees Gift Sets"
 description: "Let’s face it: sometimes we’re too busy to spend a whole afternoon searching for, wrapping, and fussing over the perfect birthday, thank-you, hostess, or…"
 url: "https://skincare.allwomenstalk.com/great-burts-bees-gift-sets/"
 category: "skincare"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 7 Great Burt's Bees Gift Sets
