@@ -3,7 +3,7 @@ title: "8 Great Gifts for Your Bestie"
 description: "Your bestie is amazing. She’s smart, funny, always there when you need her, irredeemably sweet, and she has great taste in shoes."
 url: "https://skincare.allwomenstalk.com/8-great-gifts-for-your-bestie/"
 category: "skincare"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 8 Great Gifts for Your Bestie
