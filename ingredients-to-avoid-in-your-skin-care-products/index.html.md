@@ -1,12 +1,12 @@
 ---
-title: "8 Ingredients to Avoid in Your Skin Care Products ..."
-description: "Parabens; Sulfates; Synthetic Dyes and Fragrances; Petrochemicals; Phthalates"
+title: "8 Ingredients to Avoid in Your Skin Care Products"
+description: "We’re all so environmental and health-conscious, it’s hard for big corporations to get one over on us anymore!"
 url: "https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 8 Ingredients to Avoid in Your Skin Care Products ...
+# 8 Ingredients to Avoid in Your Skin Care Products
 
 We’re all so environmental and health-conscious, it’s hard for big corporations to get one over on us anymore! We know what we want, and what we don’t, and we’re certainly not going to buy beauty products with harmful chemicals in them! The key of course is to KNOW what to buy, and what to steer clear of… and I can help! Here are 8 ingredients to avoid in your skin care products.
 
@@ -24,7 +24,7 @@ If you’re living a vegetarian or vegan lifestyle, then you’ll want to avoid 
 
 ## 4. Petrochemicals
 
-OK, bear with me here, because this is going to get a little counter-intuitive. Petrochemicals are oil-based chemicals, which makes them a natural for including in lip gloss and moisturizer, right? Wrong. These products actually interfere with your body’s own moisture system, and, in combination with sun, can actually cause skin chapping and dehydration. So why would petrochemicals be found in lip gloss and lip balm? So you’ll keep applying it… and use it up faster… then buy more… see?
+OK, bear with me here, because this is going to get a little counter-intuitive. Petrochemicals are oil-based chemicals, which makes them a natural for including in lip gloss and moisturizer, right? Wrong. These products actually interfere with your body���s own moisture system, and, in combination with sun, can actually cause skin chapping and dehydration. So why would petrochemicals be found in lip gloss and lip balm? So you’ll keep applying it… and use it up faster… then buy more… see?
 
 ## 5. Phthalates
 
@@ -44,22 +44,20 @@ If the use of this chemical is noted on the EPA website as causing significant p
 
 Ick, can you believe all the nasty stuff in some of our make-up and skin-care products? It’s crazy… and so bad for our bodies and the environment! Now you know to avoid these ingredients in your skin care products, you can feel (and maybe even look!) better all around! Which of these nasty chemicals frightens you the most, and have you ever spied it in a beauty product before?
 
-Top image source: [prevention.com](https://web.archive.org/web/https://www.prevention.com/natural-beauty-products/images/woman-natural-organic-beauty-410x290.jpg)
-
 ## Related Posts
 
-- [7 Night Treatments for Amazing Skin ...](https://skincare.allwomenstalk.com/night-treatments-for-amazing-skin/)
-- [7 Absolutely Perfect Products for Dry Skin ...](https://skincare.allwomenstalk.com/7-absolutely-perfect-products-for-dry-skin/)
+- [Top 10 Skin Care Products](https://skincare.allwomenstalk.com/top-skin-care-products/)
+- [7 Absolutely Perfect Products for Dry Skin](https://skincare.allwomenstalk.com/7-absolutely-perfect-products-for-dry-skin/)
+- [7 Night Treatments for Amazing Skin](https://skincare.allwomenstalk.com/night-treatments-for-amazing-skin/)
 - [moisturizer for summer](https://skincare.allwomenstalk.com/great-moisturizers-for-summer/)
-- [8 Best Skincare Products ...](https://skincare.allwomenstalk.com/best-skincare-products/)
-- [7 Homemade Revitalizing Masks ...](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
-- [7 Best Skin Care Products for Men ...](https://skincare.allwomenstalk.com/7-best-skin-care-products-for-men/)
-- [Top 10 Skin Care Products ...](https://skincare.allwomenstalk.com/top-skin-care-products/)
-- [high end body lotion](https://skincare.allwomenstalk.com/8-luxurious-body-lotions/)
 - [nivea smooth indulgence hand cream](https://skincare.allwomenstalk.com/7-great-lotions/)
-- [7 Great Moisturizers with SPF ...](https://skincare.allwomenstalk.com/great-moisturizers-with-spf/)
-- [8 Beach Skincare Tips ...](https://skincare.allwomenstalk.com/beach-skincare-tips/)
-- [8 Best Skin Care Products Ever ...](https://skincare.allwomenstalk.com/best-skin-care-products-ever/)
+- [7 Great Moisturizers with SPF](https://skincare.allwomenstalk.com/great-moisturizers-with-spf/)
+- [7 Homemade Revitalizing Masks](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
+- [8 Best Skincare Products](https://skincare.allwomenstalk.com/best-skincare-products/)
+- [high end body lotion](https://skincare.allwomenstalk.com/8-luxurious-body-lotions/)
+- [7 Best Skin Care Products for Men](https://skincare.allwomenstalk.com/7-best-skin-care-products-for-men/)
+- [8 Beach Skincare Tips](https://skincare.allwomenstalk.com/beach-skincare-tips/)
+- [8 Best Skin Care Products Ever](https://skincare.allwomenstalk.com/best-skin-care-products-ever/)
 
 ## Site Information
 
