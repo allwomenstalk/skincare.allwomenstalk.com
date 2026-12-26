@@ -24,7 +24,7 @@ It is fairly important that, once you enter your twenties and you notice that yo
 
 Photo Credit: [Shop_Metit](https://web.archive.org/web/https://www.flickr.com/photos/shopmetit/5865097403/)
 
-While in younger years you may have turned to harsh, focused acne treatments that contained a lot of benzoyl peroxide, experts suggest that in your twenties you should try to phase these kinds of products out of your skincare regime. If you are looking to unclog pores and combat break outs, you��d be well advised to go for cosmetics enriched with salicylic acid; this active ingredient effectively breaks down sebum build-up but without the same damaging side effects.
+While in younger years you may have turned to harsh, focused acne treatments that contained a lot of benzoyl peroxide, experts suggest that in your twenties you should try to phase these kinds of products out of your skincare regime. If you are looking to unclog pores and combat break outs, you’d be well advised to go for cosmetics enriched with salicylic acid; this active ingredient effectively breaks down sebum build-up but without the same damaging side effects.
 
 ## 3. Anti-Oxidants
 

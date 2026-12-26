@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know about Spray Sunscreen ..."
-description: "They Can Cause Allergic Reactions; It Might Sting Eyes; You Still Have to Rub It in; Uneven Application; Same Main Ingredients"
+title: "7 Things You Should Know about Spray Sunscreen"
+description: "Spray sunscreen is the invention that finally got my oldest son to be willing to wear it, even when I wasn’t around to remind him."
 url: "https://skincare.allwomenstalk.com/things-you-should-know-about-spray-sunscreen/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-08-03"
 ---
 
-# 7 Things You Should Know about Spray Sunscreen ...
+# 7 Things You Should Know about Spray Sunscreen
 
 Spray sunscreen is the invention that finally got my oldest son to be willing to wear it, even when I wasn’t around to remind him. However, days after he returned from Boy Scout camp with a nearly empty can, I saw a news report that made me rethink using it again. Sure, spray sunscreen is super convenient, especially if you have wiggly kids, but understanding it better is important so you can make the best choice for yourself and your family. Check out these facts about it and you’ll see what I mean.
 
@@ -42,18 +42,18 @@ Do you use spray sunscreen? I admit that it is much easier to get my kids to let
 
 ## Related Posts
 
-- [7 Simple Ways to Protect Your Skin during and afte...](https://skincare.allwomenstalk.com/simple-ways-to-protect-your-skin-during-and-after-a-workout/)
-- [clean as teen skin](https://teen.allwomenstalk.com/tips-for-teens-keeping-clean-skin/)
-- [How Damaged is Your Skin? ...](https://skincare.allwomenstalk.com/how-damaged-is-your-skin/)
-- [7 Unexpected Ways to Get Rid of Chicken Pox Scars ...](https://skincare.allwomenstalk.com/unexpected-ways-to-get-rid-of-chicken-pox-scars/)
-- [7 Eczema Triggers Lurking in Your House ...](https://skincare.allwomenstalk.com/eczema-triggers-lurking-in-your-house/)
+- [7 Easy and Effective Ways to Treat Scrapes on Your Skin](https://skincare.allwomenstalk.com/easy-and-effective-ways-to-treat-scrapes-on-your-skin/)
+- [How Damaged is Your Skin?](https://skincare.allwomenstalk.com/how-damaged-is-your-skin/)
+- [7 Simple Ways to Protect Your Skin during and after a Workout](https://skincare.allwomenstalk.com/simple-ways-to-protect-your-skin-during-and-after-a-workout/)
+- [7 Eczema Triggers Lurking in Your House](https://skincare.allwomenstalk.com/eczema-triggers-lurking-in-your-house/)
+- [Healthy Habits That Will Transform Your Complexion](https://skincare.allwomenstalk.com/ways-to-transform-your-complexion/)
 - [signs that you have sensitive skin](https://skincare.allwomenstalk.com/important-things-to-know-if-you-have-sensitive-skin/)
-- [Healthy Habits That Will Transform Your Complexion...](https://skincare.allwomenstalk.com/ways-to-transform-your-complexion/)
-- [7 Easy and Effective Ways to Treat Scrapes on Your...](https://skincare.allwomenstalk.com/easy-and-effective-ways-to-treat-scrapes-on-your-skin/)
+- [clean as teen skin](https://teen.allwomenstalk.com/tips-for-teens-keeping-clean-skin/)
+- [7 Unexpected Ways to Get Rid of Chicken Pox Scars](https://skincare.allwomenstalk.com/unexpected-ways-to-get-rid-of-chicken-pox-scars/)
+- [What's Your Skin Telling You about Your Health?](https://skincare.allwomenstalk.com/things-your-skin-says-about-your-health/)
 - [does junk food cause acne](https://skincare.allwomenstalk.com/things-that-definitely-dont-cause-acne/)
-- [What's Your Skin Telling You about Your Health? .....](https://skincare.allwomenstalk.com/things-your-skin-says-about-your-health/)
-- [7 Things You Didn't Know about Sunscreen ...](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
-- [7 Foods to Protect from Sun Damage ...](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
+- [7 Things You Didn't Know about Sunscreen](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
+- [7 Foods to Protect from Sun Damage](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
 
 ## Site Information
 

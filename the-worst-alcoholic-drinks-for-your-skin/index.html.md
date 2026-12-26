@@ -1,12 +1,12 @@
 ---
-title: "The Worst Alcoholic Drinks for Doing a Number on Your Skin ..."
-description: "Tequila; Beer; Gin & Tonic; White Wine; Mojito"
+title: "The Worst Alcoholic Drinks for Doing a Number on Your Skin"
+description: "What are the the worst alcoholic drinks for your skin ?"
 url: "https://skincare.allwomenstalk.com/the-worst-alcoholic-drinks-for-your-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# The Worst Alcoholic Drinks for Doing a Number on Your Skin ...
+# The Worst Alcoholic Drinks for Doing a Number on Your Skin
 
 What are the **the worst alcoholic drinks for your skin**? When it comes to alcohol consumption and all of the health points that go along with it, it would be fair to say that while liver issues and hangovers are top of the list, something that doesn’t get much exposure is what certain kinds of drinks can do to your skin. In general, drinking alcohol isn’t the best thing in the world for people who are aiming to have perfectly spotless skin, but there is definitely a spectrum from worst to best, and that is determined by both the contents of the drinks and the mixtures of different quantities in cocktails. Here is a list of some of **the worst alcoholic drinks for your skin**.
 
@@ -40,18 +40,18 @@ Red wine is famous for encouraging your blood vessels to open up, which can incr
 
 ## Related Posts
 
-- [Life Changing Skincare Routine for Healthy Glowing...](https://skincare.allwomenstalk.com/skincare-routine-for-healthy-skin/)
-- [How to Properly do a Skin Detox for a Luminous Glo...](https://skincare.allwomenstalk.com/how-to-do-a-skin-detox/)
-- [Skincare Tips to Show Your Neck Love for Girls Neg...](https://skincare.allwomenstalk.com/skincare-tips-for-your-neck/)
+- [Skincare Tips to Show Your Neck Love for Girls Neglecting below the Face](https://skincare.allwomenstalk.com/skincare-tips-for-your-neck/)
+- [Fab Ways to Beat Bad Skin Days](https://skincare.allwomenstalk.com/ways-to-beat-bad-skin-days/)
+- [3 Inspired Reasons Why You Shouldn't Worry about Your Skin Type](https://skincare.allwomenstalk.com/why-you-shouldnt-worry-about-your-skin-type/)
+- [Life Changing Ways on How to Get Rid of Acne in Only a Week](https://skincare.allwomenstalk.com/how-to-get-rid-of-acne-in-a-week/)
+- [Genius Reasons Why You Should Add Aloe Vera to Your Skincare Routine](https://skincare.allwomenstalk.com/why-you-should-add-aloe-vera-into-your-beauty-routine/)
+- [How to Properly do a Skin Detox for a Luminous Glow](https://skincare.allwomenstalk.com/how-to-do-a-skin-detox/)
+- [Life Changing Skincare Routine for Healthy Glowing Skin](https://skincare.allwomenstalk.com/skincare-routine-for-healthy-skin/)
+- [10 Simple but Super Tips for Glowing Skin](https://skincare.allwomenstalk.com/simple-tips-to-achieving-glowing-skin/)
 - [jackie aina engagement ring](https://skincare.allwomenstalk.com/video-tutorials-of-skincare-basics/)
-- [Fab Ways to Beat Bad Skin Days ...](https://skincare.allwomenstalk.com/ways-to-beat-bad-skin-days/)
-- [10 Simple but Super Tips for Glowing Skin ...](https://skincare.allwomenstalk.com/simple-tips-to-achieving-glowing-skin/)
-- [3 Inspired Reasons Why You Shouldn't Worry about Y...](https://skincare.allwomenstalk.com/why-you-shouldnt-worry-about-your-skin-type/)
-- [Life Changing Ways on How to Get Rid of Acne in On...](https://skincare.allwomenstalk.com/how-to-get-rid-of-acne-in-a-week/)
-- [Genius Reasons Why You Should Add Aloe Vera to You...](https://skincare.allwomenstalk.com/why-you-should-add-aloe-vera-into-your-beauty-routine/)
-- [Foolproof Ways to Preventing Wrinkles ...](https://beauty.allwomenstalk.com/fool-proof-ways-to-beat-wrinkles/)
-- [8 Ingredients to Avoid in Your Skin Care Products ...](https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/)
-- [7 Bad Habits That Affect Your Skin ...](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
+- [Foolproof Ways to Preventing Wrinkles](https://beauty.allwomenstalk.com/fool-proof-ways-to-beat-wrinkles/)
+- [8 Ingredients to Avoid in Your Skin Care Products](https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/)
+- [7 Bad Habits That Affect Your Skin](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
 
 ## Site Information
 

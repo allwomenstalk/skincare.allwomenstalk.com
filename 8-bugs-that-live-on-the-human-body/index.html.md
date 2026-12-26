@@ -1,12 +1,12 @@
 ---
-title: "8 Bugs That Live on the Human Body ..."
-description: "Head Louse; Body Louse; Crab Louse; Bed Bug; Itch Mite"
+title: "8 Bugs That Live on the Human Body"
+description: "It’s amazing at how many new things I learn each day when writing articles."
 url: "https://skincare.allwomenstalk.com/8-bugs-that-live-on-the-human-body/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2024-03-03"
 ---
 
-# 8 Bugs That Live on the Human Body ...
+# 8 Bugs That Live on the Human Body
 
 It’s amazing at how many new things I learn each day when writing articles. The following list of 8 bugs that live on the human body took me a while to write because I kept getting the heebie-jeebies from thinking about all those bugs! Isn’t it irritating how your mind makes you think that there are things crawling on you when there really isn’t? Eeek.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [manny.canada](https://www.flickr.com/photos/58937697@N00/3206
 
 ## Related Posts
 
-- [8 Myths about ADHD ...](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
-- [7 Consequences of Fetal Alcohol Syndrome ...](https://parenting.allwomenstalk.com/7-consequences-of-fetal-alcohol-syndrome/)
-- [5 Herbs to Take Caution with ...](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
-- [7 Misconceptions about Birth Control ...](https://parenting.allwomenstalk.com/misconceptions-about-birth-control/)
-- [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
-- [8 Things to Know about Antioxidants ...](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
-- [10 Methods of Birth Control ...](https://parenting.allwomenstalk.com/methods-of-birth-control/)
-- [7 Prescription Drugs with Strange Side Effects ...](https://health.allwomenstalk.com/prescription-drugs-with-strange-side-effects/)
-- [7 Scariest Invasive Surgeries ...](https://health.allwomenstalk.com/7-scariest-invasive-surgeries/)
-- [7 Things to Remember when Going to Your OB Doc ...](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
-- [9 Surprising Places Where Germs Lurk ...](https://health.allwomenstalk.com/9-surprising-places-where-germs-lurk/)
-- [9 Uncommon Facts about the Human Body ...](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
+- [7 Things to Remember when Going to Your OB Doc](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
+- [10 Methods of Birth Control](https://parenting.allwomenstalk.com/methods-of-birth-control/)
+- [7 Misconceptions about Birth Control](https://parenting.allwomenstalk.com/misconceptions-about-birth-control/)
+- [7 Consequences of Fetal Alcohol Syndrome](https://parenting.allwomenstalk.com/7-consequences-of-fetal-alcohol-syndrome/)
+- [8 Myths about ADHD](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
+- [5 Herbs to Take Caution with](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
+- [7 Scariest Invasive Surgeries](https://health.allwomenstalk.com/7-scariest-invasive-surgeries/)
+- [7 Horrible Diseases](https://health.allwomenstalk.com/7-horrible-diseases/)
+- [7 Prescription Drugs with Strange Side Effects](https://health.allwomenstalk.com/prescription-drugs-with-strange-side-effects/)
+- [8 Things to Know about Antioxidants](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
+- [9 Surprising Places Where Germs Lurk](https://health.allwomenstalk.com/9-surprising-places-where-germs-lurk/)
+- [9 Uncommon Facts about the Human Body](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Distract Yourself from Skin Harming Pimple Picking with THESE Tips ..."
-description: "Call Your Bestie and Catch up on All the Gossip; Paint Your Nails a Fabulous New Color; Grab a Book or Magazine and Read on the Back Porch"
+title: "Distract Yourself from Skin Harming Pimple Picking with THESE Tips"
+description: "You know that picking your pimples is really bad, right? It slows the healing process and can leave you with nasty scars."
 url: "https://skincare.allwomenstalk.com/ways-to-distract-yourself-from-pimple-picking/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Distract Yourself from Skin Harming Pimple Picking with THESE Tips ...
+# Distract Yourself from Skin Harming Pimple Picking with THESE Tips
 
 You know that picking your pimples is really bad, right? It slows the healing process and can leave you with nasty scars. That doesn’t mean you never do it though, right? I pick at mine from time to time too. I know I shouldn’t, but it’s so tempting. If you want to quit, I’m right there with you. The trick is to find ways to distract yourself when you want to pick away at your zits. Here are some easy things you can do to keep your mind off the pimples and on other, way better, things.
 
@@ -42,18 +42,18 @@ How do you keep yourself from picking at your pimples? Will you try any of these
 
 ## Related Posts
 
-- [loreal color riche le smoky shadow glistening garn...](https://skincare.allwomenstalk.com/the-right-way-to-exfoliate-your-skin/)
-- [7 Banishing Techniques for Girls Who Feel Embarras...](https://skincare.allwomenstalk.com/banish-body-acne-with-this-nifty-guide/)
-- [bad habits that destroy your confidence](https://skincare.allwomenstalk.com/dont-let-these-bad-habits-ruin-your-skin/)
-- [7 Great Tips for Women Who Want Their Skin Hydrate...](https://skincare.allwomenstalk.com/tips-to-prevent-your-skin-from-dehydration/)
-- [Girls Guide to Nutrition to Help Have Healthier Sk...](https://skincare.allwomenstalk.com/a-nutrition-guide-for-healthier-skin/)
-- [Teach Your Man These 7 Skincare Tricks ...](https://skincare.allwomenstalk.com/teach-your-man-these-skincare-tricks/)
-- [Girl's Guide to Diminish Dark Spots on Your Skin ....](https://skincare.allwomenstalk.com/how-to-diminish-the-dark-spots-on-your-skin/)
-- [Save Tons of Money with This DIY Face Mask That Ge...](https://skincare.allwomenstalk.com/the-diy-face-mask-that-gets-rid-of-acne/)
-- [simplify your skincare routine](https://skincare.allwomenstalk.com/signs-you-need-to-simplify-your-skincare-routine/)
 - [pros and cons of chemical peels](https://skincare.allwomenstalk.com/what-you-should-know-about-chemical-peels/)
-- [How to Free Yourself from Breakouts Naturally ...](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
-- [Beauty Tips: Acne Skin Clear Methods ...](https://allwomenstalk.com/beauty-tips-acne-skin-clear-methods/)
+- [loreal color riche le smoky shadow glistening garnet](https://skincare.allwomenstalk.com/the-right-way-to-exfoliate-your-skin/)
+- [simplify your skincare routine](https://skincare.allwomenstalk.com/signs-you-need-to-simplify-your-skincare-routine/)
+- [7 Banishing Techniques for Girls Who Feel Embarrassed by Body Acne](https://skincare.allwomenstalk.com/banish-body-acne-with-this-nifty-guide/)
+- [7 Great Tips for Women Who Want Their Skin Hydrated](https://skincare.allwomenstalk.com/tips-to-prevent-your-skin-from-dehydration/)
+- [bad habits that destroy your confidence](https://skincare.allwomenstalk.com/dont-let-these-bad-habits-ruin-your-skin/)
+- [Girl's Guide to Diminish Dark Spots on Your Skin](https://skincare.allwomenstalk.com/how-to-diminish-the-dark-spots-on-your-skin/)
+- [Girls Guide to Nutrition to Help Have Healthier Skin](https://skincare.allwomenstalk.com/a-nutrition-guide-for-healthier-skin/)
+- [Save Tons of Money with This DIY Face Mask That Gets Rid of Acne](https://skincare.allwomenstalk.com/the-diy-face-mask-that-gets-rid-of-acne/)
+- [Teach Your Man These 7 Skincare Tricks](https://skincare.allwomenstalk.com/teach-your-man-these-skincare-tricks/)
+- [How to Free Yourself from Breakouts Naturally](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
+- [Beauty Tips: Acne Skin Clear Methods](https://allwomenstalk.com/beauty-tips-acne-skin-clear-methods/)
 
 ## Site Information
 

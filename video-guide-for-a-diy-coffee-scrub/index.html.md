@@ -1,12 +1,12 @@
 ---
-title: "Video Guide for a DIY Coffee Scrub ..."
-description: "Jars; Stickers, Tags and Bows; Coffee; Coconut Oil; Cinnamon"
+title: "Video Guide for a DIY Coffee Scrub"
+description: "Ladies, can you walk into a store and find coffee scrub? Probably not."
 url: "https://skincare.allwomenstalk.com/video-guide-for-a-diy-coffee-scrub/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Video Guide for a DIY Coffee Scrub ...
+# Video Guide for a DIY Coffee Scrub
 
 Ladies, can you walk into a store and find coffee scrub? Probably not. If you can, write me a comment, please. I think coffee scrub is one-of-a-kind. There are quite a few YouTube videos about it, but all contain the same ingredients. The video below is my favorite.
 
@@ -49,18 +49,18 @@ An economical way to have radiant skin! I think you are going to be the talk at 
 
 ## Related Posts
 
+- [An Honest Review of the Best Korean Skincare Products to Use](https://skincare.allwomenstalk.com/an-honest-review-of-the-best-korean-skincare-products-to-use/)
 - [quench water canada](https://skincare.allwomenstalk.com/water-infusions-to-quench-your-thirst-and-give-you-glowing-skin/)
-- [An Honest Review of the Best Korean Skincare Produ...](https://skincare.allwomenstalk.com/an-honest-review-of-the-best-korean-skincare-products-to-use/)
-- [DIY Facial Cleanser using 2 Natural Ingredients .....](https://beauty.allwomenstalk.com/diy-facial-cleanser-using-natural-ingredients/)
-- [The Best Essential Oils for Your Face ...](https://skincare.allwomenstalk.com/the-best-essential-oils-for-your-face/)
-- [DIY 🥄 Whipped Coconut 🥥 Oil Body Butter for Soft...](https://skincare.allwomenstalk.com/diy-whipped-coconut-oil-body-butter-for-soft-skin/)
+- [DIY 🥄 Whipped Coconut 🥥 Oil Body Butter for Soft Skin 🤗](https://skincare.allwomenstalk.com/diy-whipped-coconut-oil-body-butter-for-soft-skin/)
+- [DIY Facial Cleanser using 2 Natural Ingredients](https://beauty.allwomenstalk.com/diy-facial-cleanser-using-natural-ingredients/)
+- [The Best Reasons to Use Coconut Oil on Your Skin](https://skincare.allwomenstalk.com/the-best-reasons-to-use-coconut-oil-on-your-skin/)
 - [korean skincare hacks](https://skincare.allwomenstalk.com/korean-skincare-hacks-for-gorgeous-skin/)
-- [The Best Reasons to Use Coconut Oil on Your Skin ....](https://skincare.allwomenstalk.com/the-best-reasons-to-use-coconut-oil-on-your-skin/)
-- [The Benefits of Including CBD Oil as Part of Your ...](https://skincare.allwomenstalk.com/the-benefits-of-including-cbd-oil-as-part-of-your-skincare-routine/)
 - [face wipes instead of washing face](https://skincare.allwomenstalk.com/face-wipes-vs-washing/)
 - [homemade face mask for dull tired skin](https://skincare.allwomenstalk.com/sensational-natural-repairing-homemade-face-mask-recipes/)
-- [7 Facial Scrubs I Love ...](https://skincare.allwomenstalk.com/facial-scrubs-i-love/)
-- [St. Ives Naturally Clear Green Tea Scrub Review .....](https://allwomenstalk.com/st-ives-naturally-clear-green-tea-scrub-review/)
+- [The Benefits of Including CBD Oil as Part of Your Skincare Routine](https://skincare.allwomenstalk.com/the-benefits-of-including-cbd-oil-as-part-of-your-skincare-routine/)
+- [The Best Essential Oils for Your Face](https://skincare.allwomenstalk.com/the-best-essential-oils-for-your-face/)
+- [7 Facial Scrubs I Love](https://skincare.allwomenstalk.com/facial-scrubs-i-love/)
+- [St. Ives Naturally Clear Green Tea Scrub Review](https://allwomenstalk.com/st-ives-naturally-clear-green-tea-scrub-review/)
 
 ## Site Information
 

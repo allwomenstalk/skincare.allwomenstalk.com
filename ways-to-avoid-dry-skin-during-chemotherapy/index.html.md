@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Avoid Dry Skin during Chemotherapy ..."
-description: "Avoid Hot Water; Slather up Right after Your Bath; Use Hand Lotion after You Wash; Apply before Bed; Go Gentle"
+title: "8 Ways to Avoid Dry Skin during Chemotherapy"
+description: "Perhaps the most unexpected side effect of chemotherapy is dry, itchy, uncomfortable skin… but how to prevent, or at least treat, dry skin during…"
 url: "https://skincare.allwomenstalk.com/ways-to-avoid-dry-skin-during-chemotherapy/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 8 Ways to Avoid Dry Skin during Chemotherapy ...
+# 8 Ways to Avoid Dry Skin during Chemotherapy
 
 Perhaps the most unexpected side effect of chemotherapy is dry, itchy, uncomfortable skin… but how to prevent, or at least treat, dry skin during chemotherapy, hopefully without adding another drug to your prescription round-up? There are a few things you can do, or not to, that will keep your skin hydrated and happy while you battle on. Here are 8 ways to avoid dry skin during chemo.
 
@@ -44,22 +44,20 @@ During chemo, your skin may be extra-sensitive to sunlight, so now more than eve
 
 Here’s to hoping you won’t get dry skin from chemo, but if you do, you’ll have these handy tips in mind to help prevent and soothe it. Combine all of these tips for the ultimate hydrated-and-happy-skin regimen! If you’re a survivor, which of these tips have you used, and which worked best for you? And do you have any other ideas to share for preventing or soothing dry skin during chemo? Please share!
 
-Top Image Source: [fashiongonerogue.com](https://www.fashiongonerogue.com/jennifer-lawrence-asos-june-2011-benny-horne/)
-
 ## Related Posts
 
-- [7 Natural Tips for Repelling Mosquitos ...](https://health.allwomenstalk.com/natural-tips-for-repelling-mosquitos/)
-- [8 Helpful Uses of Apple Cider Vinegar ...](https://health.allwomenstalk.com/helpful-uses-of-apple-cider-vinegar/)
-- [7 Solutions to Fight Excessive Sweat ...](https://beauty.allwomenstalk.com/solutions-to-fight-excessive-sweat/)
-- [8 Things to do to Lower Blood Pressure ...](https://diet.allwomenstalk.com/things-to-do-to-lower-blood-pressure/)
-- [9 Helpful Tips for Bad Breath ...](https://health.allwomenstalk.com/helpful-tips-for-bad-breath/)
-- [7 Real Ways to Help Fight Breast Cancer ...](https://health.allwomenstalk.com/real-ways-to-help-fight-breast-cancer/)
-- [8 Best Ways to Hydrate ...](https://health.allwomenstalk.com/best-ways-to-hydrate/)
-- [7 Natural Remedies for Headaches ...](https://health.allwomenstalk.com/natural-remedies-for-headaches/)
-- [7 Simple Ways an Apple a Day Keeps the Doctor Away...](https://health.allwomenstalk.com/simple-ways-an-apple-a-day-keeps-the-doctor-away/)
-- [10 Frugal Ways to Manage Allergies ...](https://health.allwomenstalk.com/frugal-ways-to-manage-allergies/)
-- [7 Tips on Preventing Dry Skin ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
-- [7 Tips on Preventing Skin Dehydration ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
+- [10 Frugal Ways to Manage Allergies](https://health.allwomenstalk.com/frugal-ways-to-manage-allergies/)
+- [7 Natural Remedies for Headaches](https://health.allwomenstalk.com/natural-remedies-for-headaches/)
+- [8 Best Ways to Hydrate](https://health.allwomenstalk.com/best-ways-to-hydrate/)
+- [8 Things to do to Lower Blood Pressure](https://diet.allwomenstalk.com/things-to-do-to-lower-blood-pressure/)
+- [7 Natural Tips for Repelling Mosquitos](https://health.allwomenstalk.com/natural-tips-for-repelling-mosquitos/)
+- [9 Helpful Tips for Bad Breath](https://health.allwomenstalk.com/helpful-tips-for-bad-breath/)
+- [8 Helpful Uses of Apple Cider Vinegar](https://health.allwomenstalk.com/helpful-uses-of-apple-cider-vinegar/)
+- [7 Real Ways to Help Fight Breast Cancer](https://health.allwomenstalk.com/real-ways-to-help-fight-breast-cancer/)
+- [7 Simple Ways an Apple a Day Keeps the Doctor Away](https://health.allwomenstalk.com/simple-ways-an-apple-a-day-keeps-the-doctor-away/)
+- [7 Solutions to Fight Excessive Sweat](https://beauty.allwomenstalk.com/solutions-to-fight-excessive-sweat/)
+- [7 Tips on Preventing Dry Skin](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
+- [7 Tips on Preventing Skin Dehydration](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
 
 ## Site Information
 

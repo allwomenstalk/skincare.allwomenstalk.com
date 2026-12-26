@@ -1,12 +1,12 @@
 ---
-title: "7 Skin Conditions You Can Pick up at the Gym ..."
-description: "Athlete’s Foot; Fungal Infections; MRSA; Warts; Impetigo"
+title: "7 Skin Conditions You Can Pick up at the Gym"
+description: "You know it’s proper etiquette to wipe the machines after you use them, but doing so before will help prevent icky skin conditions you can pick up at the…"
 url: "https://skincare.allwomenstalk.com/skin-conditions-you-can-pick-up-at-the-gym/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2021-03-21"
 ---
 
-# 7 Skin Conditions You Can Pick up at the Gym ...
+# 7 Skin Conditions You Can Pick up at the Gym
 
 You know it’s proper etiquette to wipe the machines after you use them, but doing so before will help prevent icky skin conditions you can pick up at the gym. Likewise, you should wear flip flops when you walk around to keep your feet clean and sanitary. There are so many gross skin conditions you can pick up at the gym! However, with proper hygiene, you can ward them off. That means showering before leaving and washing your hands well each time you finish with the equipment, in addition to the other items on this list. Here are some of the things you’ll be keeping at bay.
 
@@ -42,18 +42,18 @@ Have you ever brought something nasty home from the gym? How did you treat it? I
 
 ## Related Posts
 
-- [benefits of bodyweight training](https://fitness.allwomenstalk.com/amazing-benefits-of-bodyweight-exercises/)
+- [site:allwomenstalk.com](https://fitness.allwomenstalk.com/heart-rate-variability-training-workouts/)
 - [trouble spots](https://fitness.allwomenstalk.com/exercises-to-tone-your-trouble-spots/)
-- [jada pinkett smith fitness](https://fitness.allwomenstalk.com/better-butt-workouts-from-jada-pinkett-smith/)
+- [benefits of bodyweight training](https://fitness.allwomenstalk.com/amazing-benefits-of-bodyweight-exercises/)
+- [perfect body ebony](https://fitness.allwomenstalk.com/best-exercise-infographics-for-your-perfect-body/)
 - [does yoga make you flexible](https://fitness.allwomenstalk.com/yoga-poses-to-help-you-become-more-flexible/)
+- [how to recover quickly from a workout](https://fitness.allwomenstalk.com/ways-to-recover-quicklyfrom-your-workouts/)
 - [get in shape in two weeks](https://fitness.allwomenstalk.com/workouts-to-get-you-in-your-best-shape-in-2-weeks/)
 - [magic carpet yoga mat](https://fitness.allwomenstalk.com/fantastic-yoga-mats-for-your-next-session/)
 - [gym once a week](https://fitness.allwomenstalk.com/top-benefits-of-going-to-the-gym-every-week/)
-- [site:allwomenstalk.com](https://fitness.allwomenstalk.com/heart-rate-variability-training-workouts/)
-- [perfect body ebony](https://fitness.allwomenstalk.com/best-exercise-infographics-for-your-perfect-body/)
-- [how to recover quickly from a workout](https://fitness.allwomenstalk.com/ways-to-recover-quicklyfrom-your-workouts/)
-- [7 Ways to Avoid Illness in the Gym ...](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
-- [7 Ways to Motivate Yourself at the Gym ...](https://allwomenstalk.com/7-ways-to-motivate-yourself-at-the-gym/)
+- [jada pinkett smith fitness](https://fitness.allwomenstalk.com/better-butt-workouts-from-jada-pinkett-smith/)
+- [7 Ways to Avoid Illness in the Gym](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
+- [7 Ways to Motivate Yourself at the Gym](https://allwomenstalk.com/7-ways-to-motivate-yourself-at-the-gym/)
 
 ## Site Information
 

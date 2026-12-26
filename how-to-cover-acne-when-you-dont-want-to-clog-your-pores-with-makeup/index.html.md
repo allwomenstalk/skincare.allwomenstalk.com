@@ -1,12 +1,12 @@
 ---
-title: "How to Cover Acne when You Don't Want to Clog Your Pores with Makeup ..."
-description: "Stop Acne in Its Tracks; Find a Good Gel Moisturizer; Use a BB Cream; Try a Blemish Clearing Powder; Try Adding Toner to Your Routine"
+title: "How to Cover Acne when You Don't Want to Clog Your Pores with Makeup"
+description: "When I get a pimple, my natural inclination is to slather it with cover up so no one can see it."
 url: "https://skincare.allwomenstalk.com/how-to-cover-acne-when-you-dont-want-to-clog-your-pores-with-makeup/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# How to Cover Acne when You Don't Want to Clog Your Pores with Makeup ...
+# How to Cover Acne when You Don't Want to Clog Your Pores with Makeup
 
 When I get a pimple, my natural inclination is to slather it with cover up so no one can see it. The problem with that is that this can further clog pores, making acne even worse. So what's a girl to do when she wants to cover a pimple, but doesn't want to use makeup to get the job done? Here are some new ideas that you are going to love.
 
@@ -42,18 +42,18 @@ Do you avoid wearing makeup when you have a breakout? What other tips do you hav
 
 ## Related Posts
 
-- [The Habits You Need to Maintain for Truly Radiant ...](https://skincare.allwomenstalk.com/the-habits-you-need-to-maintain-for-truly-radiant-skin/)
-- [The Ultimate Guide to Your Best Skin Ever at Any A...](https://vityle.com/the-ultimate-guide-to-your-best-skin-ever-at-any-age/)
-- [The 8 Best Ways to Even out Skin Tone for Girls wi...](https://skincare.allwomenstalk.com/the-best-ways-to-even-out-skin-tone-for-girls-with-unwanted-spots/)
-- [7 Ways to Make Your Skin Glow for Girls Who Can't ...](https://skincare.allwomenstalk.com/ways-to-make-your-skin-glow-for-girls-who-cant-afford-high-end-treatments/)
-- [Science is Giving Us a Reason to Be Thankful for O...](https://skincare.allwomenstalk.com/science-is-giving-us-a-reason-to-be-thankful-for-our-acne/)
-- [Check out the Negative Affects of Stress on Your S...](https://mindfulness.allwomenstalk.com/check-out-the-negative-affects-of-stress-on-your-skin/)
+- [girls prone](https://skincare.allwomenstalk.com/how-to-manage-dry-skin-for-girls-who-are-also-prone-to-acne/)
+- [Science is Giving Us a Reason to Be Thankful for Our Acne](https://skincare.allwomenstalk.com/science-is-giving-us-a-reason-to-be-thankful-for-our-acne/)
+- [The Habits You Need to Maintain for Truly Radiant Skin](https://skincare.allwomenstalk.com/the-habits-you-need-to-maintain-for-truly-radiant-skin/)
+- [The Ultimate Guide to Your Best Skin Ever at Any Age](https://vityle.com/the-ultimate-guide-to-your-best-skin-ever-at-any-age/)
+- [7 Ways to Make Your Skin Glow for Girls Who Can't Afford High End Treatments](https://skincare.allwomenstalk.com/ways-to-make-your-skin-glow-for-girls-who-cant-afford-high-end-treatments/)
+- [Check out the Negative Affects of Stress on Your Skin](https://mindfulness.allwomenstalk.com/check-out-the-negative-affects-of-stress-on-your-skin/)
+- [The 8 Best Ways to Even out Skin Tone for Girls with Unwanted Spots](https://skincare.allwomenstalk.com/the-best-ways-to-even-out-skin-tone-for-girls-with-unwanted-spots/)
+- [Here's How You Can Get Clear Skin in Just 2 Weeks ⌛️](https://beauty.allwomenstalk.com/heres-how-you-can-get-clear-skin-in-just-weeks/)
 - [hidden pimple](https://skincare.allwomenstalk.com/the-ultimate-list-of-tricks-for-getting-rid-of-a-hidden-pimple/)
 - [tips to keep skin clear](https://skincare.allwomenstalk.com/best-tips-for-clear-skin-you-should-be-following-asap/)
-- [girls prone](https://skincare.allwomenstalk.com/how-to-manage-dry-skin-for-girls-who-are-also-prone-to-acne/)
-- [Here's How You Can Get Clear Skin in Just 2 Weeks ...](https://beauty.allwomenstalk.com/heres-how-you-can-get-clear-skin-in-just-weeks/)
-- [How to Free Yourself from Breakouts Naturally ...](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
-- [Acne Advice: Blemish Free Skin ...](https://allwomenstalk.com/acne-advice-blemish-free-skin/)
+- [How to Free Yourself from Breakouts Naturally](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
+- [Acne Advice: Blemish Free Skin](https://allwomenstalk.com/acne-advice-blemish-free-skin/)
 
 ## Site Information
 

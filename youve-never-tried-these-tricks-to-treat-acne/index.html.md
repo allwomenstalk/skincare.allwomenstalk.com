@@ -1,12 +1,12 @@
 ---
-title: "10 Tricks to Treat Acne You've Probably Never Tried ..."
-description: "Have You Tried Honey?; Hydrocortisone Cream Can Really Help; Start Taking Probiotics Every Single Day; Use a Bentonite Clay Facial Mask"
+title: "10 Tricks to Treat Acne You've Probably Never Tried"
+description: "Acne is never a fun thing and when you have it, you probably feel like you’d be willing to do anything to get rid of it."
 url: "https://skincare.allwomenstalk.com/youve-never-tried-these-tricks-to-treat-acne/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-01-17"
 ---
 
-# 10 Tricks to Treat Acne You've Probably Never Tried ...
+# 10 Tricks to Treat Acne You've Probably Never Tried
 
 Acne is never a fun thing and when you have it, you probably feel like you’d be willing to do anything to get rid of it. If you’ve exhausted all of the usual routes – medication and zit cream – perhaps it’s time to try something new. Sometimes the trick to getting rid of your breakouts is simply trying new things until you find the one that works for you. Here are some things you might not have tried yet. Check them out and see if they give you the results you want.
 
@@ -74,18 +74,18 @@ Do you suffer from acne? What do you do about it?
 
 ## Related Posts
 
-- [Tell Your Dermatologist These 7 Things to Get Your...](https://skincare.allwomenstalk.com/tell-your-dermatologist-these-things-to-get-your-best-skin/)
-- [A Girl's Guide to Giving Yourself a Skin Peel ...](https://skincare.allwomenstalk.com/a-girls-guide-to-giving-yourself-a-skin-peel/)
-- [splash mask](https://skincare.allwomenstalk.com/heres-how-to-get-instagram-ready-skin-with-splash-masks/)
-- [workouts to get rid of cellulite](https://beauty.allwomenstalk.com/get-rid-of-cellulite-with-this-morning-routine/)
-- [Dangerous Habits Causing Your Acne to Worsen ...](https://skincare.allwomenstalk.com/dangerous-habits-thatll-make-your-acne-even-worse/)
-- [What in the World is Micro Needling and How Can It...](https://skincare.allwomenstalk.com/what-in-the-world-is-micro-needling-and-how-can-it-help-you/)
-- [Help Shrink Your Pores with These Fab Tips ...](https://skincare.allwomenstalk.com/you-can-easily-shrink-your-pores-with-these-tips/)
-- [Makeup Tricks That'll Help You anti-Age Your Skin ...](https://beauty.allwomenstalk.com/makeup-tricks-thatll-help-you-anti-age-your-skin/)
+- [Save Your Skin with This Info about UV Rays](https://skincare.allwomenstalk.com/save-your-skin-with-this-info-about-uv-rays/)
 - [What is the Proper Way to Exfoliate Your Skin?](https://skincare.allwomenstalk.com/what-is-the-proper-way-to-exfoliate-your-skin/)
-- [Save Your Skin with This Info about UV Rays ...](https://skincare.allwomenstalk.com/save-your-skin-with-this-info-about-uv-rays/)
-- [12 Best Tips on Treating Acne ...](https://allwomenstalk.com/12-best-tips-on-treating-acne/)
-- [15 Top Foods to Get Rid of Acne ...](https://allwomenstalk.com/15-top-foods-to-get-rid-of-acne/)
+- [Makeup Tricks That'll Help You anti-Age Your Skin](https://beauty.allwomenstalk.com/makeup-tricks-thatll-help-you-anti-age-your-skin/)
+- [Help Shrink Your Pores with These Fab Tips](https://skincare.allwomenstalk.com/you-can-easily-shrink-your-pores-with-these-tips/)
+- [What in the World is Micro Needling and How Can It Help You?](https://skincare.allwomenstalk.com/what-in-the-world-is-micro-needling-and-how-can-it-help-you/)
+- [Dangerous Habits Causing Your Acne to Worsen](https://skincare.allwomenstalk.com/dangerous-habits-thatll-make-your-acne-even-worse/)
+- [splash mask](https://skincare.allwomenstalk.com/heres-how-to-get-instagram-ready-skin-with-splash-masks/)
+- [A Girl's Guide to Giving Yourself a Skin Peel](https://skincare.allwomenstalk.com/a-girls-guide-to-giving-yourself-a-skin-peel/)
+- [Tell Your Dermatologist These 7 Things to Get Your Best Skin](https://skincare.allwomenstalk.com/tell-your-dermatologist-these-things-to-get-your-best-skin/)
+- [workouts to get rid of cellulite](https://beauty.allwomenstalk.com/get-rid-of-cellulite-with-this-morning-routine/)
+- [12 Best Tips on Treating Acne](https://allwomenstalk.com/12-best-tips-on-treating-acne/)
+- [15 Top Foods to Get Rid of Acne](https://allwomenstalk.com/15-top-foods-to-get-rid-of-acne/)
 
 ## Site Information
 

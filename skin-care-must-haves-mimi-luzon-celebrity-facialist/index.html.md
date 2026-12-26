@@ -1,9 +1,9 @@
 ---
 title: "5 Skin Care Must-Haves from Mimi Luzon \\- The Celebrity Facialist’s Edit for Radiant Skin"
-description: "The Art of Skin, According to Mimi Luzon; The Lip Essential You Will Never Be Without - Epic Lush Lip Balm"
+description: "There is a certain kind of glow that cannot be faked."
 url: "https://skincare.allwomenstalk.com/skin-care-must-haves-mimi-luzon-celebrity-facialist/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-02-17"
 ---
 
 # 5 Skin Care Must\-Haves from Mimi Luzon \\\- The Celebrity Facialist’s Edit for Radiant Skin

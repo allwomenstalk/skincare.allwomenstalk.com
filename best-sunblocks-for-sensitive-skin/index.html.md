@@ -1,12 +1,12 @@
 ---
-title: "10 Best Sunblocks for Sensitive Skin ..."
-description: "Murad Oil-Free Sunblock SPF 30; Peter Roth Thomas Ultra Lite Oil-Free Sunblock; Hampton Sun Continuous Mist Sunscreen SPF 55"
+title: "10 Best Sunblocks for Sensitive Skin"
+description: "What’s a girl with sensitive skin to do? Greasy, heavy sunblocks break us out, but we still need the protection they offer… what now?"
 url: "https://skincare.allwomenstalk.com/best-sunblocks-for-sensitive-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 10 Best Sunblocks for Sensitive Skin ...
+# 10 Best Sunblocks for Sensitive Skin
 
 What’s a girl with sensitive skin to do? Greasy, heavy sunblocks break us out, but we still need the protection they offer… what now? My dear, I can help. I’ve sampled dozens of sunblocks and developed this list of the 10 best sunblocks for sensitive skin. They’re all amazing, offering the protection we need without the greasy, oil icky feeling (and resulting rash!) of other, less worthy, sunscreens. Here we go!
 
@@ -75,27 +75,27 @@ Can you think of anything more convenient than using a wipe to apply sunscreen? 
 
 ## 10. Clinique City Block Sheer Oil-Free Daily Face Protector
 
-_ **Price:** $21.00 at [sephora.com](http://www.sephora.com?ref=allwomenstalk.com)
+![Clinique City Block Sheer Oil-Free Daily Face Protector](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/skincare/2012/07/10_clinique-city-block-sheer-oil-free-daily-face-protector_450x450.jpg)
+
+**Price:** $21.00 at [sephora.com](http://www.sephora.com?ref=allwomenstalk.com)
 Use this light-weight sunblock for sensitive skin under your make-up as a primer, or wear it alone - either way, you’ll enjoy the benefit of broad-spectrum SPF 25 coverage, without irritating chemical sunblock agents. It’s oil-free, designed to wick away perspiration and absorb excess oil, ideal for summer days.
 
 With so many sunblocks designed for our sensitive skin, there’s no reason to battle a mid-summer breakout from run-of-the-mill sunscreen! Which of these sunblocks for sensitive skin will you try first? Or do you have another fave that didn’t make my list? Do tell!
 
-Top Image Source: Anna Wolf_for Quicksilver
-
 ## Related Posts
 
-- [8 Ace Books on Making Your Own Skincare Products ....](https://skincare.allwomenstalk.com/ace-books-on-making-your-own-skincare-products/)
-- [8 Best Foods for Your Complexion ...](https://skincare.allwomenstalk.com/best-foods-for-your-complexion/)
-- [8 Natural Beauty Products to Try to Brighten Pale ...](https://skincare.allwomenstalk.com/natural-beauty-products-to-try-to-brighten-pale-skin/)
-- [8 Intriguing International Skin Care Secrets ...](https://skincare.allwomenstalk.com/intriguing-international-skin-care-secrets/)
-- [8 Best Face Masks Not to Miss ...](https://beauty.allwomenstalk.com/best-face-masks-not-to-miss/)
-- [Top 7 Skin Care Ingredients to Look for ...](https://skincare.allwomenstalk.com/top-skin-care-ingredients-to-look-for/)
-- [8 Quickie DIY All-natural Beauty Products ...](https://beauty.allwomenstalk.com/quickie-diy-all-natural-beauty-products/)
-- [7 Useful Pointers in Shopping for Skin Care Online...](https://skincare.allwomenstalk.com/useful-pointers-in-shopping-for-skin-care-online/)
-- [7 Versatile Men's Products You Have to Try ...](https://beauty.allwomenstalk.com/versatile-mens-products-you-have-to-try/)
-- [8 Best anti-Aging Beauty Products to Prevent Wrink...](https://skincare.allwomenstalk.com/best-anti-aging-beauty-products-to-prevent-wrinkles/)
-- [8 Best Organic Sunscreens for Healthy Skin ...](https://skincare.allwomenstalk.com/best-organic-sunscreens-for-healthy-skin/)
-- [Top 10 Skin Care Products ...](https://skincare.allwomenstalk.com/top-skin-care-products/)
+- [8 Best anti-Aging Beauty Products to Prevent Wrinkles](https://skincare.allwomenstalk.com/best-anti-aging-beauty-products-to-prevent-wrinkles/)
+- [8 Natural Beauty Products to Try to Brighten Pale Skin](https://skincare.allwomenstalk.com/natural-beauty-products-to-try-to-brighten-pale-skin/)
+- [8 Best Foods for Your Complexion](https://skincare.allwomenstalk.com/best-foods-for-your-complexion/)
+- [8 Ace Books on Making Your Own Skincare Products](https://skincare.allwomenstalk.com/ace-books-on-making-your-own-skincare-products/)
+- [8 Best Face Masks Not to Miss](https://beauty.allwomenstalk.com/best-face-masks-not-to-miss/)
+- [Top 7 Skin Care Ingredients to Look for](https://skincare.allwomenstalk.com/top-skin-care-ingredients-to-look-for/)
+- [8 Intriguing International Skin Care Secrets](https://skincare.allwomenstalk.com/intriguing-international-skin-care-secrets/)
+- [8 Quickie DIY All-natural Beauty Products](https://beauty.allwomenstalk.com/quickie-diy-all-natural-beauty-products/)
+- [7 Useful Pointers in Shopping for Skin Care Online](https://skincare.allwomenstalk.com/useful-pointers-in-shopping-for-skin-care-online/)
+- [7 Versatile Men's Products You Have to Try](https://beauty.allwomenstalk.com/versatile-mens-products-you-have-to-try/)
+- [8 Best Organic Sunscreens for Healthy Skin](https://skincare.allwomenstalk.com/best-organic-sunscreens-for-healthy-skin/)
+- [Top 10 Skin Care Products](https://skincare.allwomenstalk.com/top-skin-care-products/)
 
 ## Site Information
 

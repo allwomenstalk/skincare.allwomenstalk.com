@@ -1,12 +1,12 @@
 ---
-title: "7 Natural Remedies for Your Eczema ..."
-description: "Coconut Oil is a Miracle for Your Eczema; Try Taking a Gamma-Linoleic Acid Supplement Each Day; Aloe Vera Gel Can Be Especially Soothing"
+title: "7 Natural Remedies for Your Eczema"
+description: "Eczema is an uncomfortable and often itchy and painful skin condition that cause a rash, flaky skin, redness and swelling."
 url: "https://skincare.allwomenstalk.com/natural-remedies-for-your-eczema/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Natural Remedies for Your Eczema ...
+# 7 Natural Remedies for Your Eczema
 
 Eczema is an uncomfortable and often itchy and painful skin condition that cause a rash, flaky skin, redness and swelling. Battling it often involves prescription medications, but if you prefer, there are also some natural ways to treat and care for your eczema. Of course, they should never replace something your doctor has prescribed, but it’s always worth it to discuss natural alternatives with your dermatologist, whether they replace medications or work in conjunction with them. Consider one of these options next time you have a flare up.
 
@@ -42,18 +42,18 @@ How do you control your eczema? What other natural remedies have you tried that 
 
 ## Related Posts
 
-- [10 Tips for Dealing with That Headache That Won't ...](https://health.allwomenstalk.com/tips-for-making-that-pesky-headache-disappear/)
-- [Treat These 10 Ailments with a Cup of Tea ...](https://health.allwomenstalk.com/you-only-need-a-cup-of-tea-to-treat-these-ailments/)
+- [Natural Ways to Reduce ⏬ Blood Pressure](https://health.allwomenstalk.com/ways-to-reduce-blood-pressure-naturally/)
 - [pesky hiccups meaning](https://health.allwomenstalk.com/different-ways-to-get-rid-of-pesky-hiccups/)
-- [an Apple a Day Keeps the Doctor Away ...](https://food.allwomenstalk.com/an-apple-a-day-keeps-the-doctor-away/)
-- [7 Ways to Lower Blood Pressure without Medication ...](https://health.allwomenstalk.com/ways-to-lower-blood-pressure-without-medication/)
-- [Natural Ways to Reduce ⏬ Blood Pressure ...](https://health.allwomenstalk.com/ways-to-reduce-blood-pressure-naturally/)
-- [How to Fight the Flu when the Rest of Your Family ...](https://health.allwomenstalk.com/how-to-fight-the-flu-when-the-rest-of-your-family-has-it/)
-- [The Best Home Remedies for a Cold ...](https://health.allwomenstalk.com/the-best-home-remedies-for-a-cold/)
-- [You Can Prevent Back Pain by Doing These 7 Things ...](https://health.allwomenstalk.com/you-can-prevent-back-pain-by-doing-these-things/)
-- [Fool Proof Ways to Strengthen Your Heart ...](https://health.allwomenstalk.com/ways-to-strengthen-your-heart/)
-- [7 Tricks to Cure Dry Skin ...](https://skincare.allwomenstalk.com/tricks-to-cure-dry-skin/)
-- [7 Cool Home Remedies You Should Know ...](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
+- [an Apple a Day Keeps the Doctor Away](https://food.allwomenstalk.com/an-apple-a-day-keeps-the-doctor-away/)
+- [The Best Home Remedies for a Cold](https://health.allwomenstalk.com/the-best-home-remedies-for-a-cold/)
+- [How to Fight the Flu when the Rest of Your Family Has It](https://health.allwomenstalk.com/how-to-fight-the-flu-when-the-rest-of-your-family-has-it/)
+- [Fool Proof Ways to Strengthen Your Heart](https://health.allwomenstalk.com/ways-to-strengthen-your-heart/)
+- [You Can Prevent Back Pain by Doing These 7 Things](https://health.allwomenstalk.com/you-can-prevent-back-pain-by-doing-these-things/)
+- [Treat These 10 Ailments with a Cup of Tea](https://health.allwomenstalk.com/you-only-need-a-cup-of-tea-to-treat-these-ailments/)
+- [10 Tips for Dealing with That Headache That Won't Go Away](https://health.allwomenstalk.com/tips-for-making-that-pesky-headache-disappear/)
+- [7 Ways to Lower Blood Pressure without Medication](https://health.allwomenstalk.com/ways-to-lower-blood-pressure-without-medication/)
+- [7 Tricks to Cure Dry Skin](https://skincare.allwomenstalk.com/tricks-to-cure-dry-skin/)
+- [7 Cool Home Remedies You Should Know](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
 
 ## Site Information
 

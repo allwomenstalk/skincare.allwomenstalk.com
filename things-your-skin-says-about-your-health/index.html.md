@@ -1,12 +1,12 @@
 ---
-title: "What's Your Skin Telling You about Your Health? ..."
-description: "Your Diet; Malabsorption; Allergies; Lupus; Diabetes"
+title: "What's Your Skin Telling You about Your Health?"
+description: "There are lots of things your skin says about your health. Doctors and dermatologists can use that to help diagnose or treat health conditions."
 url: "https://skincare.allwomenstalk.com/things-your-skin-says-about-your-health/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# What's Your Skin Telling You about Your Health? ...
+# What's Your Skin Telling You about Your Health?
 
 There are lots of things your skin says about your health. Doctors and dermatologists can use that to help diagnose or treat health conditions. That’s good news for you because you can let your skin be the guide as to whether or not a problem exists. Your skin is your body’s largest organ, so it pays to take very good care of it. Check out these things your skin says about your health. If you notice any potential issues, be sure to get them checked out right away.
 
@@ -42,18 +42,18 @@ Have you ever noticed any of these symptoms? I hope you got them checked out rig
 
 ## Related Posts
 
-- [7 Easy Ways to Determine Your Skin Tone ...](https://skincare.allwomenstalk.com/easy-ways-to-determine-your-skin-tone/)
 - [does junk food cause acne](https://skincare.allwomenstalk.com/things-that-definitely-dont-cause-acne/)
-- [5 Tips to Help You Have the Best Skin of Your Life...](https://skincare.allwomenstalk.com/tips-to-help-you-have-the-best-skin-of-your-life/)
-- [7 Skincare Conditions That Affect Your Feet ...](https://skincare.allwomenstalk.com/skincare-conditions-that-affect-your-feet/)
-- [7 Skincare Steps You're Probably Skipping, but Sho...](https://skincare.allwomenstalk.com/skincare-steps-youre-probably-skipping-but-shouldnt-be/)
-- [7 Ways to Prep Your Skin for Chilly Fall Days ...](https://skincare.allwomenstalk.com/ways-to-prep-your-skin-for-chilly-fall-days/)
-- [wellness mama oil cleansing](https://skincare.allwomenstalk.com/things-to-know-about-the-oil-cleansing-method-for-beautiful-skin/)
-- [7 Tips for Using Konjac on Your Face ...](https://skincare.allwomenstalk.com/tips-for-using-konjac-on-your-face/)
+- [7 Skincare Conditions That Affect Your Feet](https://skincare.allwomenstalk.com/skincare-conditions-that-affect-your-feet/)
 - [how to get tan without damaging skin](https://skincare.allwomenstalk.com/ways-to-tan-safely-without-damaging-your-skin/)
-- [Don't Let These Nasty Environmental Toxins Anywher...](https://skincare.allwomenstalk.com/nasty-environmental-toxins-that-are-harmful-to-your-skin/)
-- [8 Tips to Identify Your Skin Type ...](https://skincare.allwomenstalk.com/tips-to-identify-your-skin-type/)
-- [8 Things That Are Good for Your Skin ...](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
+- [5 Tips to Help You Have the Best Skin of Your Life](https://skincare.allwomenstalk.com/tips-to-help-you-have-the-best-skin-of-your-life/)
+- [7 Skincare Steps You're Probably Skipping, but Shouldn't Be](https://skincare.allwomenstalk.com/skincare-steps-youre-probably-skipping-but-shouldnt-be/)
+- [wellness mama oil cleansing](https://skincare.allwomenstalk.com/things-to-know-about-the-oil-cleansing-method-for-beautiful-skin/)
+- [7 Easy Ways to Determine Your Skin Tone](https://skincare.allwomenstalk.com/easy-ways-to-determine-your-skin-tone/)
+- [Don't Let These Nasty Environmental Toxins Anywhere near Your Skin](https://skincare.allwomenstalk.com/nasty-environmental-toxins-that-are-harmful-to-your-skin/)
+- [7 Tips for Using Konjac on Your Face](https://skincare.allwomenstalk.com/tips-for-using-konjac-on-your-face/)
+- [7 Ways to Prep Your Skin for Chilly Fall Days](https://skincare.allwomenstalk.com/ways-to-prep-your-skin-for-chilly-fall-days/)
+- [8 Tips to Identify Your Skin Type](https://skincare.allwomenstalk.com/tips-to-identify-your-skin-type/)
+- [8 Things That Are Good for Your Skin](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
 
 ## Site Information
 

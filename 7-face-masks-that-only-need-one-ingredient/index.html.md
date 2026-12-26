@@ -1,12 +1,12 @@
 ---
-title: "7 Face Masks That Only Need One Ingredient ..."
-description: "Honey; Olive Oil; Egg Yolks; Egg Whites; Plain Yogurt"
+title: "7 Face Masks That Only Need One Ingredient"
+description: "I love face masks; they're my favorite ways to take care of my skin."
 url: "https://skincare.allwomenstalk.com/7-face-masks-that-only-need-one-ingredient/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 7 Face Masks That Only Need One Ingredient ...
+# 7 Face Masks That Only Need One Ingredient
 
 I love face masks; they're my favorite ways to take care of my skin. There are tons you can buy, of course, but there are also plenty of all natural masks you can make yourself. I like those the best, but sometimes it's hard to round up all the ingredients. In the spirit of quick, easy skin fixes, I wanted to share some face masks that only need one ingredient with you! They're so easy to make, and I bet you have every single ingredient in your home right now!
 
@@ -45,17 +45,17 @@ Top Photo Credit: [ratterrell](https://www.flickr.com/photos/ratterrell/16460439
 ## Related Posts
 
 - [best drugstore body moisturiser](https://skincare.allwomenstalk.com/great-drugstore-body-lotions/)
-- [Top 10 Skin Care Products ...](https://skincare.allwomenstalk.com/top-skin-care-products/)
-- [7 Night Treatments for Amazing Skin ...](https://skincare.allwomenstalk.com/night-treatments-for-amazing-skin/)
-- [nivea smooth indulgence hand cream](https://skincare.allwomenstalk.com/7-great-lotions/)
+- [self tanning lotions best](https://skincare.allwomenstalk.com/self-tanning-lotions/)
+- [anti aging creams best](https://skincare.allwomenstalk.com/best-anti-aging-creams/)
 - [what is oil free moisturizer](https://skincare.allwomenstalk.com/best-oil-free-moisturizers/)
 - [what ingredients to avoid in face cream](https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/)
-- [self tanning lotions best](https://skincare.allwomenstalk.com/self-tanning-lotions/)
-- [7 Absolutely Perfect Products for Dry Skin ...](https://skincare.allwomenstalk.com/7-absolutely-perfect-products-for-dry-skin/)
+- [Top 10 Skin Care Products](https://skincare.allwomenstalk.com/top-skin-care-products/)
+- [7 Absolutely Perfect Products for Dry Skin](https://skincare.allwomenstalk.com/7-absolutely-perfect-products-for-dry-skin/)
+- [7 Night Treatments for Amazing Skin](https://skincare.allwomenstalk.com/night-treatments-for-amazing-skin/)
 - [moisturizer for summer](https://skincare.allwomenstalk.com/great-moisturizers-for-summer/)
-- [anti aging creams best](https://skincare.allwomenstalk.com/best-anti-aging-creams/)
-- [7 Ingredients for a Home Made Moisturiser ...](https://skincare.allwomenstalk.com/ingredients-for-a-home-made-moisturiser/)
-- [7 Cheap Household Products You Can Use for Beauty ...](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
+- [nivea smooth indulgence hand cream](https://skincare.allwomenstalk.com/7-great-lotions/)
+- [7 Ingredients for a Home Made Moisturiser](https://skincare.allwomenstalk.com/ingredients-for-a-home-made-moisturiser/)
+- [7 Cheap Household Products You Can Use for Beauty](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Tips to Get Rid of Cracked Heels and Dry Skin ..."
-description: "GLYCERIN and ROSE WATER; VEGETABLE OIL; BANANAS; VASELINE and LEMON JUICE; PARAFFIN WAX"
+title: "10 Tips to Get Rid of Cracked Heels and Dry Skin"
+description: "Are you looking for some tips for getting rid of cracked heels and dry skin ?"
 url: "https://skincare.allwomenstalk.com/tips-for-getting-rid-of-cracked-heels-and-dry-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 10 Tips to Get Rid of Cracked Heels and Dry Skin ...
+# 10 Tips to Get Rid of Cracked Heels and Dry Skin
 
 Are you looking for some **tips for getting rid of cracked heels and dry skin**?
 
@@ -69,18 +69,18 @@ Besides using these DIY remedies, eat foods with vitamin B3: turkey, chicken, mu
 
 ## Related Posts
 
-- [does a tan hide cellulite](https://skincare.allwomenstalk.com/make-cellulite-less-noticeable-with-these-helpful-tips-and-tricks/)
-- [how to get youthful skin](https://skincare.allwomenstalk.com/useful-tips-for-beautiful-youthful-skin/)
-- [baby shoulder dimples](https://beauty.allwomenstalk.com/steps-to-take-if-you-want-dimples/)
 - [when do tan lines go away](https://skincare.allwomenstalk.com/how-to-make-weird-tan-lines-fade-quickly/)
-- [treatyourskin](https://skincare.allwomenstalk.com/how-to-treat-your-skin-with-respect/)
-- [how to make face glow naturally overnight](https://skincare.allwomenstalk.com/simple-ways-to-make-your-skin-glow-overnight/)
-- [tissue test for skin type](https://skincare.allwomenstalk.com/how-to-do-the-tissue-test-to-determine-your-skin-type/)
 - [how to apply sunscreen to your back](https://skincare.allwomenstalk.com/pro-tips-on-how-to-put-sunscreen-your-own-back/)
-- [reverse uv damage](https://beauty.allwomenstalk.com/can-you-reverse-the-visible-signs-of-sun-damage/)
 - [things to achieve by 30](https://skincare.allwomenstalk.com/things-to-do-to-achieve-healthy-skin-in-30-days/)
-- [7 Tips on Preventing Dry Skin ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
-- [7 Tricks to Cure Dry Skin ...](https://skincare.allwomenstalk.com/tricks-to-cure-dry-skin/)
+- [baby shoulder dimples](https://beauty.allwomenstalk.com/steps-to-take-if-you-want-dimples/)
+- [how to make face glow naturally overnight](https://skincare.allwomenstalk.com/simple-ways-to-make-your-skin-glow-overnight/)
+- [treatyourskin](https://skincare.allwomenstalk.com/how-to-treat-your-skin-with-respect/)
+- [tissue test for skin type](https://skincare.allwomenstalk.com/how-to-do-the-tissue-test-to-determine-your-skin-type/)
+- [does a tan hide cellulite](https://skincare.allwomenstalk.com/make-cellulite-less-noticeable-with-these-helpful-tips-and-tricks/)
+- [reverse uv damage](https://beauty.allwomenstalk.com/can-you-reverse-the-visible-signs-of-sun-damage/)
+- [how to get youthful skin](https://skincare.allwomenstalk.com/useful-tips-for-beautiful-youthful-skin/)
+- [7 Tips on Preventing Dry Skin](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
+- [7 Tricks to Cure Dry Skin](https://skincare.allwomenstalk.com/tricks-to-cure-dry-skin/)
 
 ## Site Information
 

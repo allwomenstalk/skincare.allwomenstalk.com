@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Should Never Put on Your Face ..."
-description: "Body Lotion; Hairspray; Vinegar; Shampoo; Deodorant"
+title: "9 Things You Should Never Put on Your Face"
+description: "It’s easy to panic when you’ve run out of moisturizer or cleanser and reach for something you think might work instead, but there are some things you…"
 url: "https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-12-17"
 ---
 
-# 9 Things You Should Never Put on Your Face ...
+# 9 Things You Should Never Put on Your Face
 
 It’s easy to panic when you’ve run out of moisturizer or cleanser and reach for something you think might work instead, but there are some things you should never put on your face. The pain of going a day without moisturizer is far easier to deal with than a nasty reaction to the substitute you played. Remember this list of things you should never put on your face and go to the shops to buy what you need as soon as you can.
 
@@ -50,18 +50,18 @@ Your face is too beautiful and precious to use products that were not designed e
 
 ## Related Posts
 
-- [hotel mistakes](https://funny.allwomenstalk.com/hotel-mistakes-that-everybody-makes/)
-- [7 Traits Cheaters Possess That You Should Watch ou...](https://love.allwomenstalk.com/traits-cheaters-possess-that-you-should-watch-out-for/)
-- [things you should never say to your teenage daught...](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
-- [diy pda](https://love.allwomenstalk.com/worst-places-for-pda/)
-- [unhygienic things](https://health.allwomenstalk.com/unhygienic-things-you-do-every-day/)
-- [3 things your man won't do if he is really in love...](https://love.allwomenstalk.com/things-your-boyfriend-doesnt-want-you-to-know/)
 - [little things to get your boyfriend](https://love.allwomenstalk.com/frustrating-little-things-you-do-that-your-boyfriend-hates/)
+- [unhygienic things](https://health.allwomenstalk.com/unhygienic-things-you-do-every-day/)
+- [diy pda](https://love.allwomenstalk.com/worst-places-for-pda/)
+- [things you should never say to your teenage daughter](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
+- [7 Traits Cheaters Possess That You Should Watch out for](https://love.allwomenstalk.com/traits-cheaters-possess-that-you-should-watch-out-for/)
 - [make a man respect you](https://inspiration.allwomenstalk.com/things-you-shouldnt-do-if-you-want-a-man-to-respect-you/)
 - [superficial stuff](https://inspiration.allwomenstalk.com/superficial-things-that-wont-actually-make-you-happier/)
+- [hotel mistakes](https://funny.allwomenstalk.com/hotel-mistakes-that-everybody-makes/)
 - [what clothes should not go in the dryer](https://fashion.allwomenstalk.com/clothing-items-you-should-never-put-in-the-dryer/)
-- [8 Ingredients to Avoid in Your Skin Care Products ...](https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/)
-- [8 Things That Are Good for Your Skin ...](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
+- [3 things your man won't do if he is really in love with you](https://love.allwomenstalk.com/things-your-boyfriend-doesnt-want-you-to-know/)
+- [8 Ingredients to Avoid in Your Skin Care Products](https://skincare.allwomenstalk.com/ingredients-to-avoid-in-your-skin-care-products/)
+- [8 Things That Are Good for Your Skin](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
 
 ## Site Information
 

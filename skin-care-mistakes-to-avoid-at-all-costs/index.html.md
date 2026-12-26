@@ -1,12 +1,12 @@
 ---
-title: "7 Skin Care Mistakes to Avoid at All Costs ..."
-description: "Not Applying Sunscreen; Over-exfoliating; Sleeping in Makeup; Not Getting Enough Sleep!; Not Feeding It Properly"
+title: "7 Skin Care Mistakes to Avoid at All Costs"
+description: "It seems like every week, we’re hearing about new skin care mistakes to avoid."
 url: "https://skincare.allwomenstalk.com/skin-care-mistakes-to-avoid-at-all-costs/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Skin Care Mistakes to Avoid at All Costs ...
+# 7 Skin Care Mistakes to Avoid at All Costs
 
 It seems like every week, we’re hearing about new skin care mistakes to avoid. But a week later, there’s a new skin care tip we’re told to follow that somehow conflicts with the one from the week before. How confusing! But no worries. I’ve chatted up my dermatologist and the girls at my favorite local spa, and compiled this go-to list of skin care mistakes to avoid, each of them tried and true and written in stone, this week and next, and next...
 
@@ -42,18 +42,18 @@ Goodness, that’s a lot to remember, but now that you’ve read it once, it’l
 
 ## Related Posts
 
-- [7 New Ways to Get Gorgeous Radiant Skin ...](https://beauty.allwomenstalk.com/new-ways-to-get-gorgeous-radiant-skin/)
-- [15 Skin Care Tips and Myths to Keep in Mind ...](https://skincare.allwomenstalk.com/skin-care-tips-and-myths-to-keep-in-mind/)
-- [7 Reasons Why Your Skin Could Look Older than You ...](https://skincare.allwomenstalk.com/reasons-why-your-skin-could-look-older-than-you-are/)
+- [7 Ingenious Ways to Ensure You Get Enough Water to Glow](https://health.allwomenstalk.com/ingenious-ways-to-ensure-you-get-enough-water-to-glow/)
+- [15 Skin Care Tips and Myths to Keep in Mind](https://skincare.allwomenstalk.com/skin-care-tips-and-myths-to-keep-in-mind/)
+- [7 Amazing Ways to Get Radiant Skin for Summer](https://skincare.allwomenstalk.com/amazing-ways-to-get-radiant-skin-for-summer/)
+- [9 Fabulous Commandments of Skin Care to Religiously Follow](https://skincare.allwomenstalk.com/fabulous-commandments-of-skin-care-to-religiously-follow/)
+- [7 Reasons Why Your Skin Could Look Older than You Are](https://skincare.allwomenstalk.com/reasons-why-your-skin-could-look-older-than-you-are/)
+- [7 New Ways to Get Gorgeous Radiant Skin](https://beauty.allwomenstalk.com/new-ways-to-get-gorgeous-radiant-skin/)
+- [13 Foods That Will Clear Your Skin and Give You an Amazing Glow](https://skincare.allwomenstalk.com/foods-that-will-clear-your-skin-and-give-you-an-amazing-glow/)
+- [7 Splendid Tips for Tanning Safely Always](https://health.allwomenstalk.com/tips-for-tanning-safely/)
 - [reasons for breaking out](https://skincare.allwomenstalk.com/reasons-youre-breaking-out-and-how-you-can-stop-it/)
-- [7 Natural Ways to Combat Wrinkles without Resortin...](https://beauty.allwomenstalk.com/natural-ways-to-combat-wrinkles-without-resorting-to-botox-or-surgery/)
-- [7 Ingenious Ways to Ensure You Get Enough Water to...](https://health.allwomenstalk.com/ingenious-ways-to-ensure-you-get-enough-water-to-glow/)
-- [7 Amazing Ways to Get Radiant Skin for Summer ...](https://skincare.allwomenstalk.com/amazing-ways-to-get-radiant-skin-for-summer/)
-- [7 Splendid Tips for Tanning Safely Always ...](https://health.allwomenstalk.com/tips-for-tanning-safely/)
-- [9 Fabulous Commandments of Skin Care to Religiousl...](https://skincare.allwomenstalk.com/fabulous-commandments-of-skin-care-to-religiously-follow/)
-- [13 Foods That Will Clear Your Skin and Give You an...](https://skincare.allwomenstalk.com/foods-that-will-clear-your-skin-and-give-you-an-amazing-glow/)
-- [7 Bad Habits That Affect Your Skin ...](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
-- [7 Bad Skin Habits That You Need to Stop ...](https://skincare.allwomenstalk.com/bad-skin-habits-that-you-need-to-stop/)
+- [7 Natural Ways to Combat Wrinkles without Resorting to Botox or Surgery](https://beauty.allwomenstalk.com/natural-ways-to-combat-wrinkles-without-resorting-to-botox-or-surgery/)
+- [7 Bad Habits That Affect Your Skin](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
+- [7 Bad Skin Habits That You Need to Stop](https://skincare.allwomenstalk.com/bad-skin-habits-that-you-need-to-stop/)
 
 ## Site Information
 

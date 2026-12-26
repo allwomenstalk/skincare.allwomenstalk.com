@@ -1,12 +1,12 @@
 ---
-title: "7 Weird Places You Need to Check for Skin Cancer ..."
-description: "Eyelids; Bottoms of Your Feet; Inside of Your Mouth; Under Your Nails; Behind Your Ear"
+title: "7 Weird Places You Need to Check for Skin Cancer"
+description: "You know to check your face, shoulders and back for changes that might indicate skin cancer, but there are some weird places you need to check for skin…"
 url: "https://skincare.allwomenstalk.com/weird-places-you-need-to-check-for-skin-cancer/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-07-01"
 ---
 
-# 7 Weird Places You Need to Check for Skin Cancer ...
+# 7 Weird Places You Need to Check for Skin Cancer
 
 You know to check your face, shoulders and back for changes that might indicate skin cancer, but there are some weird places you need to check for skin cancer too. By weird, I mean places you wouldn’t normally consider would ever be prone to cancer. As a person who has had several skin biopsies in my lifetime, I can attest to how important it is to keep an eye on your entire body for signs that something isn’t right. So, without further ado, here are several weird places you need to check for skin cancer. If you see something that worries you, make an appointment with your dermatologist right away.
 
@@ -43,17 +43,17 @@ Do any of these places surprise you? The American Academy of Dermatology highly 
 ## Related Posts
 
 - [moisturizers for women in 30s](https://skincare.allwomenstalk.com/skincare-tips-for-women-in-their-30s/)
-- [This is How Girls with Gorge Skin do Their Home Fa...](https://skincare.allwomenstalk.com/essential-tips-for-getting-the-most-out-of-a-home-facial/)
-- [beach skin care](https://skincare.allwomenstalk.com/ultra-valuable-beach-skincare-tips/)
-- [how to get rid of facial hairs](https://beauty.allwomenstalk.com/ways-to-get-rid-of-facial-hair/)
-- [dermalmd blemish serum](https://skincare.allwomenstalk.com/facts-about-whiteheads-that-will-help-you-treat-them/)
-- [how to wash your face while camping](https://skincare.allwomenstalk.com/super-easy-camping-skincare-tips-you-can-use-for-the-rest-of-the-summer/)
-- [reasons to go to a dermatologist](https://skincare.allwomenstalk.com/reasons-to-visit-your-dermatologist/)
 - [how to moisturize dry face overnight](https://skincare.allwomenstalk.com/ways-to-moisturize-your-skin-overnight/)
 - [reasons for skin rashes](https://skincare.allwomenstalk.com/possible-causes-of-skin-rashes/)
+- [reasons to go to a dermatologist](https://skincare.allwomenstalk.com/reasons-to-visit-your-dermatologist/)
+- [This is How Girls with Gorge Skin do Their Home Facials](https://skincare.allwomenstalk.com/essential-tips-for-getting-the-most-out-of-a-home-facial/)
+- [dermalmd blemish serum](https://skincare.allwomenstalk.com/facts-about-whiteheads-that-will-help-you-treat-them/)
+- [how to get rid of facial hairs](https://beauty.allwomenstalk.com/ways-to-get-rid-of-facial-hair/)
+- [beach skin care](https://skincare.allwomenstalk.com/ultra-valuable-beach-skincare-tips/)
+- [how to wash your face while camping](https://skincare.allwomenstalk.com/super-easy-camping-skincare-tips-you-can-use-for-the-rest-of-the-summer/)
 - [ellen marmur](https://skincare.allwomenstalk.com/celebrity-dermatologists-and-their-skincare-advice/)
-- [7 Ways to Protect Skin around the Eyes ...](https://skincare.allwomenstalk.com/ways-to-protect-skin-around-the-eyes/)
-- [7 Ways to Protect Your Skin This Summer ...](https://allwomenstalk.com/7-ways-to-protect-your-skin-this-summer/)
+- [7 Ways to Protect Skin around the Eyes](https://skincare.allwomenstalk.com/ways-to-protect-skin-around-the-eyes/)
+- [7 Ways to Protect Your Skin This Summer](https://allwomenstalk.com/7-ways-to-protect-your-skin-this-summer/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Common Foods That Wreak Havoc on Your Skin ..."
-description: "White Bread; Salt; Dairy; Alcohol; Candy"
+title: "7 Common Foods That Wreak Havoc on Your Skin"
+description: "We rely on food to nourish us inside and out but were you aware that there are some foods that are considered the worst foods for your skin?"
 url: "https://skincare.allwomenstalk.com/common-foods-that-wreak-havoc-on-your-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 7 Common Foods That Wreak Havoc on Your Skin ...
+# 7 Common Foods That Wreak Havoc on Your Skin
 
 We rely on food to nourish us inside and out but were you aware that there are some foods that are considered the worst foods for your skin? There’s a lot of controversy over whether the food we eat can affect our skin but there’s no harm in learning more about it, right? There are lots of bad foods for your skin, you should know what they are so you can make smart choices about eating them. Keep reading this list of 8 common foods that can spell trouble for skin to avoid any bad reactions!
 
@@ -40,22 +40,20 @@ I think it’s safe to say that a can of Spam or a hot dog isn’t going to do s
 
 These seven worst foods for skin can all cause trouble for our complexions, so ensure that they only make the occasional appearance in your diet. Wholesome, unprocessed foods and water are always a sure bet so feel free to get your fill of fresh foods! Have you ever abstained from eating a certain food for your skin’s sake? What are your favorite [foods for healthy skin](https://food.allwomenstalk.com/yummy-foods-that-are-good-for-your-skin/)?
 
-Top Image Source: _astateofsteez.tumblr.com_
-
 ## Related Posts
 
 - [primer for acne scars](https://skincare.allwomenstalk.com/effective-tips-for-conealing-acne-scars/)
 - [how to get good skin in a week](https://beauty.allwomenstalk.com/ways-to-improve-the-look-of-your-skin-in-a-week/)
 - [correct order to do skincare](https://skincare.allwomenstalk.com/tips-on-how-to-apply-your-skincare-products-in-the-correct-order/)
 - [dry skin in knees](https://skincare.allwomenstalk.com/tips-to-take-care-of-dry-skin-on-your-knees-and-elbows/)
-- [witch hazel benefits for the face](https://skincare.allwomenstalk.com/reasons-to-add-witch-hazel-in-your-skin-care-routine/)
-- [does cold showers cause acne](https://skincare.allwomenstalk.com/helpful-tricks-and-tips-for-keratosis-pilaris/)
-- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
-- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
 - [best ways to exfoliate skin](https://skincare.allwomenstalk.com/inventive-ways-to-exfoliate-your-skin/)
+- [witch hazel benefits for the face](https://skincare.allwomenstalk.com/reasons-to-add-witch-hazel-in-your-skin-care-routine/)
+- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
+- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
+- [does cold showers cause acne](https://skincare.allwomenstalk.com/helpful-tricks-and-tips-for-keratosis-pilaris/)
 - [baking soda uses for skin](https://skincare.allwomenstalk.com/ways-to-get-beautiful-skin-with-baking-soda/)
-- [7 Things to Eat for Good Skin ...](https://skincare.allwomenstalk.com/7-things-to-eat-for-good-skin/)
-- [7 Ways to Eat for Better Skin ...](https://skincare.allwomenstalk.com/ways-to-eat-for-better-skin/)
+- [7 Things to Eat for Good Skin](https://skincare.allwomenstalk.com/7-things-to-eat-for-good-skin/)
+- [7 Ways to Eat for Better Skin](https://skincare.allwomenstalk.com/ways-to-eat-for-better-skin/)
 
 ## Site Information
 

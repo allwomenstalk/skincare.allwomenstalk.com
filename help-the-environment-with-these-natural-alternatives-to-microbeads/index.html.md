@@ -1,12 +1,12 @@
 ---
-title: "Help the Environment with These Natural Alternatives to Microbeads ..."
-description: "Brown Sugar and Honey; Oats; Yoghurt"
+title: "Help the Environment with These Natural Alternatives to Microbeads"
+description: "Microbeads have been banned in personal care products in the USA and Europe but there are still old products left on shelves and in our own…"
 url: "https://skincare.allwomenstalk.com/help-the-environment-with-these-natural-alternatives-to-microbeads/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Help the Environment with These Natural Alternatives to Microbeads ...
+# Help the Environment with These Natural Alternatives to Microbeads
 
 Microbeads have been banned in personal care products in the USA and Europe but there are still old products left on shelves and in our own vanities/bathroom cabinets. If you don’t know what microbeads are by name, then you will know them by nature. They are the little ball type things that you can probably find in the majority of the bath and shower products that you own, the little balls that are intended to provide things like exfoliation and extra scrubbing sensations for your body. These feelings might be good at the moment, but the sad truth is that the plastic that microbeads are made from ends up going down your drain and adding to the insanely huge problem of plastic in the environment. They make their way to the ocean where they end up becoming “food” for the fishes and other marine creatures- not good! Here is how you can help the environment by stopping using your products that contain them. Here are some **natural alternatives to microbeads**.
 
@@ -24,18 +24,18 @@ There is lots of lactic acid naturally found in yoghurt that is actually used in
 
 ## Related Posts
 
-- [5 Easy Tips for Keeping Your Drawers Organized ...](https://diy.allwomenstalk.com/easy-tips-to-organize-your-drawers/)
-- [5 Easy Ways to Make More Storage Space in Your Bed...](https://diy.allwomenstalk.com/easy-ways-to-make-storage-space-in-the-bedroom/)
-- [5 Stylish Ways to Help save the Ocean ...](https://lifestyle.allwomenstalk.com/stylish-ways-to-help-save-the-ocean/)
-- [How to Make Your Dorm Room Go Green ...](https://teen.allwomenstalk.com/how-to-make-your-dorm-room-go-green/)
-- [How to Overcome Sentimentality to De-Clutter Your ...](https://diy.allwomenstalk.com/how-to-overcome-sentimentality-to-de-clutter-your-home/)
-- [5 Easy Changes for the Lazy Girl to Go Green ...](https://lifestyle.allwomenstalk.com/easy-ways-to-go-green-for-the-lazy-girl/)
+- [5 Easy Changes for the Lazy Girl to Go Green](https://lifestyle.allwomenstalk.com/easy-ways-to-go-green-for-the-lazy-girl/)
+- [5 Easy Tips for Keeping Your Drawers Organized](https://diy.allwomenstalk.com/easy-tips-to-organize-your-drawers/)
+- [5 Simple Tricks to Make Your Home Look Better in Just 10 Minutes](https://diy.allwomenstalk.com/simple-tricks-to-make-your-home-look-better-in-just-10-minutes/)
+- [5 Easy Ways to Make More Storage Space in Your Bedroom](https://diy.allwomenstalk.com/easy-ways-to-make-storage-space-in-the-bedroom/)
 - [tidiest](https://diy.allwomenstalk.com/organizing-tips-for-your-tidiest-home-yet/)
+- [How to Make Your Dorm Room Go Green](https://teen.allwomenstalk.com/how-to-make-your-dorm-room-go-green/)
 - [ways to reduce waste from earth](https://lifestyle.allwomenstalk.com/ways-to-reduce-waste-and-help-preserve-the-planet/)
-- [How to Declutter Your House and Have Fun While Doi...](https://diy.allwomenstalk.com/how-to-declutter-your-house-and-have-fun-while-doing-it/)
-- [5 Simple Tricks to Make Your Home Look Better in J...](https://diy.allwomenstalk.com/simple-tricks-to-make-your-home-look-better-in-just-10-minutes/)
-- [7 Alternatives to Chemical-Based Shampoo ...](https://beauty.allwomenstalk.com/alternatives-to-chemical-based-shampoo/)
-- [7 Homemade Natural Cleaners ...](https://allwomenstalk.com/7-homemade-natural-cleaners/)
+- [5 Stylish Ways to Help save the Ocean](https://lifestyle.allwomenstalk.com/stylish-ways-to-help-save-the-ocean/)
+- [How to Overcome Sentimentality to De-Clutter Your Home](https://diy.allwomenstalk.com/how-to-overcome-sentimentality-to-de-clutter-your-home/)
+- [How to Declutter Your House and Have Fun While Doing It](https://diy.allwomenstalk.com/how-to-declutter-your-house-and-have-fun-while-doing-it/)
+- [7 Alternatives to Chemical-Based Shampoo](https://beauty.allwomenstalk.com/alternatives-to-chemical-based-shampoo/)
+- [7 Homemade Natural Cleaners](https://allwomenstalk.com/7-homemade-natural-cleaners/)
 
 ## Site Information
 

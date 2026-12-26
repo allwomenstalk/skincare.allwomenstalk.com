@@ -1,12 +1,12 @@
 ---
-title: "7 Skin Cancer Symptoms You Might Not Catch ..."
-description: "Dry Skin Patches; Sudden Bleeding; Color Changes; Streaks under Your Nails; Irregular Border"
+title: "7 Skin Cancer Symptoms You Might Not Catch"
+description: "After 22 biopsies since my early 20s, I’ve become hyper vigilant about skin cancer symptoms."
 url: "https://skincare.allwomenstalk.com/skin-cancer-symptoms-you-might-not-catch/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Skin Cancer Symptoms You Might Not Catch ...
+# 7 Skin Cancer Symptoms You Might Not Catch
 
 After 22 biopsies since my early 20s, I’ve become hyper vigilant about skin cancer symptoms. You probably know that a funny looking mole warrants a check by the dermatologist, but there are plenty of other skin cancer symptoms that you might not be aware of. That’s why I put together this list. If I can help you spot a potential problem, I’ll feel great and so will you. Anytime you have something weird going on with your skin, you should definitely get it looked at right away.
 
@@ -42,18 +42,18 @@ Do you monitor your skin? I try to keep a close eye on mine just in case. Fortun
 
 ## Related Posts
 
-- [7 Reasons to Be Cautious of Soy Products ...](https://food.allwomenstalk.com/reasons-to-be-cautious-of-soy-products/)
-- [7 Negative Effects of Antibiotics on Your Health ....](https://health.allwomenstalk.com/negative-effects-of-antibiotics-on-your-health/)
-- [7 Oral Hygiene Basics to Remember Every Day ...](https://health.allwomenstalk.com/oral-hygiene-basics-to-remember-every-day/)
-- [7 Myths of Bipolar Disorder That Aren't True ...](https://health.allwomenstalk.com/myths-of-bipolar-disorder-that-arent-true/)
-- [7 Things You Need to Know about Strokes ...](https://health.allwomenstalk.com/things-you-need-to-know-about-strokes/)
-- [7 Facts about Toner to Help You Decide if You Need...](https://skincare.allwomenstalk.com/facts-about-toner-to-help-you-decide-if-you-need-it-or-not/)
-- [9 Common Health Problems Caused by a Systemic Yeas...](https://health.allwomenstalk.com/common-health-problems-caused-by-a-systemic-yeast-infection/)
-- [7 Possible Causes of a Toothache ...](https://health.allwomenstalk.com/possible-causes-of-a-toothache/)
-- [7 Common Misconceptions about ADD/ADHD ...](https://health.allwomenstalk.com/common-misconceptions-about-addadhd/)
-- [7 Current & Popular Pseudoscience Trends Worth Exp...](https://health.allwomenstalk.com/current-popular-pseudoscience-trends-worth-exploring-and-questioning/)
-- [7 Ways to Stay Cancer Free ...](https://health.allwomenstalk.com/7-ways-to-stay-cancer-free/)
-- [8 Signs of Breast Cancer ...](https://health.allwomenstalk.com/8-signs-of-breast-cancer/)
+- [7 Negative Effects of Antibiotics on Your Health](https://health.allwomenstalk.com/negative-effects-of-antibiotics-on-your-health/)
+- [7 Reasons to Be Cautious of Soy Products](https://food.allwomenstalk.com/reasons-to-be-cautious-of-soy-products/)
+- [7 Facts about Toner to Help You Decide if You Need It or Not](https://skincare.allwomenstalk.com/facts-about-toner-to-help-you-decide-if-you-need-it-or-not/)
+- [9 Common Health Problems Caused by a Systemic Yeast Infection](https://health.allwomenstalk.com/common-health-problems-caused-by-a-systemic-yeast-infection/)
+- [7 Common Misconceptions about ADD/ADHD](https://health.allwomenstalk.com/common-misconceptions-about-addadhd/)
+- [7 Oral Hygiene Basics to Remember Every Day](https://health.allwomenstalk.com/oral-hygiene-basics-to-remember-every-day/)
+- [7 Current & Popular Pseudoscience Trends Worth Exploring and Questioning](https://health.allwomenstalk.com/current-popular-pseudoscience-trends-worth-exploring-and-questioning/)
+- [7 Myths of Bipolar Disorder That Aren't True](https://health.allwomenstalk.com/myths-of-bipolar-disorder-that-arent-true/)
+- [7 Things You Need to Know about Strokes](https://health.allwomenstalk.com/things-you-need-to-know-about-strokes/)
+- [7 Possible Causes of a Toothache](https://health.allwomenstalk.com/possible-causes-of-a-toothache/)
+- [7 Ways to Stay Cancer Free](https://health.allwomenstalk.com/7-ways-to-stay-cancer-free/)
+- [8 Signs of Breast Cancer](https://health.allwomenstalk.com/8-signs-of-breast-cancer/)
 
 ## Site Information
 

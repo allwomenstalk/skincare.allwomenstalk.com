@@ -41,7 +41,7 @@ Finding the right top skincare products that work for you isn't always the easie
 ## 5. Imperialis Moisturizers
 
 _ **Price:** $23.95 at lushusa.com_
-Part of my skincare treatment is having the very best moisturizer ��� and for me, it all boils down to Imperialis! For real chicas, this is one moisturizer that is at the top of my list of 'top skincare products that I can't live without'! It smells incredible, stops all of my dry skin and soothes all of my irritations.
+Part of my skincare treatment is having the very best moisturizer – and for me, it all boils down to Imperialis! For real chicas, this is one moisturizer that is at the top of my list of 'top skincare products that I can't live without'! It smells incredible, stops all of my dry skin and soothes all of my irritations.
 
 ## 6. Enchanted Eye Cream
 

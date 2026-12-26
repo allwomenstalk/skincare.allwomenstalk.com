@@ -1,12 +1,12 @@
 ---
-title: "9 Super Effective Ways to Treat Yucky Razor Burn for Girls Needing Nice, Smooth Legs ..."
-description: "Apple Cider Vinegar; Cucumber; Ice Cubes; Aspirin; Yoghurt"
+title: "9 Super Effective Ways to Treat Yucky Razor Burn for Girls Needing Nice, Smooth Legs"
+description: "Ow ow ow! You've shaved your legs (or other parts of your body), and now you've got horrid razor bumps."
 url: "https://skincare.allwomenstalk.com/effective-ways-to-treat-razor-bumps/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2019-01-24"
 ---
 
-# 9 Super Effective Ways to Treat Yucky Razor Burn for Girls Needing Nice, Smooth Legs ...
+# 9 Super Effective Ways to Treat Yucky Razor Burn for Girls Needing Nice, Smooth Legs
 
 Ow ow ow! You've shaved your legs (or other parts of your body), and now you've got horrid razor bumps. They get sore and itchy, and you're tempted to scratch, which will only make things worse. It's best to avoid getting them in the first place, by using a fresh blade and soap or shaving cream. But what can you do if you do get razor bumps? Here are some simple and effective ways to help …
 
@@ -52,16 +52,16 @@ So don't panic if you get razor burn - with these simple household items you can
 
 - [makeup for big pores](https://skincare.allwomenstalk.com/huge-pores-heres-how-to-deal-with-them/)
 - [acne hacks](https://skincare.allwomenstalk.com/acne-infographics-that-will-save-your-skin/)
-- [how to look fresh in the morning](https://skincare.allwomenstalk.com/ways-to-wake-up-with-glowing-skin/)
-- [dior primer price](https://skincare.allwomenstalk.com/primer-tricks-thatll-make-your-skin-sexier/)
-- [bas skin](https://skincare.allwomenstalk.com/whats-the-cause-behind-your-bad-skin-days/)
-- [what habits cause acne](https://skincare.allwomenstalk.com/daily-habits-that-make-you-more-likely-to-develop-acne/)
-- [fassure](https://skincare.allwomenstalk.com/the-secret-to-getting-rid-of-acne-once-and-for-all/)
 - [nibble earlobe](https://love.allwomenstalk.com/spots-on-his-body-you-shouldnt-ignore/)
-- [natural makeup teenager](https://skincare.allwomenstalk.com/copy-these-teen-skincare-tips-to-look-like-a-ten/)
+- [dior primer price](https://skincare.allwomenstalk.com/primer-tricks-thatll-make-your-skin-sexier/)
+- [how to look fresh in the morning](https://skincare.allwomenstalk.com/ways-to-wake-up-with-glowing-skin/)
+- [what habits cause acne](https://skincare.allwomenstalk.com/daily-habits-that-make-you-more-likely-to-develop-acne/)
 - [chinese eyes gif](https://skincare.allwomenstalk.com/tips-for-taking-care-of-the-delicate-skin-around-your-eyes/)
-- [8 Homemade Beauty Treatments That Really Work ...](https://allwomenstalk.com/8-homemade-beauty-treatments-that-really-work/)
-- [7 Weird and Wonderful Beauty Treatments ...](https://allwomenstalk.com/7-weird-and-wonderful-beauty-treatments/)
+- [bas skin](https://skincare.allwomenstalk.com/whats-the-cause-behind-your-bad-skin-days/)
+- [fassure](https://skincare.allwomenstalk.com/the-secret-to-getting-rid-of-acne-once-and-for-all/)
+- [natural makeup teenager](https://skincare.allwomenstalk.com/copy-these-teen-skincare-tips-to-look-like-a-ten/)
+- [8 Homemade Beauty Treatments That Really Work](https://allwomenstalk.com/8-homemade-beauty-treatments-that-really-work/)
+- [7 Weird and Wonderful Beauty Treatments](https://allwomenstalk.com/7-weird-and-wonderful-beauty-treatments/)
 
 ## Site Information
 

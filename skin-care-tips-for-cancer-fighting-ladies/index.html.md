@@ -1,12 +1,12 @@
 ---
-title: "7 Skin Care Tips for Cancer Fighting Ladies ..."
-description: "Prepare; Be Gentle; Watch the Temp; Use a Good Moisturizer; Try an Ammonium Lactate Cream"
+title: "7 Skin Care Tips for Cancer Fighting Ladies"
+description: "Since you first heard your diagnosis - cancer - your life has been a frightening whirlwind."
 url: "https://skincare.allwomenstalk.com/skin-care-tips-for-cancer-fighting-ladies/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 7 Skin Care Tips for Cancer Fighting Ladies ...
+# 7 Skin Care Tips for Cancer Fighting Ladies
 
 Since you first heard your diagnosis - cancer - your life has been a frightening whirlwind. You’re a fighter, you’ve got hope, and you’re starting chemo soon. You feel a little shallow and silly worrying about your looks, though, when you have so many other things to worry about, but set aside that guilt, sweetie. It’s natural. We women invest a lot of our self-image based on our appearance, so if you’re worried about skin care during chemo, I can help. Here are 7 skin care tips for cancer fighting warriors, like you.
 
@@ -40,22 +40,20 @@ This is a tip for skin care during chemo that’s good to keep in mind even when
 
 You might be lucky, my warrior friend, and your skin may not change at all during chemo, but if it does, you’re prepared. Try to remember that these changes are temporary, and as soon as your cancer is gone, you’ll be back to worrying about that silly breakout before your period and how to fade your freckles. Until then, I hope these tips will help, and I’d love to see what other ideas you survivors have to share!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/33113251)
-
 ## Related Posts
 
-- [8 Skin Sins You Can't Stop Committing ...](https://skincare.allwomenstalk.com/skin-sins-you-cant-stop-committing/)
-- [9 All-Natural Ways to Protect the Skin around Your...](https://skincare.allwomenstalk.com/all-natural-ways-to-protect-the-skin-around-your-eyes/)
-- [7 Helpful Tips on Giving Yourself a Facial Massage...](https://skincare.allwomenstalk.com/helpful-tips-on-giving-yourself-a-facial-massage/)
-- [8 Possible Causes of Skin Disorders ...](https://skincare.allwomenstalk.com/possible-causes-of-skin-disorders/)
-- [7 Little Known Ways to Brighten up Underarms ...](https://skincare.allwomenstalk.com/little-known-ways-to-brighten-up-underarms/)
-- [7 Helpful Skin Care Tips for Siblings ...](https://skincare.allwomenstalk.com/helpful-skin-care-tips-for-siblings/)
-- [8 Pointers on Caring for the Skin around Your Eyes...](https://skincare.allwomenstalk.com/pointers-on-caring-for-the-skin-around-your-eyes/)
-- [7 Genius Ways to Get Beautiful Skin on a Budget .....](https://skincare.allwomenstalk.com/genius-ways-to-get-beautiful-skin-on-a-budget/)
-- [7 Essential Ways to Take Care of Your Skin ...](https://skincare.allwomenstalk.com/essential-ways-to-take-care-of-your-skin/)
-- [7 DIY Blemish Busters to Try ...](https://skincare.allwomenstalk.com/diy-blemish-busters-to-try/)
-- [7 Skincare Tips for Summer ...](https://skincare.allwomenstalk.com/skincare-tips-for-summer/)
-- [6 anti Aging Skin Care Tips ...](https://allwomenstalk.com/6-anti-aging-skin-care-tips/)
+- [7 Essential Ways to Take Care of Your Skin](https://skincare.allwomenstalk.com/essential-ways-to-take-care-of-your-skin/)
+- [7 Genius Ways to Get Beautiful Skin on a Budget](https://skincare.allwomenstalk.com/genius-ways-to-get-beautiful-skin-on-a-budget/)
+- [8 Pointers on Caring for the Skin around Your Eyes](https://skincare.allwomenstalk.com/pointers-on-caring-for-the-skin-around-your-eyes/)
+- [7 Helpful Skin Care Tips for Siblings](https://skincare.allwomenstalk.com/helpful-skin-care-tips-for-siblings/)
+- [7 Little Known Ways to Brighten up Underarms](https://skincare.allwomenstalk.com/little-known-ways-to-brighten-up-underarms/)
+- [8 Possible Causes of Skin Disorders](https://skincare.allwomenstalk.com/possible-causes-of-skin-disorders/)
+- [7 Helpful Tips on Giving Yourself a Facial Massage](https://skincare.allwomenstalk.com/helpful-tips-on-giving-yourself-a-facial-massage/)
+- [9 All-Natural Ways to Protect the Skin around Your Eyes](https://skincare.allwomenstalk.com/all-natural-ways-to-protect-the-skin-around-your-eyes/)
+- [8 Skin Sins You Can't Stop Committing](https://skincare.allwomenstalk.com/skin-sins-you-cant-stop-committing/)
+- [7 DIY Blemish Busters to Try](https://skincare.allwomenstalk.com/diy-blemish-busters-to-try/)
+- [7 Skincare Tips for Summer](https://skincare.allwomenstalk.com/skincare-tips-for-summer/)
+- [6 anti Aging Skin Care Tips](https://allwomenstalk.com/6-anti-aging-skin-care-tips/)
 
 ## Site Information
 

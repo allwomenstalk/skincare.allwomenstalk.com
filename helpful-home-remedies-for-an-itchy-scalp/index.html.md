@@ -1,12 +1,12 @@
 ---
-title: "8 Helpful Home Remedies for an Itchy Scalp ..."
-description: "Baking Soda; Avocado & Banana; Apple Cider Vinegar; Witch Hazel; Lemon Juice"
+title: "8 Helpful Home Remedies for an Itchy Scalp"
+description: "If you’re searching for some home remedies for an itchy scalp, look no further!"
 url: "https://skincare.allwomenstalk.com/helpful-home-remedies-for-an-itchy-scalp/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2021-07-26"
 ---
 
-# 8 Helpful Home Remedies for an Itchy Scalp ...
+# 8 Helpful Home Remedies for an Itchy Scalp
 
 If you’re searching for some home remedies for an itchy scalp, look no further! I’ve rounded up eight simple and helpful home remedies that can help soothe and calm a dry, itchy scalp. Having an itchy scalp can be awkward, not to mention very uncomfortable. So if you’re looking for ways to save some money or just want to take a simpler route to getting relief, check out these helpful home remedies for an itchy scalp!
 
@@ -46,18 +46,18 @@ There are many ways you can treat an itchy scalp and now we know that we don’t
 
 ## Related Posts
 
-- [herbs for yeast overgrowth](https://health.allwomenstalk.com/magical-herbs-to-fight-yeast-in-the-body/)
-- [does vinegar help sunburn](https://skincare.allwomenstalk.com/soothing-and-natural-ways-to-relieve-sunburn/)
+- [how to deal with a bad tattoo](https://beauty.allwomenstalk.com/ways-to-get-rid-of-a-bad-tattoo/)
 - [lemon and baking soda for acne](https://beauty.allwomenstalk.com/home-remedies-for-acne/)
 - [what can make your teeth whiter](https://beauty.allwomenstalk.com/natural-ways-to-whiten-your-teeth/)
-- [pregnant women candle](https://parenting.allwomenstalk.com/remedies-for-morning-sickness/)
-- [whole foods rescue remedy](https://health.allwomenstalk.com/bach-flower-remedies-groups-and-remedy-options/)
 - [ideas to drink more water](https://health.allwomenstalk.com/ways-to-drink-more-water/)
-- [how to deal with a bad tattoo](https://beauty.allwomenstalk.com/ways-to-get-rid-of-a-bad-tattoo/)
+- [pregnant women candle](https://parenting.allwomenstalk.com/remedies-for-morning-sickness/)
 - [seaweed baths for weight loss](https://health.allwomenstalk.com/incredible-natural-ways-to-fight-cellulite/)
+- [does vinegar help sunburn](https://skincare.allwomenstalk.com/soothing-and-natural-ways-to-relieve-sunburn/)
+- [herbs for yeast overgrowth](https://health.allwomenstalk.com/magical-herbs-to-fight-yeast-in-the-body/)
+- [whole foods rescue remedy](https://health.allwomenstalk.com/bach-flower-remedies-groups-and-remedy-options/)
 - [ocean potion with lidocaine](https://skincare.allwomenstalk.com/sure-fire-ways-to-deal-with-sunburn/)
-- [8 Remedies to Fight Dandruff ...](https://hair.allwomenstalk.com/8-remedies-to-fight-dandruff/)
-- [7 Ways to Remedy a Dry Scalp ...](https://hair.allwomenstalk.com/ways-to-remedy-a-dry-scalp/)
+- [8 Remedies to Fight Dandruff](https://hair.allwomenstalk.com/8-remedies-to-fight-dandruff/)
+- [7 Ways to Remedy a Dry Scalp](https://hair.allwomenstalk.com/ways-to-remedy-a-dry-scalp/)
 
 ## Site Information
 

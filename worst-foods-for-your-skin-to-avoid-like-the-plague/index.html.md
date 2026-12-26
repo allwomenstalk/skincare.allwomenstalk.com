@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Foods for Your Skin to Avoid like the Plague ..."
-description: "Salt; Sugar; White Bread; Dairy; Processed Foods"
+title: "7 Worst Foods for Your Skin to Avoid like the Plague"
+description: "Our skin is a reflection of our overall health, so it makes sense that there are such things as the worst foods for your skin."
 url: "https://skincare.allwomenstalk.com/worst-foods-for-your-skin-to-avoid-like-the-plague/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 7 Worst Foods for Your Skin to Avoid like the Plague ...
+# 7 Worst Foods for Your Skin to Avoid like the Plague
 
 Our skin is a reflection of our overall health, so it makes sense that there are such things as the worst foods for your skin. While there are lot of factors that contribute to the way our skin looks, consuming too much of the wrong type of foods can definitely contribute to skin problems like acne or unhealthy looking skin. If you think your diet might be affecting your complexion, take a look at the seven worst foods for your skin.
 
@@ -56,18 +56,18 @@ What do you think of these seven worst foods for your skin? Were you surprised t
 
 ## Related Posts
 
-- [7 Things That Make Dry Skin Worse That You May Be ...](https://skincare.allwomenstalk.com/things-that-make-dry-skin-worse-that-you-may-be-unaware-of/)
-- [get great skin](https://skincare.allwomenstalk.com/ways-to-achieve-great-skin/)
-- [7 Ways Your Diet Affects Your Skin ...](https://diet.allwomenstalk.com/ways-your-diet-affects-your-skin/)
-- [7 Things to do for Great Skin Everyday ...](https://skincare.allwomenstalk.com/things-to-do-for-great-skin-everyday/)
-- [7 Fabulous Tips on How to Be Your Own Dermatologis...](https://skincare.allwomenstalk.com/fabulous-tips-on-how-to-be-your-own-dermatologist/)
-- [9 Essential Treatments That Will Keep You from Cla...](https://skincare.allwomenstalk.com/essential-treatments-that-will-keep-you-from-clawing-at-your-skin/)
-- [7 Common Skincare Mistakes to Avoid like the Plagu...](https://skincare.allwomenstalk.com/common-skincare-mistakes-to-avoid-like-the-plague/)
-- [7 Great Ways to Fight Itchy, Dry Winter Skin ...](https://skincare.allwomenstalk.com/great-ways-to-fight-itchy-dry-winter-skin/)
-- [10 Ways to Detox Your Skin and Feel Rejuvenated .....](https://skincare.allwomenstalk.com/ways-to-detox-your-skin-and-feel-rejuvenated/)
 - [ways to keep skin clear](https://skincare.allwomenstalk.com/easy-ways-to-keep-your-skin-clear/)
-- [7 Things to Eat for Good Skin ...](https://skincare.allwomenstalk.com/7-things-to-eat-for-good-skin/)
-- [7 Ways to Eat for Better Skin ...](https://skincare.allwomenstalk.com/ways-to-eat-for-better-skin/)
+- [10 Ways to Detox Your Skin and Feel Rejuvenated](https://skincare.allwomenstalk.com/ways-to-detox-your-skin-and-feel-rejuvenated/)
+- [7 Common Skincare Mistakes to Avoid like the Plague](https://skincare.allwomenstalk.com/common-skincare-mistakes-to-avoid-like-the-plague/)
+- [7 Things to do for Great Skin Everyday](https://skincare.allwomenstalk.com/things-to-do-for-great-skin-everyday/)
+- [7 Ways Your Diet Affects Your Skin](https://diet.allwomenstalk.com/ways-your-diet-affects-your-skin/)
+- [get great skin](https://skincare.allwomenstalk.com/ways-to-achieve-great-skin/)
+- [7 Things That Make Dry Skin Worse That You May Be Unaware of](https://skincare.allwomenstalk.com/things-that-make-dry-skin-worse-that-you-may-be-unaware-of/)
+- [9 Essential Treatments That Will Keep You from Clawing at Your Skin](https://skincare.allwomenstalk.com/essential-treatments-that-will-keep-you-from-clawing-at-your-skin/)
+- [7 Fabulous Tips on How to Be Your Own Dermatologist](https://skincare.allwomenstalk.com/fabulous-tips-on-how-to-be-your-own-dermatologist/)
+- [7 Great Ways to Fight Itchy, Dry Winter Skin](https://skincare.allwomenstalk.com/great-ways-to-fight-itchy-dry-winter-skin/)
+- [7 Things to Eat for Good Skin](https://skincare.allwomenstalk.com/7-things-to-eat-for-good-skin/)
+- [7 Ways to Eat for Better Skin](https://skincare.allwomenstalk.com/ways-to-eat-for-better-skin/)
 
 ## Site Information
 

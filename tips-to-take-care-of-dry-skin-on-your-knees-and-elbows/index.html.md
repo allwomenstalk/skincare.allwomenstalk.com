@@ -1,12 +1,12 @@
 ---
-title: "8 Tips to Take Care of Dry Skin on Your Knees and Elbows ..."
-description: "Exfoliate; Avoid Hot Water; Protect Them!; Use an Emollient; Apply Lotion after Showering"
+title: "8 Tips to Take Care of Dry Skin on Your Knees and Elbows"
+description: "This is the worst time of year for people with dry skin on their knees and elbows… the cold temperature, the dry air, the terrible wind!"
 url: "https://skincare.allwomenstalk.com/tips-to-take-care-of-dry-skin-on-your-knees-and-elbows/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2012-11-02"
 ---
 
-# 8 Tips to Take Care of Dry Skin on Your Knees and Elbows ...
+# 8 Tips to Take Care of Dry Skin on Your Knees and Elbows
 
 This is the worst time of year for people with dry skin on their knees and elbows… the cold temperature, the dry air, the terrible wind! They all conspire to make your skin itchy, flaky, dry, and cracked, especially on your hard-working elbows and knees. But it doesn’t have to stay that way. How to treat the dry skin on your knees and elbows? I can help. I’ve suffered for years before figuring it out (and getting some help from my dermatologist). Here are 8 tips to take care of dry skin on knees and elbows.
 
@@ -46,18 +46,18 @@ I hope my tips have given you hope, and a little inspiration… because it’s t
 
 ## Related Posts
 
-- [how to clear hormonal.acne](https://skincare.allwomenstalk.com/ways-to-treat-hormonal-acne/)
-- [exfoliate benefits](https://skincare.allwomenstalk.com/top-notch-benefits-of-exfoliating-your-skin/)
-- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
-- [witch hazel benefits for the face](https://skincare.allwomenstalk.com/reasons-to-add-witch-hazel-in-your-skin-care-routine/)
-- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
-- [baking soda uses for skin](https://skincare.allwomenstalk.com/ways-to-get-beautiful-skin-with-baking-soda/)
 - [best ways to exfoliate skin](https://skincare.allwomenstalk.com/inventive-ways-to-exfoliate-your-skin/)
-- [aging oily skin](https://skincare.allwomenstalk.com/best-anti-aging-tips-for-oily-skin/)
+- [witch hazel benefits for the face](https://skincare.allwomenstalk.com/reasons-to-add-witch-hazel-in-your-skin-care-routine/)
+- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
+- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
 - [does cold showers cause acne](https://skincare.allwomenstalk.com/helpful-tricks-and-tips-for-keratosis-pilaris/)
+- [baking soda uses for skin](https://skincare.allwomenstalk.com/ways-to-get-beautiful-skin-with-baking-soda/)
 - [milk of magnesia for oily skin](https://skincare.allwomenstalk.com/amazing-tips-to-calm-an-oily-t-zone/)
-- [7 Tips on Preventing Dry Skin ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
-- [7 Tips on Preventing Skin Dehydration ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
+- [how to clear hormonal.acne](https://skincare.allwomenstalk.com/ways-to-treat-hormonal-acne/)
+- [aging oily skin](https://skincare.allwomenstalk.com/best-anti-aging-tips-for-oily-skin/)
+- [exfoliate benefits](https://skincare.allwomenstalk.com/top-notch-benefits-of-exfoliating-your-skin/)
+- [7 Tips on Preventing Dry Skin](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
+- [7 Tips on Preventing Skin Dehydration](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
 
 ## Site Information
 

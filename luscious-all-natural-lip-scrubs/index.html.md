@@ -1,12 +1,12 @@
 ---
-title: "9 Luscious All-Natural Lip Scrubs ..."
-description: "Scent-ual Lip Scrub; DIY Sugar Lip Scrub; Coffee Scrub; Mint Lip Scrub; Oh so Coco Lip Scrub"
+title: "9 Luscious All-Natural Lip Scrubs"
+description: "Natural lip scrubs leave your pout pretty, supple, and smooth. Those traits are important this time of year."
 url: "https://skincare.allwomenstalk.com/luscious-all-natural-lip-scrubs/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# 9 Luscious All\-Natural Lip Scrubs ...
+# 9 Luscious All\-Natural Lip Scrubs
 
 Natural lip scrubs leave your pout pretty, supple, and smooth. Those traits are important this time of year. It's winter, after all. It's cold and it's windy, so I bet a lot of you are suffering from chapped lips because of the weather. While I could have gone looking for store bought scrubs, I decided to go the homemade route instead. DIY beauty products are fun and inexpensive, after all, and you know exactly what's going into them. So now I'm bringing you the simple, easy recipes to 9 luscious, natural lip scrubs!
 
@@ -194,18 +194,18 @@ I love making lip scrubs. They're excellent gifts for friends but it's nice know
 
 ## Related Posts
 
-- [how to get chapstick out of hair](https://beauty.allwomenstalk.com/surprising-uses-for-lip-balm-other-than-on-your-lips/)
-- [vegan lip balms](https://makeup.allwomenstalk.com/all-natural-organic-vegan-lip-balms-that-you-must-try/)
 - [girl long lipstick](https://makeup.allwomenstalk.com/top-long-lasting-lip-colors/)
-- [josie maran embrace it honey lipstick](https://makeup.allwomenstalk.com/luscious-lipsticks-for-summer-that-youre-gonna-love/)
 - [what can i use instead of lipstick](https://beauty.allwomenstalk.com/gorgeous-alternatives-to-lipstick-to-try/)
-- [mac derriere](https://makeup.allwomenstalk.com/gorgeous-autumn-lipsticks-to-wear-this-season/)
-- [feed lips pure 09 shimmer](https://makeup.allwomenstalk.com/decadent-drugstore-lip-glosses-you-have-to-try/)
+- [luxury lip care](https://beauty.allwomenstalk.com/luxury-lip-balms-that-are-worth-the-money/)
 - [loreal paris riche le stylo smoky neon](https://makeup.allwomenstalk.com/neon-lipstick-colors-to-try/)
 - [best lipstick for work](https://makeup.allwomenstalk.com/awesome-lipsticks-appropriate-for-work/)
-- [luxury lip care](https://beauty.allwomenstalk.com/luxury-lip-balms-that-are-worth-the-money/)
-- [7 Facial Scrubs I Love ...](https://skincare.allwomenstalk.com/facial-scrubs-i-love/)
-- [10 Best Body Scrubs ...](https://allwomenstalk.com/10-best-body-scrubs/)
+- [feed lips pure 09 shimmer](https://makeup.allwomenstalk.com/decadent-drugstore-lip-glosses-you-have-to-try/)
+- [josie maran embrace it honey lipstick](https://makeup.allwomenstalk.com/luscious-lipsticks-for-summer-that-youre-gonna-love/)
+- [vegan lip balms](https://makeup.allwomenstalk.com/all-natural-organic-vegan-lip-balms-that-you-must-try/)
+- [how to get chapstick out of hair](https://beauty.allwomenstalk.com/surprising-uses-for-lip-balm-other-than-on-your-lips/)
+- [mac derriere](https://makeup.allwomenstalk.com/gorgeous-autumn-lipsticks-to-wear-this-season/)
+- [7 Facial Scrubs I Love](https://skincare.allwomenstalk.com/facial-scrubs-i-love/)
+- [10 Best Body Scrubs](https://allwomenstalk.com/10-best-body-scrubs/)
 
 ## Site Information
 

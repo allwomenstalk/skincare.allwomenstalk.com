@@ -1,12 +1,12 @@
 ---
-title: "7 Homemade Remedies for Cracked Heels You Need to Know ..."
-description: "Lemons; Olive Oil; Oatmeal and Jojoba Oil; Sesame Oil; Apple Cider Vinegar and Honey"
+title: "7 Homemade Remedies for Cracked Heels You Need to Know"
+description: "Do you avoid sandals because of cracked heels? They aren’t pretty are they?"
 url: "https://skincare.allwomenstalk.com/homemade-remedies-for-cracked-heels-you-need-to-know/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Homemade Remedies for Cracked Heels You Need to Know ...
+# 7 Homemade Remedies for Cracked Heels You Need to Know
 
 Do you avoid sandals because of cracked heels? They aren’t pretty are they? Even the most beautiful expensive sandals can look awful when worn on scabby feet. Painting your toenails won’t divert the attention away either. Time to do something about those cracked heels lady! And you don’t have to go to a spa to have fish nibble away at your feet. There are plenty of homemade remedies for cracked heels.
 
@@ -56,18 +56,18 @@ Are you ready to give your feet some much deserved TLC?
 
 ## Related Posts
 
-- [Stop Sneezing: 7 Awesome Ways to Outsmart Your All...](https://health.allwomenstalk.com/stop-sneezing-awesome-ways-to-outsmart-your-allergies-that-youve-never-tried-before/)
+- [Swollen Feet? You Need to Try These Home Remedies](https://health.allwomenstalk.com/swollen-feet-you-need-to-try-these-home-remedies/)
+- [Avoid Allergies with These Tips for Keeping Your Home Pollen Free](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
 - [coping with pain of endometriosis](https://health.allwomenstalk.com/tips-for-coping-with-endometriosis/)
-- [Here's How to Get Your Teeth Whiter in 2 Mins ...](https://beauty.allwomenstalk.com/heres-how-to-get-your-teeth-whiter-in-mins/)
-- [Do You Have Migraines? This Will Help ...](https://health.allwomenstalk.com/do-you-have-migraines-this-will-help/)
-- [The Girls' Foolproof Guide on How to Cure Hangover...](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
-- [Bet You Didn't Know These Cool Uses for Mouthwash ...](https://diy.allwomenstalk.com/bet-you-didnt-know-these-cool-uses-for-mouthwash/)
-- [Swollen Feet? You Need to Try These Home Remedies ...](https://health.allwomenstalk.com/swollen-feet-you-need-to-try-these-home-remedies/)
-- [7 Techniques to Get Rid of Mosquito Bites You've N...](https://skincare.allwomenstalk.com/techniques-to-get-rid-of-mosquito-bites-youve-never-tried/)
-- [Avoid Allergies with These Tips for Keeping Your H...](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
-- [Health Tips: the Easiest Ways to Always Have Kiss-...](https://health.allwomenstalk.com/health-tips-the-easiest-ways-to-always-have-kiss-ready-breath/)
-- [7 Cool Home Remedies You Should Know ...](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
-- [7 Remedies for Fragile Fingernails ...](https://allwomenstalk.com/7-remedies-for-fragile-fingernails/)
+- [The Girls' Foolproof Guide on How to Cure Hangovers](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
+- [Bet You Didn't Know These Cool Uses for Mouthwash](https://diy.allwomenstalk.com/bet-you-didnt-know-these-cool-uses-for-mouthwash/)
+- [Stop Sneezing: 7 Awesome Ways to Outsmart Your Allergies That You've Never Tried before](https://health.allwomenstalk.com/stop-sneezing-awesome-ways-to-outsmart-your-allergies-that-youve-never-tried-before/)
+- [Health Tips: the Easiest Ways to Always Have Kiss-Ready Breath](https://health.allwomenstalk.com/health-tips-the-easiest-ways-to-always-have-kiss-ready-breath/)
+- [Here's How to Get Your Teeth Whiter in 2 Mins](https://beauty.allwomenstalk.com/heres-how-to-get-your-teeth-whiter-in-mins/)
+- [7 Techniques to Get Rid of Mosquito Bites You've Never Tried](https://skincare.allwomenstalk.com/techniques-to-get-rid-of-mosquito-bites-youve-never-tried/)
+- [Do You Have Migraines? This Will Help](https://health.allwomenstalk.com/do-you-have-migraines-this-will-help/)
+- [7 Cool Home Remedies You Should Know](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
+- [7 Remedies for Fragile Fingernails](https://allwomenstalk.com/7-remedies-for-fragile-fingernails/)
 
 ## Site Information
 

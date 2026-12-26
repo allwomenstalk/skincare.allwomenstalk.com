@@ -1,12 +1,12 @@
 ---
-title: "9 Soothing and Natural Ways to Relieve Sunburn ..."
-description: "Vinegar; Egg Whites; Oatmeal; Tea; Milk"
+title: "9 Soothing and Natural Ways to Relieve Sunburn"
+description: "This year in the UK we have finally had a summer, so being very fair of skin, I thought I would refresh my memory and also check out some new ways to…"
 url: "https://skincare.allwomenstalk.com/soothing-and-natural-ways-to-relieve-sunburn/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 9 Soothing and Natural Ways to Relieve Sunburn ...
+# 9 Soothing and Natural Ways to Relieve Sunburn
 
 This year in the UK we have finally had a summer, so being very fair of skin, I thought I would refresh my memory and also check out some new ways to relieve sunburn. We really should be more careful of looking after our skin in the sun, and seriously, instead of looking for ways to relieve sunburn, we should be looking at ways to prevent it. But, if you’re like me – I burn even when I’m plastered in factor 60 – you can’t always help it. So, if you’re at home and find yourself looking at bright red bits of body and feeling a bit sore (or a lot sore!), you might find you have plenty of things in your cupboards that provide ways to relieve sunburn and you won’t have to dash to the store for some proprietary lotions and potions.
 
@@ -52,16 +52,16 @@ Did you know you had so many natural ways to relieve sunburn in your cupboards? 
 
 - [herbs for yeast overgrowth](https://health.allwomenstalk.com/magical-herbs-to-fight-yeast-in-the-body/)
 - [whole foods rescue remedy](https://health.allwomenstalk.com/bach-flower-remedies-groups-and-remedy-options/)
-- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
 - [ocean potion with lidocaine](https://skincare.allwomenstalk.com/sure-fire-ways-to-deal-with-sunburn/)
-- [juicing gerson therapy](https://health.allwomenstalk.com/principles-of-the-gerson-therapy-that-are-thought-to-heal-the-body-from-cancer/)
-- [tea tree oil uses for nails](https://skincare.allwomenstalk.com/amazing-uses-for-tea-tree-oil-youve-got-to-try/)
-- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
 - [anti yeast foods](https://food.allwomenstalk.com/unique-foods-to-fight-off-candida-yeast-in-the-body-fast/)
 - [messenger bag hurts shoulder](https://bags.allwomenstalk.com/ways-to-reduce-neck-and-shoulder-pain-caused-by-a-heavy-handbag/)
+- [juicing gerson therapy](https://health.allwomenstalk.com/principles-of-the-gerson-therapy-that-are-thought-to-heal-the-body-from-cancer/)
 - [pain relieving pressure points](https://health.allwomenstalk.com/pain-relieving-pressure-points-in-your-body/)
-- [7 Ways to Soothe Skin Irritations ...](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
-- [8 Easy Home Remedies for Sunburns ...](https://skincare.allwomenstalk.com/easy-home-remedies-for-sunburns/)
+- [tea tree oil uses for nails](https://skincare.allwomenstalk.com/amazing-uses-for-tea-tree-oil-youve-got-to-try/)
+- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
+- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
+- [7 Ways to Soothe Skin Irritations](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
+- [8 Easy Home Remedies for Sunburns](https://skincare.allwomenstalk.com/easy-home-remedies-for-sunburns/)
 
 ## Site Information
 

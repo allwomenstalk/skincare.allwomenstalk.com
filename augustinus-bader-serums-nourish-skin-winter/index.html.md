@@ -1,12 +1,12 @@
 ---
-title: "3 Must-Have Augustinus Bader Serums That Will Nourish Your Skin This Winter …"
-description: "The Vitamin C Serum - For the Glow-Seekers; The Elixir - For Those Who Crave Renewal and Lift; The Retinol Serum - For the Texture-Refiners and Line-Reducers"
+title: "3 Must-Have Augustinus Bader Serums That Will Nourish Your Skin This Winter"
+description: "When winter rolls around and your skin starts staging protests in the mirror - think dullness, tightness, and a general lack of enthusiasm - you know…"
 url: "https://skincare.allwomenstalk.com/augustinus-bader-serums-nourish-skin-winter/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2025-11-05"
 ---
 
-# 3 Must\-Have Augustinus Bader Serums That Will Nourish Your Skin This Winter …
+# 3 Must\-Have Augustinus Bader Serums That Will Nourish Your Skin This Winter
 
 When winter rolls around and your skin starts staging protests in the mirror - think dullness, tightness, and a general lack of enthusiasm - you know it’s time to bring in the big guns. Few names in skincare command as much respect as Augustinus Bader, the brand founded by the world-renowned biomedical scientist whose research in cellular healing changed the way we think about skin renewal.
 

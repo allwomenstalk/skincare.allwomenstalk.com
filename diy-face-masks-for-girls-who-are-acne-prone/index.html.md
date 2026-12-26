@@ -1,12 +1,12 @@
 ---
-title: "DIY Facemasks for Girls with Acne Prone Skin ..."
-description: "Use Cinnamon and Honey; Try Baking Soda; How about Apple Cider Vinegar?; Egg Whites Are Perfect; Apply Tea Tree Oil"
+title: "DIY Facemasks for Girls with Acne Prone Skin"
+description: "Having acne prone skin can be a real bummer. It’s hard to feel good about the way you look when you have a breakout all over face."
 url: "https://skincare.allwomenstalk.com/diy-face-masks-for-girls-who-are-acne-prone/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-07-31"
 ---
 
-# DIY Facemasks for Girls with Acne Prone Skin ...
+# DIY Facemasks for Girls with Acne Prone Skin
 
 Having acne prone skin can be a real bummer. It’s hard to feel good about the way you look when you have a breakout all over face. Fortunately, there are many things you can do at home to help fight acne and leave your skin looking smooth and clean every day. One such thing is to apply a face mask that is designed for acne prone skin. You can certainly buy one at the drugstore, but there are also several DIY masks that you can whip up anytime you need one.
 
@@ -161,18 +161,18 @@ Which one do you want to try first?
 
 ## Related Posts
 
-- [homemade chemical peels](https://skincare.allwomenstalk.com/latest-penetrating-diy-facial-peels-for-girls-who-want-a-deep-glow/)
-- [newest korean](https://beauty.allwomenstalk.com/newest-korean-beauty-products-for-girls-who-want-nothing-but-perfect-skin/)
-- [shiny face skin](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-with-shiny-skin/)
-- [in-shower lotion bar recipe](https://diy.allwomenstalk.com/girls-who-prefer-natural-skincare-can-make-these-lotion-bars-at-home/)
-- [crave skincare](https://skincare.allwomenstalk.com/homemade-lotion-recipes-thatll-give-you-smoother-skin/)
-- [light foundation oily skin](https://makeup.allwomenstalk.com/lightweight-foundations-for-oily-skin-to-buy-this-summer/)
-- [exposed acne product](https://skincare.allwomenstalk.com/you-can-now-get-this-popular-acne-medication-over-the-counter-for-the-first-time-ever/)
 - [what are the best neck creams](https://skincare.allwomenstalk.com/the-best-neck-creams-for-girls-afraid-of-saggy-skin/)
+- [in-shower lotion bar recipe](https://diy.allwomenstalk.com/girls-who-prefer-natural-skincare-can-make-these-lotion-bars-at-home/)
+- [light foundation oily skin](https://makeup.allwomenstalk.com/lightweight-foundations-for-oily-skin-to-buy-this-summer/)
+- [crave skincare](https://skincare.allwomenstalk.com/homemade-lotion-recipes-thatll-give-you-smoother-skin/)
 - [shea moisture head to toe](https://skincare.allwomenstalk.com/skincare-products-that-look-lovely-on-black-ladies/)
 - [hand exfoliator diy](https://skincare.allwomenstalk.com/diy-scrubs-for-girls-who-want-soft-hands/)
-- [9 Home-Made Face Masks for Winter Skin Care ...](https://allwomenstalk.com/5-home-made-face-masks-for-winter-skin-care/)
-- [Natural Skincare for the Treatment of Teen Acne .....](https://allwomenstalk.com/natural-skincare-for-the-treatment-of-teen-acne/)
+- [shiny face skin](https://skincare.allwomenstalk.com/diy-face-masks-for-girls-with-shiny-skin/)
+- [newest korean](https://beauty.allwomenstalk.com/newest-korean-beauty-products-for-girls-who-want-nothing-but-perfect-skin/)
+- [exposed acne product](https://skincare.allwomenstalk.com/you-can-now-get-this-popular-acne-medication-over-the-counter-for-the-first-time-ever/)
+- [homemade chemical peels](https://skincare.allwomenstalk.com/latest-penetrating-diy-facial-peels-for-girls-who-want-a-deep-glow/)
+- [9 Home-Made Face Masks for Winter Skin Care](https://allwomenstalk.com/5-home-made-face-masks-for-winter-skin-care/)
+- [Natural Skincare for the Treatment of Teen Acne](https://allwomenstalk.com/natural-skincare-for-the-treatment-of-teen-acne/)
 
 ## Site Information
 

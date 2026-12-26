@@ -1,12 +1,12 @@
 ---
-title: "Say Goodbye to Itchy Skin with These Home Remedies ..."
-description: "Mix Bentonite Clay with Water and Slather It All over; Dab Some Apple Cider Vinegar on Your Itch; Freeze Some Peppermint Leaves to Make an anti-Itch Salve"
+title: "Say Goodbye to Itchy Skin with These Home Remedies"
+description: "There’s nothing worse than being itchy and not being able to make it stop. Perhaps you’ve seen your doctor and are still suffering."
 url: "https://skincare.allwomenstalk.com/say-goodbye-to-itchy-skin-with-these-home-remedies/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-07-30"
 ---
 
-# Say Goodbye to Itchy Skin with These Home Remedies ...
+# Say Goodbye to Itchy Skin with These Home Remedies
 
 There’s nothing worse than being itchy and not being able to make it stop. Perhaps you’ve seen your doctor and are still suffering. If not, have a chat with him to find out what could be causing your itchiness because treating that can often make it stop. In the meantime, check out these home remedies that can take you from scratching all over to totally soothed and comfortable in minutes. Let me know how it works out for you.
 
@@ -44,18 +44,18 @@ Why do you have itchy skin? Which of these methods are you going to try?
 
 ## Related Posts
 
-- [remedies for pores](https://skincare.allwomenstalk.com/homemade-remedies-for-women-who-hate-their-large-pores/)
-- [huntb-645🤔](https://beauty.allwomenstalk.com/the-natural-way-to-prevent-sagging-breasts/)
 - [stop sweater from shedding](https://fashion.allwomenstalk.com/a-step-by-step-guide-to-getting-your-sweaters-to-stop-itching/)
 - [how to make shaving less painful](https://hair.allwomenstalk.com/how-to-make-shaving-less-painful/)
-- [save your feet](https://shoes.allwomenstalk.com/tips-for-recovering-from-a-high-heel-hangover/)
+- [huntb-645🤔](https://beauty.allwomenstalk.com/the-natural-way-to-prevent-sagging-breasts/)
+- [relationship dry spell](https://love.allwomenstalk.com/how-can-you-cure-your-dry-spell/)
+- [can you give yourself a massage](https://health.allwomenstalk.com/you-can-give-yourself-a-massage-with-these-tips/)
 - [how to not wake up with morning breath](https://health.allwomenstalk.com/how-to-prevent-smelly-morning-breath/)
+- [remedies for pores](https://skincare.allwomenstalk.com/homemade-remedies-for-women-who-hate-their-large-pores/)
+- [save your feet](https://shoes.allwomenstalk.com/tips-for-recovering-from-a-high-heel-hangover/)
 - [herbs that fight depression](https://health.allwomenstalk.com/herbs-and-spices-thatll-help-women-with-depression/)
 - [home remedies for fluid retention](https://health.allwomenstalk.com/fool-proof-home-remedies-for-water-retention/)
-- [can you give yourself a massage](https://health.allwomenstalk.com/you-can-give-yourself-a-massage-with-these-tips/)
-- [relationship dry spell](https://love.allwomenstalk.com/how-can-you-cure-your-dry-spell/)
 - [Home Skin Remedies](https://allwomenstalk.com/home-skin-remedies/)
-- [7 Ways to Soothe Skin Irritations ...](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
+- [7 Ways to Soothe Skin Irritations](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
 
 ## Site Information
 

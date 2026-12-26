@@ -1,12 +1,12 @@
 ---
-title: "Don't Let Zits Zap Your Confidence: How to Hold Your Head up While Fighting Acne ..."
-description: "Realize It's Not as Noticeable as You Think It is; Don't Spend All of Your Time Analyzing It in the Mirror; Focus on the Positives; Ignore the Haters"
+title: "Don't Let Zits Zap Your Confidence: How to Hold Your Head up While Fighting Acne"
+description: "Acne can make you want to simply hide away. You feel flawed and are sure everyone can see every blemish and every pimple."
 url: "https://skincare.allwomenstalk.com/dont-let-zits-zap-your-confidence-how-to-hold-your-head-up-while-fighting-acne/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2015-05-04"
 ---
 
-# Don't Let Zits Zap Your Confidence: How to Hold Your Head up While Fighting Acne ...
+# Don't Let Zits Zap Your Confidence: How to Hold Your Head up While Fighting Acne
 
 Acne can make you want to simply hide away. You feel flawed and are sure everyone can see every blemish and every pimple. We know acne can really dent your self-esteem but you don’t have to let it define you. Here’s how to hold your head up and give a glow of confidence even when your latest breakout is acting up.
 
@@ -42,18 +42,18 @@ If you’re plagued by acne, I hope these confidence boosters helped you. Please
 
 ## Related Posts
 
-- [Get Golden Skin without Tanning Beds ...](https://skincare.allwomenstalk.com/get-golden-skin-without-harming-your-health-safer-alternatives-to-tanning-beds/)
-- [7 Skincare Musts if You Want to Have Amazing Skin ...](https://skincare.allwomenstalk.com/skincare-musts-if-you-want-to-have-amazing-skin-this-summer/)
-- [Dust Away Your Dead Skin – 9 Different Remedies fo...](https://hair.allwomenstalk.com/dust-away-your-dead-skin-different-remedies-for-dandruff/)
-- [Let's Go Low-Tech with These Natural Ways to Care ...](https://skincare.allwomenstalk.com/lets-go-low-tech-with-these-natural-ways-to-care-for-your-skin/)
-- [7 Ways to Drastically Improve Your Skin ...](https://skincare.allwomenstalk.com/ways-to-drastically-improve-your-skin-from-the-inside-out/)
-- [Did You Know Your Makeup Could Be Harming Your Ski...](https://makeup.allwomenstalk.com/did-you-know-your-makeup-could-be-harming-your-skin-instead-of-helping-it/)
-- [Skip the Sun - How to Get a Fabulous Fake Tan ...](https://beauty.allwomenstalk.com/skip-the-sun-how-to-get-a-fabulous-fake-tan/)
-- [Burn, Baby, Burn – What You're Doing Wrong with Su...](https://skincare.allwomenstalk.com/burn-baby-burn-what-youre-doing-wrong-with-sunscreen-that-could-ruin-your-skin/)
-- [Can't Catch a Break with Breakouts? Eat These Food...](https://food.allwomenstalk.com/cant-catch-a-break-with-breakouts-eat-these-foods-for-healthy-smooth-skin/)
-- [The Absolute Top 10 Ways to Give Your Skin a Healt...](https://skincare.allwomenstalk.com/the-absolute-top-ways-to-make-sure-your-skin-has-a-healthy-glow/)
-- [How to Free Yourself from Breakouts Naturally ...](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
-- [Adult Acne: the Reality of Acne ...](https://allwomenstalk.com/adult-acne-the-reality-of-acne/)
+- [Get Golden Skin without Tanning Beds](https://skincare.allwomenstalk.com/get-golden-skin-without-harming-your-health-safer-alternatives-to-tanning-beds/)
+- [7 Ways to Drastically Improve Your Skin](https://skincare.allwomenstalk.com/ways-to-drastically-improve-your-skin-from-the-inside-out/)
+- [The Absolute Top 10 Ways to Give Your Skin a Healthy Glow](https://skincare.allwomenstalk.com/the-absolute-top-ways-to-make-sure-your-skin-has-a-healthy-glow/)
+- [Dust Away Your Dead Skin – 9 Different Remedies for Dandruff](https://hair.allwomenstalk.com/dust-away-your-dead-skin-different-remedies-for-dandruff/)
+- [Did You Know Your Makeup Could Be Harming Your Skin Instead of Helping It?](https://makeup.allwomenstalk.com/did-you-know-your-makeup-could-be-harming-your-skin-instead-of-helping-it/)
+- [Skip the Sun - How to Get a Fabulous Fake Tan](https://beauty.allwomenstalk.com/skip-the-sun-how-to-get-a-fabulous-fake-tan/)
+- [7 Skincare Musts if You Want to Have Amazing Skin This Summer](https://skincare.allwomenstalk.com/skincare-musts-if-you-want-to-have-amazing-skin-this-summer/)
+- [Burn, Baby, Burn – What You're Doing Wrong with Sunscreen That Could Ruin Your Skin](https://skincare.allwomenstalk.com/burn-baby-burn-what-youre-doing-wrong-with-sunscreen-that-could-ruin-your-skin/)
+- [Let's Go Low-Tech with These Natural Ways to Care for Your Skin](https://skincare.allwomenstalk.com/lets-go-low-tech-with-these-natural-ways-to-care-for-your-skin/)
+- [Can't Catch a Break with Breakouts? Eat These Foods for Healthy, Smooth Skin](https://food.allwomenstalk.com/cant-catch-a-break-with-breakouts-eat-these-foods-for-healthy-smooth-skin/)
+- [How to Free Yourself from Breakouts Naturally](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
+- [Adult Acne: the Reality of Acne](https://allwomenstalk.com/adult-acne-the-reality-of-acne/)
 
 ## Site Information
 

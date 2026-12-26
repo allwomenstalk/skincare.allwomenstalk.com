@@ -1,12 +1,12 @@
 ---
-title: "7 Shocking Things I Discovered when I Stopped Shaving for a Month ..."
-description: "That Feeling Though; About That Shower; The Time Savings; The Money Savings; The Pits"
+title: "7 Shocking Things I Discovered when I Stopped Shaving for a Month"
+description: "Let me start by saying I didn't actually plan to stop shaving for a month."
 url: "https://skincare.allwomenstalk.com/shocking-things-i-discovered-when-i-stopped-shaving-for-a-month/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Shocking Things I Discovered when I Stopped Shaving for a Month ...
+# 7 Shocking Things I Discovered when I Stopped Shaving for a Month
 
 Let me start by saying I didn't actually plan to stop shaving for a month. But my boyfriend lives 19 hours away, and October was hellishly busy with work, so it just kind of happened for a week, and after that, I kept it going, because why not? And in that month, when I didn't shave any of my body hair at all (legs, bikini area, or pits), I discovered a few incredibly shocking things. Here's what I learned.
 
@@ -42,18 +42,18 @@ Bonus: no one noticed. I wore capris and running leggings and even a tank top on
 
 ## Related Posts
 
-- [5 QuestionsEvery Woman in Her 20s Should Be Able t...](https://health.allwomenstalk.com/questions-every-woman-in-her-20s-should-be-able-to-answer-about-her-health/)
+- [5 QuestionsEvery Woman in Her 20s Should Be Able to Answer about Her Health](https://health.allwomenstalk.com/questions-every-woman-in-her-20s-should-be-able-to-answer-about-her-health/)
+- [Causes of Common Allergies 🤧 and First-Aid Treatment for Anaphylactic Shock](https://health.allwomenstalk.com/causes-of-common-allergies/)
+- [The Link between Drugs and 🤔 Depression & Anxiety](https://health.allwomenstalk.com/the-link-between-drugs-and-depression/)
+- [Everything You Should Know about Trauma Bonding](https://health.allwomenstalk.com/what-is-trauma-bonding/)
+- [Things You Should Know about Endometriosis 🤐: the Truth](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
+- [The Health Risks of Soy for People Who Don't Know 🤔](https://health.allwomenstalk.com/the-health-risks-of-soy/)
 - [microstroking](https://beauty.allwomenstalk.com/all-the-things-to-know-about-microblading/)
-- [Causes of Common Allergies 🤧 and First-Aid Treatm...](https://health.allwomenstalk.com/causes-of-common-allergies/)
-- [What You Should Know about Dog Food Allergies and ...](https://lifestyle.allwomenstalk.com/what-you-should-know-about-dog-food-allergies-and-intolerances/)
-- [5 Simple Health Checks All Women Should do Regular...](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
-- [Underlying Causes of Common Health Problems You Ma...](https://vityle.com/underlying-causes-of-common-health-problems/)
-- [The Link between Drugs and 🤔 Depression & Anxiety...](https://health.allwomenstalk.com/the-link-between-drugs-and-depression/)
-- [Everything You Should Know about Trauma Bonding .....](https://health.allwomenstalk.com/what-is-trauma-bonding/)
-- [Things You Should Know about Endometriosis 🤐: the...](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
-- [The Health Risks of Soy for People Who Don't Know ...](https://health.allwomenstalk.com/the-health-risks-of-soy/)
-- [7 Tips on Preventing Razor Bumps ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-razor-bumps/)
-- [7 Ways to Get Rid of Unwanted Facial Hair ...](https://allwomenstalk.com/7-ways-to-get-rid-of-unwanted-facial-hair/)
+- [Underlying Causes of Common Health Problems You May Not Be considering](https://vityle.com/underlying-causes-of-common-health-problems/)
+- [5 Simple Health Checks All Women Should do Regularly](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
+- [What You Should Know about Dog Food Allergies and Intolerances](https://lifestyle.allwomenstalk.com/what-you-should-know-about-dog-food-allergies-and-intolerances/)
+- [7 Tips on Preventing Razor Bumps](https://skincare.allwomenstalk.com/7-tips-on-preventing-razor-bumps/)
+- [7 Ways to Get Rid of Unwanted Facial Hair](https://allwomenstalk.com/7-ways-to-get-rid-of-unwanted-facial-hair/)
 
 ## Site Information
 

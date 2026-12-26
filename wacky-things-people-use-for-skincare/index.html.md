@@ -1,12 +1,12 @@
 ---
-title: "7 Wacky Things People Use for Skincare ..."
-description: "Sebum; Bird Poop; Sour Milk; Beer; Sour Cream"
+title: "7 Wacky Things People Use for Skincare"
+description: "I’m all for using whatever skincare products work best for you, but there sure are some strange things people use for skincare."
 url: "https://skincare.allwomenstalk.com/wacky-things-people-use-for-skincare/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Wacky Things People Use for Skincare ...
+# 7 Wacky Things People Use for Skincare
 
 I’m all for using whatever skincare products work best for you, but there sure are some strange things people use for skincare. If they work, I guess it doesn’t really matter, but it might be hard to reconcile yourself with using them. Even if you aren’t going to rush out and stock up on any of these wacky things, it might give you a good laugh to see what others are doing. So, without further ado, here are some super weird things people use for skincare. Do with it what you will.
 
@@ -42,18 +42,18 @@ What do you use on your skin? I’m the kind of girl that sticks to the tried an
 
 ## Related Posts
 
-- [11 Amazing Skincare Products for Combination Skin ...](https://skincare.allwomenstalk.com/amazing-skincare-products-for-combination-skin/)
-- [7 Cool SkinCare Products That Contain Charcoal ...](https://skincare.allwomenstalk.com/cool-skin-care-products-that-contain-charcoal/)
-- [7 Worst Health Products of 2014 with Bogus Claims ...](https://health.allwomenstalk.com/worst-health-products-of-with-bogus-claims/)
-- [7 Spectacular Skincare Collections by Origins ...](https://skincare.allwomenstalk.com/spectacular-skincare-collections-by-origins/)
+- [7 Rejuvenating Skin Care Products That Work](https://skincare.allwomenstalk.com/rejuvenating-skin-care-products-that-work/)
+- [11 Amazing Skincare Products for Combination Skin](https://skincare.allwomenstalk.com/amazing-skincare-products-for-combination-skin/)
+- [7 Eco-Friendly Skincare Products to Make You Feel Great](https://skincare.allwomenstalk.com/eco-friendly-skincare-products-to-make-you-feel-great/)
+- [7 Spectacular Skincare Collections by Origins](https://skincare.allwomenstalk.com/spectacular-skincare-collections-by-origins/)
+- [7 Cool SkinCare Products That Contain Charcoal](https://skincare.allwomenstalk.com/cool-skin-care-products-that-contain-charcoal/)
+- [7 Aloe Vera Products to Soothe Summer Skin](https://skincare.allwomenstalk.com/aloe-vera-products-to-soothe-summer-skin/)
 - [soap and glory dr spot](https://skincare.allwomenstalk.com/brilliant-blemish-zappers-for-perfectly-clear-skin/)
-- [7 Excellent Drugstore Sunscreens to Slather on ...](https://skincare.allwomenstalk.com/excellent-drugstore-sunscreens-to-slather-on/)
-- [7 Aloe Vera Products to Soothe Summer Skin ...](https://skincare.allwomenstalk.com/aloe-vera-products-to-soothe-summer-skin/)
-- [7 Eco-Friendly Skincare Products to Make You Feel ...](https://skincare.allwomenstalk.com/eco-friendly-skincare-products-to-make-you-feel-great/)
-- [7 Coconut Oil Recipes to Use on Your Skin ...](https://skincare.allwomenstalk.com/coconut-oil-recipes-to-use-on-your-skin/)
-- [7 Rejuvenating Skin Care Products That Work ...](https://skincare.allwomenstalk.com/rejuvenating-skin-care-products-that-work/)
-- [7 Natural Elements to Use in a Skincare Routine .....](https://skincare.allwomenstalk.com/7-natural-elements-to-use-in-a-skincare-routine/)
-- [8 Wacky Beauty Treatments ...](https://allwomenstalk.com/8-wacky-beauty-treatments/)
+- [7 Coconut Oil Recipes to Use on Your Skin](https://skincare.allwomenstalk.com/coconut-oil-recipes-to-use-on-your-skin/)
+- [7 Excellent Drugstore Sunscreens to Slather on](https://skincare.allwomenstalk.com/excellent-drugstore-sunscreens-to-slather-on/)
+- [7 Worst Health Products of 2014 with Bogus Claims](https://health.allwomenstalk.com/worst-health-products-of-with-bogus-claims/)
+- [7 Natural Elements to Use in a Skincare Routine](https://skincare.allwomenstalk.com/7-natural-elements-to-use-in-a-skincare-routine/)
+- [8 Wacky Beauty Treatments](https://allwomenstalk.com/8-wacky-beauty-treatments/)
 
 ## Site Information
 

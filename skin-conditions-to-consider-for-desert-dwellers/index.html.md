@@ -1,12 +1,12 @@
 ---
-title: "7 Skin Conditions Desert Dwellers Should Be Aware of ..."
-description: "Sunburn; Dryness; Wind Burn; Eczema; Psoriasis"
+title: "7 Skin Conditions Desert Dwellers Should Be Aware of"
+description: "I spent some time living in Arizona as a kid, so when I tell you there are special skin conditions to consider in the desert, I’m not making things up."
 url: "https://skincare.allwomenstalk.com/skin-conditions-to-consider-for-desert-dwellers/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-03-31"
 ---
 
-# 7 Skin Conditions Desert Dwellers Should Be Aware of ...
+# 7 Skin Conditions Desert Dwellers Should Be Aware of
 
 I spent some time living in Arizona as a kid, so when I tell you there are special skin conditions to consider in the desert, I’m not making things up. No matter where you live, it’s a good idea to consider your skincare routine so you can keep your entire body supple, soft and hydrated no matter what life throws your way. Taking care of your skin shouldn’t have to be difficult, so read through this list of skin conditions that desert dwellers might have to deal with so you can take the best care of your skin that is possible.
 
@@ -42,18 +42,18 @@ Do you notice skin changes in different climates? I hope you learned something f
 
 ## Related Posts
 
-- [when is molluscum not contagious anymore](https://skincare.allwomenstalk.com/contagious-skincare-conditions-that-need-treatment-asap/)
-- [face washing mistakes](https://skincare.allwomenstalk.com/mistakes-you-could-be-making-when-washing-your-face/)
-- [skin problems in summer](https://skincare.allwomenstalk.com/skin-problems-that-get-worse-during-summer/)
-- [what can cause skin conditions](https://skincare.allwomenstalk.com/health-conditions-that-cause-skin-problems/)
-- [paris palette maximalist eyeshadow amber](https://skincare.allwomenstalk.com/tips-on-buying-and-applying-sunscreen/)
-- [natural beauty tips for dry skin](https://beauty.allwomenstalk.com/incredible-beauty-tips-for-dry-skin/)
-- [acne skincare tips](https://skincare.allwomenstalk.com/no-nonsense-skin-care-tips-for-acne-prone-skin/)
 - [skin care eye area](https://skincare.allwomenstalk.com/helpful-tips-on-caring-for-the-skin-around-your-eyes/)
+- [acne skincare tips](https://skincare.allwomenstalk.com/no-nonsense-skin-care-tips-for-acne-prone-skin/)
+- [face washing mistakes](https://skincare.allwomenstalk.com/mistakes-you-could-be-making-when-washing-your-face/)
 - [healthy skin from the inside out](https://skincare.allwomenstalk.com/tips-for-healthy-skin-from-the-inside-out/)
+- [what can cause skin conditions](https://skincare.allwomenstalk.com/health-conditions-that-cause-skin-problems/)
+- [natural beauty tips for dry skin](https://beauty.allwomenstalk.com/incredible-beauty-tips-for-dry-skin/)
+- [when is molluscum not contagious anymore](https://skincare.allwomenstalk.com/contagious-skincare-conditions-that-need-treatment-asap/)
+- [paris palette maximalist eyeshadow amber](https://skincare.allwomenstalk.com/tips-on-buying-and-applying-sunscreen/)
 - [i need to freshen up](https://skincare.allwomenstalk.com/ways-to-freshen-up-your-skin-when-you-dont-have-time-for-a-shower/)
-- [7 Foods to Protect from Sun Damage ...](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
-- [7 Diseases to Be Aware of Â€¦ ...](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
+- [skin problems in summer](https://skincare.allwomenstalk.com/skin-problems-that-get-worse-during-summer/)
+- [7 Foods to Protect from Sun Damage](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
+- [7 Diseases to Be Aware of Â€¦](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
 
 ## Site Information
 

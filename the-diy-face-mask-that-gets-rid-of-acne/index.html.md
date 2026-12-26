@@ -1,12 +1,12 @@
 ---
-title: "Save Tons of Money with This DIY Face Mask That Gets Rid of Acne ..."
-description: "If you hate your acne, there's a face mask that you should be applying to your skin once a week. You don't have to head out to the store to buy one, because…"
+title: "Save Tons of Money with This DIY Face Mask That Gets Rid of Acne"
+description: "If you hate your acne, there's a face mask that you should be applying to your skin once a week."
 url: "https://skincare.allwomenstalk.com/the-diy-face-mask-that-gets-rid-of-acne/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-07-30"
 ---
 
-# Save Tons of Money with This DIY Face Mask That Gets Rid of Acne ...
+# Save Tons of Money with This DIY Face Mask That Gets Rid of Acne
 
 If you hate your acne, there's a face mask that you should be applying to your skin once a week. You don't have to head out to the store to buy one, because [Glamour](https://www.glamour.com/story/diy-face-mask-recipe-acne) has instructions on how to make one with items in your fridge. Interested? Then listen up:
 
@@ -24,18 +24,18 @@ Get those ingredients together and get to work! What other face masks have you u
 
 ## Related Posts
 
-- [Genius Tips for Caring for Combination Skin ...](https://skincare.allwomenstalk.com/tips-for-caring-for-combination-skin/)
+- [Teach Your Man These 7 Skincare Tricks](https://skincare.allwomenstalk.com/teach-your-man-these-skincare-tricks/)
+- [Dangerous Habits That Could Cause Skin Cancer](https://skincare.allwomenstalk.com/dangerous-habits-that-could-cause-skin-cancer/)
 - [what to do after popped pimple](https://skincare.allwomenstalk.com/what-should-you-do-after-pimple-popping/)
-- [fall skin care guide](https://skincare.allwomenstalk.com/basic-skincare-tips-for-fall/)
-- [How to Deal with These Skin Problems in the Fall ....](https://skincare.allwomenstalk.com/how-to-deal-with-these-skin-problems-in-the-fall/)
-- [Dangerous Habits That Could Cause Skin Cancer ...](https://skincare.allwomenstalk.com/dangerous-habits-that-could-cause-skin-cancer/)
-- [Here's How Camellia Can Help You Fight Wrinkles .....](https://skincare.allwomenstalk.com/heres-how-camellia-can-help-you-fight-wrinkles/)
-- [Get Gorgeous Looking Skin with These Diet Changes ...](https://skincare.allwomenstalk.com/get-gorgeous-skin-with-these-diet-changes/)
+- [Genius Tips for Caring for Combination Skin](https://skincare.allwomenstalk.com/tips-for-caring-for-combination-skin/)
+- [Here's How Camellia Can Help You Fight Wrinkles](https://skincare.allwomenstalk.com/heres-how-camellia-can-help-you-fight-wrinkles/)
+- [How to Deal with These Skin Problems in the Fall](https://skincare.allwomenstalk.com/how-to-deal-with-these-skin-problems-in-the-fall/)
+- [How to Instantly Get Great Skin at Any Age](https://skincare.allwomenstalk.com/how-to-instantly-get-great-skin-at-any-age/)
+- [Get Gorgeous Looking Skin with These Diet Changes](https://skincare.allwomenstalk.com/get-gorgeous-skin-with-these-diet-changes/)
 - [where does eye cream go](https://beauty.allwomenstalk.com/how-do-you-actually-use-eye-cream/)
-- [How to Instantly Get Great Skin at Any Age ...](https://skincare.allwomenstalk.com/how-to-instantly-get-great-skin-at-any-age/)
-- [Teach Your Man These 7 Skincare Tricks ...](https://skincare.allwomenstalk.com/teach-your-man-these-skincare-tricks/)
-- [7 Simple but Unbelievably Effective Homemade Acne ...](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
-- [Beauty Tips: Acne Skin Clear Methods ...](https://allwomenstalk.com/beauty-tips-acne-skin-clear-methods/)
+- [fall skin care guide](https://skincare.allwomenstalk.com/basic-skincare-tips-for-fall/)
+- [7 Simple but Unbelievably Effective Homemade Acne Cleansers](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
+- [Beauty Tips: Acne Skin Clear Methods](https://allwomenstalk.com/beauty-tips-acne-skin-clear-methods/)
 
 ## Site Information
 

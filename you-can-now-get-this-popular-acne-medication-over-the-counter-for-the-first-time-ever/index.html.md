@@ -1,12 +1,12 @@
 ---
-title: "You Can Now Get This Popular Acne Medication over the Counter for the First Time Ever ..."
-description: "Differin Gel; Proactiv Three Step System; X-out Acne Face Wash; Emuaid Overnight Acne Treatment; Exposed Acne Treatment"
+title: "You Can Now Get This Popular Acne Medication over the Counter for the First Time Ever"
+description: "Having acne is pretty inconvenient, right? It doesn't look good and it's uncomfortable and painful too."
 url: "https://skincare.allwomenstalk.com/you-can-now-get-this-popular-acne-medication-over-the-counter-for-the-first-time-ever/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# You Can Now Get This Popular Acne Medication over the Counter for the First Time Ever ...
+# You Can Now Get This Popular Acne Medication over the Counter for the First Time Ever
 
 Having acne is pretty inconvenient, right? It doesn't look good and it's uncomfortable and painful too. So what's a girl to do? There are loads of acne products on store shelves, but sometimes you need something stronger than that. Prescription products are much more intense and often have much better results. But that requires seeing a doctor. Not anymore! Differin - one of the most popular and commonly prescribed medication is now available over the counter for your convenience, along with other products.
 
@@ -66,18 +66,18 @@ How do you treat your acne? Will you try any of these products?
 
 ## Related Posts
 
-- [laura mercier almond coconut body wash](https://beauty.allwomenstalk.com/the-ins-and-outs-of-coconut-milk-in-beauty-for-girls-who-like-natural/)
-- [boka toothpaste side effects](https://beauty.allwomenstalk.com/best-natural-toothpastes-for-girls-staying-away-from-chemicals/)
 - [homemade chemical peels](https://skincare.allwomenstalk.com/latest-penetrating-diy-facial-peels-for-girls-who-want-a-deep-glow/)
-- [best drugstore sunscreen for acne prone skin](https://skincare.allwomenstalk.com/drugstore-sunscreens-to-buy-that-wont-cause-acne/)
-- [This Natural Skincare Every Girl Shoule Be Using i...](https://skincare.allwomenstalk.com/this-natural-skincare-every-girl-shoule-be-using-in-winter/)
-- [rhassoul clay skin benefits](https://skincare.allwomenstalk.com/awesome-reasons-to-incorporate-rhassoul-clay-into-your-beauty-routine/)
-- [lina's body butters](https://skincare.allwomenstalk.com/body-oil-products-for-girls-who-want-the-smoothest-skin-this-winter/)
-- [best skincare products under $30](https://skincare.allwomenstalk.com/best-skincare-products-under-50-for-girls-who-really-love-their-skin/)
 - [luxurious bubble bath](https://beauty.allwomenstalk.com/simple-step-by-step-guide-the-most-luxurious-bubble-bath-of-your-life/)
+- [lina's body butters](https://skincare.allwomenstalk.com/body-oil-products-for-girls-who-want-the-smoothest-skin-this-winter/)
+- [boka toothpaste side effects](https://beauty.allwomenstalk.com/best-natural-toothpastes-for-girls-staying-away-from-chemicals/)
+- [best skincare products under $30](https://skincare.allwomenstalk.com/best-skincare-products-under-50-for-girls-who-really-love-their-skin/)
+- [rhassoul clay skin benefits](https://skincare.allwomenstalk.com/awesome-reasons-to-incorporate-rhassoul-clay-into-your-beauty-routine/)
+- [This Natural Skincare Every Girl Shoule Be Using in Winter](https://skincare.allwomenstalk.com/this-natural-skincare-every-girl-shoule-be-using-in-winter/)
+- [laura mercier almond coconut body wash](https://beauty.allwomenstalk.com/the-ins-and-outs-of-coconut-milk-in-beauty-for-girls-who-like-natural/)
 - [olive oil for makeup remover](https://makeup.allwomenstalk.com/natural-makeup-removers-for-girls-removing-chemicals-from-their-lives/)
-- [Adult Acne: the Reality of Acne ...](https://allwomenstalk.com/adult-acne-the-reality-of-acne/)
-- [Acne Advice: Blemish Free Skin ...](https://allwomenstalk.com/acne-advice-blemish-free-skin/)
+- [best drugstore sunscreen for acne prone skin](https://skincare.allwomenstalk.com/drugstore-sunscreens-to-buy-that-wont-cause-acne/)
+- [Adult Acne: the Reality of Acne](https://allwomenstalk.com/adult-acne-the-reality-of-acne/)
+- [Acne Advice: Blemish Free Skin](https://allwomenstalk.com/acne-advice-blemish-free-skin/)
 
 ## Site Information
 

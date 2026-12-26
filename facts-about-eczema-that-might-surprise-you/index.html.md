@@ -1,12 +1,12 @@
 ---
-title: "7 Facts about Eczema That Might Surprise You ..."
-description: "There Are Several Types; It Can Become Infected; There is No Cure; It’s Hereditary; Stress Can Make It Worse"
+title: "7 Facts about Eczema That Might Surprise You"
+description: "When I come down with something I’m a huge fan of getting all the information I can, so I recently gathered as many facts about eczema as I could."
 url: "https://skincare.allwomenstalk.com/facts-about-eczema-that-might-surprise-you/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-07-17"
 ---
 
-# 7 Facts about Eczema That Might Surprise You ...
+# 7 Facts about Eczema That Might Surprise You
 
 When I come down with something I’m a huge fan of getting all the information I can, so I recently gathered as many facts about eczema as I could. I developed the condition as an adult (yay, right?) and it is less than fun most of the time. If you’re in the same boat, you might not realize that the condition varies a bit and that treatment options that you might not know about are everywhere. So, I’ve done you the favor of collecting some of the most important facts about eczema so that you can get control of your condition. Please feel free to clue me in to any that I missed.
 
@@ -42,18 +42,18 @@ Do you suffer from eczema? It’s never fun to deal with, but luckily a better u
 
 ## Related Posts
 
-- [banned boy meets world episode](https://movies.allwomenstalk.com/little-known-facts-about-boy-meets-world/)
-- [new orleans facts](https://lifestyle.allwomenstalk.com/facts-about-the-history-of-the-new-orleans-mardi-gras-celebrations/)
-- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
-- [mccormick fleur de sel](https://food.allwomenstalk.com/things-to-know-about-fleur-de-sel/)
 - [how many hairs are in your eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-your-eyebrows/)
-- [the rockettes nyc](https://music.allwomenstalk.com/interesting-facts-about-new-york-citys-radio-city-music-hall-and-the-rockettes/)
+- [new orleans facts](https://lifestyle.allwomenstalk.com/facts-about-the-history-of-the-new-orleans-mardi-gras-celebrations/)
 - [shocking food facts](https://food.allwomenstalk.com/shocking-facts-about-genetically-modified-food/)
+- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
+- [the rockettes nyc](https://music.allwomenstalk.com/interesting-facts-about-new-york-citys-radio-city-music-hall-and-the-rockettes/)
+- [banned boy meets world episode](https://movies.allwomenstalk.com/little-known-facts-about-boy-meets-world/)
+- [facts about smiling](https://health.allwomenstalk.com/interesting-facts-about-smiling/)
+- [mccormick fleur de sel](https://food.allwomenstalk.com/things-to-know-about-fleur-de-sel/)
 - [victoria secret facts](https://celebs.allwomenstalk.com/surprising-facts-about-victorias-secret-models-you-wouldnt-believe/)
 - [does coke clean corrosion](https://diy.allwomenstalk.com/shocking-uses-for-coca-cola/)
-- [facts about smiling](https://health.allwomenstalk.com/interesting-facts-about-smiling/)
-- [7 Things You Didn't Know about Sunscreen ...](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
-- [12 Facts about Acne You Didn't Know ...](https://allwomenstalk.com/12-facts-about-acne-you-didnt-know/)
+- [7 Things You Didn't Know about Sunscreen](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
+- [12 Facts about Acne You Didn't Know](https://allwomenstalk.com/12-facts-about-acne-you-didnt-know/)
 
 ## Site Information
 

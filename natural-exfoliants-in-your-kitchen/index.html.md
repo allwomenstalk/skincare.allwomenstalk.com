@@ -1,12 +1,12 @@
 ---
-title: "7 Natural Exfoliants in Your Kitchen ..."
-description: "Oatmeal Flakes; Coconut Oil; Olive Oil; Lemon; Coffee"
+title: "7 Natural Exfoliants in Your Kitchen"
+description: "Did you know there are lots of natural exfoliants in your kitchen ?"
 url: "https://skincare.allwomenstalk.com/natural-exfoliants-in-your-kitchen/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-06-13"
 ---
 
-# 7 Natural Exfoliants in Your Kitchen ...
+# 7 Natural Exfoliants in Your Kitchen
 
 Did you know there are lots of **natural exfoliants in your kitchen**? When you think about exfoliating, it would be fair to assume that your mind goes immediately to all of the expensive and trendy beauty products that are created and endorsed by the biggest brands in the industry. It might please you to know, though, that you don’t have to break the bank to carry out this vital part of your beauty and skin care routine! All of the things that you need to exfoliate successfully and effectively can be found in your own kitchen! Don’t believe me? Here are seven **natural exfoliants in your kitchen**.
 
@@ -40,18 +40,18 @@ Mash up a banana with four tablespoons of sugar, mixing into a smooth but not wa
 
 ## Related Posts
 
-- [spotless skin for troubled skin](https://skincare.allwomenstalk.com/does-spotless-facial-skin-represent-a-healthy-individual/)
-- [japanese facial massage routine](https://beauty.allwomenstalk.com/the-japanese-facial-massage-that-can-transform-your-face-in-seconds/)
-- [what does murumuru butter smell like](https://skincare.allwomenstalk.com/exotic-body-butters-that-will-make-you-feel-like-an-amazonian-goddess/)
-- [ointment for dry skin around eyes](https://skincare.allwomenstalk.com/best-hydrating-eye-creams-for-dry-skin/)
-- [skin essence korean](https://skincare.allwomenstalk.com/why-korean-women-swear-by-skin-essence/)
-- [silk pillowcase alaska bear](https://beauty.allwomenstalk.com/silk-pillowcases-for-the-best-hair-and-skin-ever/)
-- [frozen face pops](https://skincare.allwomenstalk.com/homemade-facial-popsicles-that-you-need-to-make-right-now/)
-- [tan towels sephora](https://skincare.allwomenstalk.com/self-tanners-for-the-perfect-glow-after-summer/)
 - [how to make eyelash serum](https://beauty.allwomenstalk.com/diy-serum-for-eyelash-growth/)
+- [silk pillowcase alaska bear](https://beauty.allwomenstalk.com/silk-pillowcases-for-the-best-hair-and-skin-ever/)
 - [what can baby oil be used for adults](https://skincare.allwomenstalk.com/video-guide-for-perfect-adult-uses-of-baby-oil/)
-- [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
-- [7 Homemade Natural Cleaners ...](https://allwomenstalk.com/7-homemade-natural-cleaners/)
+- [skin essence korean](https://skincare.allwomenstalk.com/why-korean-women-swear-by-skin-essence/)
+- [frozen face pops](https://skincare.allwomenstalk.com/homemade-facial-popsicles-that-you-need-to-make-right-now/)
+- [spotless skin for troubled skin](https://skincare.allwomenstalk.com/does-spotless-facial-skin-represent-a-healthy-individual/)
+- [tan towels sephora](https://skincare.allwomenstalk.com/self-tanners-for-the-perfect-glow-after-summer/)
+- [japanese facial massage routine](https://beauty.allwomenstalk.com/the-japanese-facial-massage-that-can-transform-your-face-in-seconds/)
+- [ointment for dry skin around eyes](https://skincare.allwomenstalk.com/best-hydrating-eye-creams-for-dry-skin/)
+- [what does murumuru butter smell like](https://skincare.allwomenstalk.com/exotic-body-butters-that-will-make-you-feel-like-an-amazonian-goddess/)
+- [7 Recipes for Natural Homemade Facials](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
+- [7 Homemade Natural Cleaners](https://allwomenstalk.com/7-homemade-natural-cleaners/)
 
 ## Site Information
 

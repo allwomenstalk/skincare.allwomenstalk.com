@@ -1,12 +1,12 @@
 ---
-title: "10 Pampering DIY Foot Scrubs ..."
-description: "Honey and Sugar Foot Scrub; Peppermint Foot Scrub; Magnesium Foot Scrub; Salt Foot Scrub; Coconut and Coffee Foot Scrub"
+title: "10 Pampering DIY Foot Scrubs"
+description: "As women we pay good attention to our skin, hair, and nails but we so often neglect our feet."
 url: "https://skincare.allwomenstalk.com/pampering-diy-foot-scrubs/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-08-01"
 ---
 
-# 10 Pampering DIY Foot Scrubs ...
+# 10 Pampering DIY Foot Scrubs
 
 As women we pay good attention to our skin, hair, and nails but we so often neglect our feet. They are stuffed into constricting shoes, suffocated by socks and panty hose and they carry us around all day. They deserve some real TLC and pampering more often than they probably get. These **DIY foot scrubs** will change all that.
 
@@ -68,18 +68,18 @@ Benefits of Foot Scrubs
 
 ## Related Posts
 
-- [drunk elephant night owl](https://skincare.allwomenstalk.com/best-acne-skincare-products-for-back-to-school-beauty/)
-- [Glow Witch Hydrating Face Mask Will Cast a Spell w...](https://allwomenstalk.com/glow-witch-hydrating-facial-mask/)
-- [DIY Cosmetic Treatment: 5 Benefits of Microneedlin...](https://allwomenstalk.com/diy-cosmetic-treatment-benefits-of-microneedling/)
+- [Are There Any Real Benefits behind CBD Beauty Products?](https://allwomenstalk.com/benefits-behind-cbd-beauty-products/)
+- [9 Must-have Korean Skin Care Products](https://beauty.allwomenstalk.com/must-have-korean-skin-care-products-in/)
 - [facts about lotion](https://beauty.allwomenstalk.com/facts-about-moisturizing-lotions-and-moisturizing-products-for-dry-skin/)
+- [DIY Cosmetic Treatment: 5 Benefits of Microneedling](https://allwomenstalk.com/diy-cosmetic-treatment-benefits-of-microneedling/)
+- [drunk elephant night owl](https://skincare.allwomenstalk.com/best-acne-skincare-products-for-back-to-school-beauty/)
+- [6 Goat Milk Soaps That Will Fix All Your Skin Problems](https://skincare.allwomenstalk.com/goat-milk-soaps-that-will-fix-all-your-skin-problems/)
+- [Glow Witch Hydrating Face Mask Will Cast a Spell with These 3 Magic Ingredients](https://allwomenstalk.com/glow-witch-hydrating-facial-mask/)
 - [Top 15 Best Face Moisturizer Collagen Cream Review](https://allwomenstalk.com/best-face-moisturizer-collagen-cream-review/)
-- [6 Goat Milk Soaps That Will Fix All Your Skin Prob...](https://skincare.allwomenstalk.com/goat-milk-soaps-that-will-fix-all-your-skin-problems/)
-- [9 Must-have Korean Skin Care Products ...](https://beauty.allwomenstalk.com/must-have-korean-skin-care-products-in/)
-- [Are There Any Real Benefits behind CBD Beauty Prod...](https://allwomenstalk.com/benefits-behind-cbd-beauty-products/)
-- [12 Essential Health Supplements for Flawless Skin ...](https://skincare.allwomenstalk.com/health-supplements-flawless-skin/)
-- [10 Game-Changing Skincare Trends Shaping the Futur...](https://skincare.allwomenstalk.com/game-changing-skincare-trends/)
-- [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
-- [8 Best Home-Made Beauty Treatments ...](https://allwomenstalk.com/8-best-home-made-beauty-treatments/)
+- [10 Game-Changing Skincare Trends Shaping the Future of Beauty](https://skincare.allwomenstalk.com/game-changing-skincare-trends/)
+- [12 Essential Health Supplements for Flawless Skin](https://skincare.allwomenstalk.com/health-supplements-flawless-skin/)
+- [7 Recipes for Natural Homemade Facials](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
+- [8 Best Home-Made Beauty Treatments](https://allwomenstalk.com/8-best-home-made-beauty-treatments/)
 
 ## Site Information
 

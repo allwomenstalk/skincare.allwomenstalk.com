@@ -1,12 +1,12 @@
 ---
-title: "8 Luxurious Body Lotions ..."
-description: "Philosophy Apricots and Cream Body Lotion; L’Occitane Vineyard Rose Ultra Rich Body Cream; Kiehl’s Gardenia Hand and Body Lotion"
+title: "8 Luxurious Body Lotions"
+description: "Every now and again, it’s nice to treat your skin. A bit of TLC will help keep it in tip top condition."
 url: "https://skincare.allwomenstalk.com/8-luxurious-body-lotions/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 8 Luxurious Body Lotions ...
+# 8 Luxurious Body Lotions
 
 Every now and again, it’s nice to treat your skin. A bit of TLC will help keep it in tip top condition. A good body lotion is a great way to nourish your skin. I like ones with a silky smooth formula and gorgeous scent. Treat your skin with these following luxurious body lotions.
 
@@ -70,18 +70,18 @@ What’s your favourite body lotion? I’d love to hear all of your best buys.
 
 ## Related Posts
 
-- [kate somerville nourish](https://skincare.allwomenstalk.com/phenomenally-great-moisturizers-for-delicately-sensitive-skin/)
-- [8 anti-Blackhead Cleansers ...](https://skincare.allwomenstalk.com/anti-blackhead-cleansers/)
-- [best organic sunscreens](https://skincare.allwomenstalk.com/best-organic-sunscreens-for-healthy-skin/)
-- [Top 7 Skin Care Brands I Love ...](https://skincare.allwomenstalk.com/top-skin-care-brands-i-love/)
-- [home made moisturiser](https://skincare.allwomenstalk.com/ingredients-for-a-home-made-moisturiser/)
-- [7 Amazing Skin Care Products You Simply Need for W...](https://skincare.allwomenstalk.com/amazing-skin-care-products-you-simply-need-for-winter/)
-- [diy natural acne treatment](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
-- [ethical skincare for damaged skin](https://skincare.allwomenstalk.com/ethical-and-logical-reasons-to-use-organic-skincare-products/)
+- [7 Best Skin Care Products for Men](https://skincare.allwomenstalk.com/7-best-skin-care-products-for-men/)
 - [clark's botanicals christmas](https://skincare.allwomenstalk.com/top-7-clarks-botanicals-skin-care-products/)
-- [7 Best Skin Care Products for Men ...](https://skincare.allwomenstalk.com/7-best-skin-care-products-for-men/)
-- [7 Great Lotions Every Woman Needs in Her Cabinet ....](https://skincare.allwomenstalk.com/7-great-lotions/)
-- [7 Great Drugstore Body Lotions ...](https://skincare.allwomenstalk.com/great-drugstore-body-lotions/)
+- [best organic sunscreens](https://skincare.allwomenstalk.com/best-organic-sunscreens-for-healthy-skin/)
+- [kate somerville nourish](https://skincare.allwomenstalk.com/phenomenally-great-moisturizers-for-delicately-sensitive-skin/)
+- [ethical skincare for damaged skin](https://skincare.allwomenstalk.com/ethical-and-logical-reasons-to-use-organic-skincare-products/)
+- [7 Amazing Skin Care Products You Simply Need for Winter](https://skincare.allwomenstalk.com/amazing-skin-care-products-you-simply-need-for-winter/)
+- [home made moisturiser](https://skincare.allwomenstalk.com/ingredients-for-a-home-made-moisturiser/)
+- [8 anti-Blackhead Cleansers](https://skincare.allwomenstalk.com/anti-blackhead-cleansers/)
+- [Top 7 Skin Care Brands I Love](https://skincare.allwomenstalk.com/top-skin-care-brands-i-love/)
+- [diy natural acne treatment](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
+- [7 Great Lotions Every Woman Needs in Her Cabinet](https://skincare.allwomenstalk.com/7-great-lotions/)
+- [7 Great Drugstore Body Lotions](https://skincare.allwomenstalk.com/great-drugstore-body-lotions/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Fascinating Facts about Skin Injuries ..."
-description: "Three Layers; You Can Have Internal Injuries; They Heal Themselves; Remodeling Takes Years; First Aid is Usually Adequate"
+title: "7 Fascinating Facts about Skin Injuries"
+description: "Your skin is your body’s largest organ, so understanding facts about skin injuries can really give you a heads up if you ever hurt yourself."
 url: "https://skincare.allwomenstalk.com/fascinating-facts-about-skin-injuries/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fascinating Facts about Skin Injuries ...
+# 7 Fascinating Facts about Skin Injuries
 
 Your skin is your body’s largest organ, so understanding facts about skin injuries can really give you a heads up if you ever hurt yourself. Even if you’re just curious and want some info on your body to impress your friends with, this list should come in handy. Your skin really is a fascinating thing and I was super interested in sharing what I learned about it with you readers out there. Check out these facts about skin injuries and I’m sure you’ll learn something new.
 
@@ -42,18 +42,18 @@ Have you ever had a bad injury? I’m one of the lucky few that has never had st
 
 ## Related Posts
 
-- [7 Facts You Need to Know about the Blue Light on Y...](https://sleep.allwomenstalk.com/facts-you-need-to-know-about-the-blue-light-on-your-tv/)
+- [7 Interesting Facts about EFT and What It Can do for You](https://health.allwomenstalk.com/interesting-facts-about-eft-and-what-it-can-do-for-you/)
+- [7 Fabulous Facts about Linseed to Know Today](https://food.allwomenstalk.com/fabulous-facts-about-linseed-to-know-today/)
 - [quercetin flavonoids](https://health.allwomenstalk.com/facts-about-the-flavonoid-quercetin/)
-- [facts about warts](https://skincare.allwomenstalk.com/must-know-facts-about-warts/)
-- [7 Unbelievable Stats about Plastic Surgery ...](https://beauty.allwomenstalk.com/unbelievable-stats-about-plastic-surgery/)
-- [7 Fabulous Facts about Linseed to Know Today ...](https://food.allwomenstalk.com/fabulous-facts-about-linseed-to-know-today/)
-- [7 Interesting Facts about EFT and What It Can do f...](https://health.allwomenstalk.com/interesting-facts-about-eft-and-what-it-can-do-for-you/)
-- [7 Brain Myths Debunked ...](https://lifestyle.allwomenstalk.com/brain-myths-debunked/)
-- [echinacea extract near me](https://health.allwomenstalk.com/facts-about-echinacea-you-probably-didnt-know/)
 - [victoria beckham facts](https://celebs.allwomenstalk.com/admirable-facts-about-victoria-beckham/)
-- [9 Interesting Facts about Anger and the Body We Al...](https://health.allwomenstalk.com/interesting-facts-about-anger-and-the-body-we-all-should-know/)
-- [7 Tips for Sensitive Skin ...](https://skincare.allwomenstalk.com/tips-for-sensitive-skin/)
-- [7 Younger-Looking Skin Tips You Should Know ...](https://skincare.allwomenstalk.com/younger-looking-skin-tips-you-should-know/)
+- [7 Facts You Need to Know about the Blue Light on Your TV](https://sleep.allwomenstalk.com/facts-you-need-to-know-about-the-blue-light-on-your-tv/)
+- [9 Interesting Facts about Anger and the Body We All Should Know](https://health.allwomenstalk.com/interesting-facts-about-anger-and-the-body-we-all-should-know/)
+- [facts about warts](https://skincare.allwomenstalk.com/must-know-facts-about-warts/)
+- [7 Brain Myths Debunked](https://lifestyle.allwomenstalk.com/brain-myths-debunked/)
+- [echinacea extract near me](https://health.allwomenstalk.com/facts-about-echinacea-you-probably-didnt-know/)
+- [7 Unbelievable Stats about Plastic Surgery](https://beauty.allwomenstalk.com/unbelievable-stats-about-plastic-surgery/)
+- [7 Tips for Sensitive Skin](https://skincare.allwomenstalk.com/tips-for-sensitive-skin/)
+- [7 Younger-Looking Skin Tips You Should Know](https://skincare.allwomenstalk.com/younger-looking-skin-tips-you-should-know/)
 
 ## Site Information
 

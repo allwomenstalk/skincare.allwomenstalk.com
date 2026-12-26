@@ -1,12 +1,12 @@
 ---
-title: "7 Homemade Sugar and Salt Body Scrubs for Glowing Skin ..."
-description: "Pumpkin Pie and Sugar Spice Scrub; Morning Coffee Scrub; Coconut Lime Sugar Scrub; Gingerbread Cookie Scrub; Cinnamon Vanilla Scrub"
+title: "7 Homemade Sugar and Salt Body Scrubs for Glowing Skin"
+description: "Homemade sugar and salt body scrubs are all the rage right now. You've got to give them a try!"
 url: "https://skincare.allwomenstalk.com/homemade-sugar-and-salt-body-scrubs/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2022-10-19"
 ---
 
-# 7 Homemade Sugar and Salt Body Scrubs for Glowing Skin ...
+# 7 Homemade Sugar and Salt Body Scrubs for Glowing Skin
 
 **Homemade sugar and salt body scrubs** are all the rage right now. You've got to give them a try!
 
@@ -64,18 +64,18 @@ Source: [aprettylifeinthesuburbs.com](https://aprettylifeinthesuburbs.com/make-i
 
 ## Related Posts
 
-- [thot](https://beauty.allwomenstalk.com/health-and-beauty-products-containing-cannabis/)
-- [how to use differen](https://skincare.allwomenstalk.com/review-of-differen-gel/)
+- [micellar water benefit](https://skincare.allwomenstalk.com/benefits-of-micellar-water/)
+- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/smoothies-for-beautiful-skin/)
 - [fruit mask for face](https://skincare.allwomenstalk.com/fruit-face-masks/)
+- [pet face lift reviews](https://beauty.allwomenstalk.com/pros-and-cons-of-facial-thread-lifts/)
 - [skin products for acne prone skin](https://skincare.allwomenstalk.com/skincare-products-for-acne-prone-skin/)
+- [how to use differen](https://skincare.allwomenstalk.com/review-of-differen-gel/)
+- [thot](https://beauty.allwomenstalk.com/health-and-beauty-products-containing-cannabis/)
+- [how to make your own makeup remover](https://makeup.allwomenstalk.com/diy-makeup-remover-recipes/)
 - [best natural exfoliants](https://skincare.allwomenstalk.com/natural-exfoliants-in-your-kitchen/)
 - [how to make eyelash serum](https://beauty.allwomenstalk.com/diy-serum-for-eyelash-growth/)
-- [how to make your own makeup remover](https://makeup.allwomenstalk.com/diy-makeup-remover-recipes/)
-- [pet face lift reviews](https://beauty.allwomenstalk.com/pros-and-cons-of-facial-thread-lifts/)
-- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/smoothies-for-beautiful-skin/)
-- [micellar water benefit](https://skincare.allwomenstalk.com/benefits-of-micellar-water/)
-- [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
-- [7 Steps to a Great Home Made Exfoliator ...](https://skincare.allwomenstalk.com/steps-to-a-great-home-made-exfoliator/)
+- [7 Recipes for Natural Homemade Facials](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
+- [7 Steps to a Great Home Made Exfoliator](https://skincare.allwomenstalk.com/steps-to-a-great-home-made-exfoliator/)
 
 ## Site Information
 

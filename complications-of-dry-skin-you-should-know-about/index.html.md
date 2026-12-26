@@ -1,12 +1,12 @@
 ---
-title: "7 Complications of Dry Skin You Should Know about ..."
-description: "Eczema Flare Ups; Cracks; Infection; Itching; Bleeding"
+title: "7 Complications of Dry Skin You Should Know about"
+description: "Winter is the time of year when many people worry about the complications of dry skin."
 url: "https://skincare.allwomenstalk.com/complications-of-dry-skin-you-should-know-about/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-12-03"
 ---
 
-# 7 Complications of Dry Skin You Should Know about ...
+# 7 Complications of Dry Skin You Should Know about
 
 Winter is the time of year when many people worry about the complications of dry skin. And for good reason too, since dry skin can lead to myriad uncomfortable and even painful complications that you definitely don’t want to deal with. Taking care of your skin is always important, but more so in the winter time when the air colder and gets dry. Once you understand the possible complications of dry skin, you can combat them with proper skin care all winter long.
 
@@ -42,18 +42,18 @@ Do you have dry skin? Me too. It always gets worse in the winter, but a good qua
 
 ## Related Posts
 
-- [7 Side Effects of Stress to Look out for ...](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
-- [7 Things to Remember if You're Prescribed Antibiot...](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
-- [7 Things to Worry about More than Ebola ...](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
-- [10 Things You Should Know about Depression ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
-- [Common Pregnancy Skin Conditions You Might Experie...](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
-- [7 Symptoms of Psoriasis to Get Checked out ...](https://skincare.allwomenstalk.com/symptoms-of-psoriasis-to-get-checked-out/)
-- [Be Wary of These Items if You Have a Nickel Allerg...](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
-- [10 Health Facts Discovered in 2014 ...](https://health.allwomenstalk.com/health-facts-discovered-in/)
-- [7 Reasons You Should Have a Regular Dental Checkup...](https://health.allwomenstalk.com/reasons-you-should-have-a-regular-dental-checkup/)
-- [7 Things You Should Know about Body Dysmorphia ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
-- [7 Tips on Preventing Dry Skin ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
-- [7 Tips on Preventing Skin Dehydration ...](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
+- [7 Symptoms of Psoriasis to Get Checked out](https://skincare.allwomenstalk.com/symptoms-of-psoriasis-to-get-checked-out/)
+- [7 Reasons You Should Have a Regular Dental Checkup](https://health.allwomenstalk.com/reasons-you-should-have-a-regular-dental-checkup/)
+- [7 Things to Remember if You're Prescribed Antibiotics](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
+- [7 Things You Should Know about Body Dysmorphia](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
+- [Be Wary of These Items if You Have a Nickel Allergy](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
+- [10 Things You Should Know about Depression](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
+- [7 Things to Worry about More than Ebola](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
+- [7 Side Effects of Stress to Look out for](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
+- [10 Health Facts Discovered in 2014](https://health.allwomenstalk.com/health-facts-discovered-in/)
+- [Common Pregnancy Skin Conditions You Might Experience](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
+- [7 Tips on Preventing Dry Skin](https://skincare.allwomenstalk.com/7-tips-on-preventing-dry-skin/)
+- [7 Tips on Preventing Skin Dehydration](https://skincare.allwomenstalk.com/7-tips-on-preventing-skin-dehydration/)
 
 ## Site Information
 

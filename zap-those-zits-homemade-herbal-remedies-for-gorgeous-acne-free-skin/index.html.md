@@ -1,12 +1,12 @@
 ---
-title: "Zap Those Zits! Homemade Herbal Remedies for Gorgeous Acne-free Skin ..."
-description: "Aloe Vera Gel; Mint Juice; Fenugreek Seeds; Tea Tree Oil; Cloves"
+title: "Zap Those Zits! Homemade Herbal Remedies for Gorgeous Acne-free Skin"
+description: "We know acne is horrible. It might make you feel ugly."
 url: "https://skincare.allwomenstalk.com/zap-those-zits-homemade-herbal-remedies-for-gorgeous-acne-free-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Zap Those Zits! Homemade Herbal Remedies for Gorgeous Acne\-free Skin ...
+# Zap Those Zits! Homemade Herbal Remedies for Gorgeous Acne\-free Skin
 
 We know acne is horrible. It might make you feel ugly. It might sap your confidence. You probably spend an awful lot of time reading about it. You probably spend a lot of money on proprietary treatments or prescribed medications. Have you thought about trying some natural treatments? Like these:
 
@@ -50,18 +50,18 @@ If you’ve tried many other things to clear up your acne, it’s worth trying a
 
 ## Related Posts
 
-- [breakout overnight](https://skincare.allwomenstalk.com/bedtime-tips-to-prevent-breaking-out/)
 - [believe beauty primer](https://skincare.allwomenstalk.com/you-wont-believe-what-primer-can-do-for-your-skin/)
-- [how to get a glow up overnight](https://skincare.allwomenstalk.com/heres-how-to-make-your-skin-glow-overnight/)
-- [achieve flawless looking skin](https://beauty.allwomenstalk.com/ways-to-make-your-skin-look-better-in-photographs/)
-- [little yummy masks](https://skincare.allwomenstalk.com/homemade-face-masks-for-acne-prone-skin/)
-- [donna briggs skin bleaching](https://skincare.allwomenstalk.com/are-you-making-these-mistakes-when-washing-your-face/)
-- [skin icing before and after](https://skincare.allwomenstalk.com/this-is-what-you-should-know-about-skin-icing/)
-- [does self tan cover stretch marks](https://skincare.allwomenstalk.com/how-to-hide-the-spider-veins-and-stretch-marks/)
 - [oily vs glowy skin](https://makeup.allwomenstalk.com/here-is-how-to-transform-your-oily-skin-into-the-dewy-glowy-type-of-skin-everyone-wants/)
 - [what helps with tanning](https://skincare.allwomenstalk.com/tanning-tips-how-to-get-sunkissed-skin-instead-of-a-sunburn/)
-- [7 Simple but Unbelievably Effective Homemade Acne ...](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
-- [How to Free Yourself from Breakouts Naturally ...](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
+- [does self tan cover stretch marks](https://skincare.allwomenstalk.com/how-to-hide-the-spider-veins-and-stretch-marks/)
+- [little yummy masks](https://skincare.allwomenstalk.com/homemade-face-masks-for-acne-prone-skin/)
+- [donna briggs skin bleaching](https://skincare.allwomenstalk.com/are-you-making-these-mistakes-when-washing-your-face/)
+- [breakout overnight](https://skincare.allwomenstalk.com/bedtime-tips-to-prevent-breaking-out/)
+- [skin icing before and after](https://skincare.allwomenstalk.com/this-is-what-you-should-know-about-skin-icing/)
+- [achieve flawless looking skin](https://beauty.allwomenstalk.com/ways-to-make-your-skin-look-better-in-photographs/)
+- [how to get a glow up overnight](https://skincare.allwomenstalk.com/heres-how-to-make-your-skin-glow-overnight/)
+- [7 Simple but Unbelievably Effective Homemade Acne Cleansers](https://beauty.allwomenstalk.com/simple-but-unbelievably-effective-homemade-acne-cleansers/)
+- [How to Free Yourself from Breakouts Naturally](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
 
 ## Site Information
 

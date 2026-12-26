@@ -1,12 +1,12 @@
 ---
-title: "7 Health Conditions That Cause Skin Problems ..."
-description: "Celiac Disease; HIV; Cancer; Kidney Failure; Liver Disease"
+title: "7 Health Conditions That Cause Skin Problems"
+description: "There are many health conditions that cause skin problems, and understanding how the two work together can help keep you comfortable and your skin…"
 url: "https://skincare.allwomenstalk.com/health-conditions-that-cause-skin-problems/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2014-05-04"
 ---
 
-# 7 Health Conditions That Cause Skin Problems ...
+# 7 Health Conditions That Cause Skin Problems
 
 There are many health conditions that cause skin problems, and understanding how the two work together can help keep you comfortable and your skin looking gorgeous. There’s no doubt that skin issues can get painful, itchy and unattractive, so knowing that you have a disease that can produce such issues is handy knowledge. Of course, it’s always a good idea to talk to your doctor before doing anything to your skin, but the following are some health conditions that cause skin problems. Knowing that can help you decide if a call to your doctor is worth it.
 
@@ -42,18 +42,18 @@ Do you have any of these conditions? Do they affect your skin? How do you cope?
 
 ## Related Posts
 
-- [reasons to go to a dermatologist](https://skincare.allwomenstalk.com/reasons-to-visit-your-dermatologist/)
 - [natural beauty tips for dry skin](https://beauty.allwomenstalk.com/incredible-beauty-tips-for-dry-skin/)
-- [unexpected places to check for skin cancer](https://skincare.allwomenstalk.com/weird-places-you-need-to-check-for-skin-cancer/)
+- [when is molluscum not contagious anymore](https://skincare.allwomenstalk.com/contagious-skincare-conditions-that-need-treatment-asap/)
 - [paris palette maximalist eyeshadow amber](https://skincare.allwomenstalk.com/tips-on-buying-and-applying-sunscreen/)
 - [i need to freshen up](https://skincare.allwomenstalk.com/ways-to-freshen-up-your-skin-when-you-dont-have-time-for-a-shower/)
-- [how to moisturize dry face overnight](https://skincare.allwomenstalk.com/ways-to-moisturize-your-skin-overnight/)
-- [moisturizers for women in 30s](https://skincare.allwomenstalk.com/skincare-tips-for-women-in-their-30s/)
 - [skin problems in summer](https://skincare.allwomenstalk.com/skin-problems-that-get-worse-during-summer/)
-- [when is molluscum not contagious anymore](https://skincare.allwomenstalk.com/contagious-skincare-conditions-that-need-treatment-asap/)
+- [unexpected places to check for skin cancer](https://skincare.allwomenstalk.com/weird-places-you-need-to-check-for-skin-cancer/)
+- [moisturizers for women in 30s](https://skincare.allwomenstalk.com/skincare-tips-for-women-in-their-30s/)
+- [how to moisturize dry face overnight](https://skincare.allwomenstalk.com/ways-to-moisturize-your-skin-overnight/)
 - [reasons for skin rashes](https://skincare.allwomenstalk.com/possible-causes-of-skin-rashes/)
-- [7 Diseases to Be Aware of Â€¦ ...](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
-- [7 Deadly Diseases to Be Aware of ...](https://allwomenstalk.com/7-deadly-diseases-to-be-aware-of/)
+- [reasons to go to a dermatologist](https://skincare.allwomenstalk.com/reasons-to-visit-your-dermatologist/)
+- [7 Diseases to Be Aware of Â€¦](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
+- [7 Deadly Diseases to Be Aware of](https://allwomenstalk.com/7-deadly-diseases-to-be-aware-of/)
 
 ## Site Information
 

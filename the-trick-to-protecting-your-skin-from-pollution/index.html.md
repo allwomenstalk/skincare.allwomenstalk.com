@@ -1,12 +1,12 @@
 ---
-title: "The Trick to Protecting Your Skin from Pollution ..."
-description: "Look for Products That Contain Niacinamide; Use Products That Are Full of Antioxidants; Make Sure Your Drink Plenty of Water Every Day"
+title: "The Trick to Protecting Your Skin from Pollution"
+description: "Pollution in the air can really do a number on your skin. It clogs pores and leaves the surface of your body anything but healthy."
 url: "https://skincare.allwomenstalk.com/the-trick-to-protecting-your-skin-from-pollution/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# The Trick to Protecting Your Skin from Pollution ...
+# The Trick to Protecting Your Skin from Pollution
 
 Pollution in the air can really do a number on your skin. It clogs pores and leaves the surface of your body anything but healthy. The good news is that you can take easy steps to protect your skin from the harmful effects of pollution, which include oxidation, breakouts and aging. If you want to be sure that the pollution where you live isn’t damaging your skin, you need to incorporate these things into your daily routine.
 
@@ -42,18 +42,18 @@ What do you do to protect your skin from pollution? Which of these will you be a
 
 ## Related Posts
 
-- [What is the Proper Way to Exfoliate Your Skin?](https://skincare.allwomenstalk.com/what-is-the-proper-way-to-exfoliate-your-skin/)
-- [Save Your Skin with This Info about UV Rays ...](https://skincare.allwomenstalk.com/save-your-skin-with-this-info-about-uv-rays/)
-- [10 Tricks to Treat Acne You've Probably Never Trie...](https://skincare.allwomenstalk.com/youve-never-tried-these-tricks-to-treat-acne/)
-- [Start the Year out Right with These Skincare Tips ...](https://skincare.allwomenstalk.com/start-the-year-out-right-with-these-skincare-tips/)
-- [Wonderful Skincare Hacks Your Reflection Will Than...](https://skincare.allwomenstalk.com/skincare-hacks-your-reflection-will-thank-you-for/)
-- [does cold weather make your skin peel](https://skincare.allwomenstalk.com/do-this-if-cold-weather-dries-out-your-skin/)
-- [7 Acne Myths That Aren't True ...](https://skincare.allwomenstalk.com/acne-myths-that-arent-true/)
-- [It's Easier than You Think to Prevent Cracked Wint...](https://skincare.allwomenstalk.com/its-easier-than-you-think-to-prevent-cracked-winter-skin/)
-- [glowing complexion meaning](https://skincare.allwomenstalk.com/how-to-brighten-your-complexion-and-create-glowing-skin/)
 - [is charcoal good for your skin](https://skincare.allwomenstalk.com/should-you-be-using-charcoal-on-your-skin/)
-- [A Few Tips to Get Your Skin in Tip-Top Shape ...](https://allwomenstalk.com/a-few-tips-to-get-your-skin-in-tip-top-shape/)
-- [Healthy You! - Protect Your Skin from Stress ...](https://allwomenstalk.com/protect-your-skin-from-stress/)
+- [glowing complexion meaning](https://skincare.allwomenstalk.com/how-to-brighten-your-complexion-and-create-glowing-skin/)
+- [It's Easier than You Think to Prevent Cracked Winter Skin](https://skincare.allwomenstalk.com/its-easier-than-you-think-to-prevent-cracked-winter-skin/)
+- [7 Acne Myths That Aren't True](https://skincare.allwomenstalk.com/acne-myths-that-arent-true/)
+- [does cold weather make your skin peel](https://skincare.allwomenstalk.com/do-this-if-cold-weather-dries-out-your-skin/)
+- [Wonderful Skincare Hacks Your Reflection Will Thank You for](https://skincare.allwomenstalk.com/skincare-hacks-your-reflection-will-thank-you-for/)
+- [Start the Year out Right with These Skincare Tips](https://skincare.allwomenstalk.com/start-the-year-out-right-with-these-skincare-tips/)
+- [10 Tricks to Treat Acne You've Probably Never Tried](https://skincare.allwomenstalk.com/youve-never-tried-these-tricks-to-treat-acne/)
+- [Save Your Skin with This Info about UV Rays](https://skincare.allwomenstalk.com/save-your-skin-with-this-info-about-uv-rays/)
+- [What is the Proper Way to Exfoliate Your Skin?](https://skincare.allwomenstalk.com/what-is-the-proper-way-to-exfoliate-your-skin/)
+- [A Few Tips to Get Your Skin in Tip-Top Shape](https://allwomenstalk.com/a-few-tips-to-get-your-skin-in-tip-top-shape/)
+- [Healthy You! - Protect Your Skin from Stress](https://allwomenstalk.com/protect-your-skin-from-stress/)
 
 ## Site Information
 

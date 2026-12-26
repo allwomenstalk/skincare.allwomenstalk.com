@@ -1,12 +1,12 @@
 ---
-title: "Let's Go Low-Tech with These Natural Ways to Care for Your Skin ..."
-description: "Warm Water Wash; Coconut Oil Doesn't Actually Smell like Coconuts, but...; Argan Oil is Pretty Fab, Too; Oatmeal Isn't Just for Breakfast"
+title: "Let's Go Low-Tech with These Natural Ways to Care for Your Skin"
+description: "Have you ever looked at the back of a bottle of moisturizer or cleanser and couldn't even guess how to pronounce some of the ingredients? Poly-what-what?"
 url: "https://skincare.allwomenstalk.com/lets-go-low-tech-with-these-natural-ways-to-care-for-your-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Let's Go Low\-Tech with These Natural Ways to Care for Your Skin ...
+# Let's Go Low\-Tech with These Natural Ways to Care for Your Skin
 
 Have you ever looked at the back of a bottle of moisturizer or cleanser and couldn't even guess how to pronounce some of the ingredients? Poly-what-what? Sodium Lauryl-who-now? Those unpronounceable chemicals can be harsh on your skin, so let's go low-tech with some natural ways to care for our delicate faces, shall we?
 
@@ -42,17 +42,17 @@ I'm still trying to figure out how to pronounce "phthalates" without slobbering 
 
 ## Related Posts
 
-- [Can't Catch a Break with Breakouts? Eat These Food...](https://food.allwomenstalk.com/cant-catch-a-break-with-breakouts-eat-these-foods-for-healthy-smooth-skin/)
-- [Look after Your Skin by Removing Your Makeup the R...](https://makeup.allwomenstalk.com/look-after-your-skin-by-removing-your-makeup-the-right-way/)
-- [These Are the Things That Stand between You and Yo...](https://skincare.allwomenstalk.com/these-are-the-things-that-stand-between-you-and-your-perfect-skin/)
-- [Prevent Breakouts with These Awesome Tips ...](https://skincare.allwomenstalk.com/prevent-breakouts-with-these-awesome-tips/)
-- [at home remedies for oily skin](https://skincare.allwomenstalk.com/home-remedies-to-make-oily-skin-look-healthy/)
-- [Soothe Your Skin with These Homemade Remedies for ...](https://skincare.allwomenstalk.com/soothe-your-skin-with-these-homemade-remedies-for-sunburn/)
+- [Can't Catch a Break with Breakouts? Eat These Foods for Healthy, Smooth Skin](https://food.allwomenstalk.com/cant-catch-a-break-with-breakouts-eat-these-foods-for-healthy-smooth-skin/)
+- [Look after Your Skin by Removing Your Makeup the Right Way](https://makeup.allwomenstalk.com/look-after-your-skin-by-removing-your-makeup-the-right-way/)
+- [These Are the Things That Stand between You and Your Perfect Skin](https://skincare.allwomenstalk.com/these-are-the-things-that-stand-between-you-and-your-perfect-skin/)
 - [stylo smoky sunshine](https://skincare.allwomenstalk.com/this-will-change-the-way-you-protect-yourself-from-the-suns-rays/)
-- [worst scars](https://skincare.allwomenstalk.com/this-is-how-people-get-rid-of-the-worst-scars/)
-- [Here Are the Best Tutorials to Help You Nail Your ...](https://skincare.allwomenstalk.com/here-are-the-best-tutorials-to-help-you-nail-your-skincare-routine/)
+- [Here Are the Best Tutorials to Help You Nail Your Skincare Routine](https://skincare.allwomenstalk.com/here-are-the-best-tutorials-to-help-you-nail-your-skincare-routine/)
 - [silky skin ph](https://skincare.allwomenstalk.com/want-perfect-skin-with-these-silky-skin-tips-youll-toss-your-foundation-for-good/)
-- [10 New Ways to Achieve Healthy Looking Skin ...](https://skincare.allwomenstalk.com/new-ways-to-achieve-healthy-looking-skin/)
+- [Soothe Your Skin with These Homemade Remedies for Sunburn](https://skincare.allwomenstalk.com/soothe-your-skin-with-these-homemade-remedies-for-sunburn/)
+- [at home remedies for oily skin](https://skincare.allwomenstalk.com/home-remedies-to-make-oily-skin-look-healthy/)
+- [Prevent Breakouts with These Awesome Tips](https://skincare.allwomenstalk.com/prevent-breakouts-with-these-awesome-tips/)
+- [worst scars](https://skincare.allwomenstalk.com/this-is-how-people-get-rid-of-the-worst-scars/)
+- [10 New Ways to Achieve Healthy Looking Skin](https://skincare.allwomenstalk.com/new-ways-to-achieve-healthy-looking-skin/)
 - [Natural Winter Skin Care](https://allwomenstalk.com/natural-winter-skin-care-2/)
 
 ## Site Information

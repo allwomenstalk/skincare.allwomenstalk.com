@@ -1,12 +1,12 @@
 ---
-title: "Quick Fixes for Your Self-Tanning Disasters ..."
-description: "Scrub It; Mix It; Bleach It; Disguise It"
+title: "Quick Fixes for Your Self-Tanning Disasters"
+description: "Hey, listen, we’ve all been there, no judgments here!"
 url: "https://skincare.allwomenstalk.com/quick-fixes-for-your-self-tanning-disasters/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# Quick Fixes for Your Self\-Tanning Disasters ...
+# Quick Fixes for Your Self\-Tanning Disasters
 
 Hey, listen, we’ve all been there, no judgments here! I’m talking about those few months leading up to summer where you want to start showing some skin but still have that pale winter skin tone or a summer where there’s no sun and you still want a bronzed glow. The only thing to do is opt for the self-tan, but as we all know far too well, mastering the art of self-tanning can be much, much harder than it seems! There isn’t one girl out there who hasn’t had to struggle through it at some point in her life! Don’t worry though, here are some **quick fixes for self-tanning disasters**!
 
@@ -28,18 +28,18 @@ If the problem is that the tan has come out streaky, then you should try to fill
 
 ## Related Posts
 
-- [5 Simple Ways to Fight Sensitive Skin That is Pron...](https://skincare.allwomenstalk.com/simple-ways-to-fight-sensitive-skin-that-is-prone-to-redness/)
-- [The 10 Step Korean Skincare Routine ...](https://skincare.allwomenstalk.com/the-step-korean-skincare-routine/)
-- [13 Summer Shaving Hacks to Prevent Rashes and Bump...](https://skincare.allwomenstalk.com/summer-shaving-hacks-to-prevent-rashes-and-bumps/)
+- [This is How to Be Kind to Your Skin in Summer](https://skincare.allwomenstalk.com/this-is-how-to-be-kind-to-your-skin-in-summer/)
+- [5 Simple Ways to Fight Sensitive Skin That is Prone to Redness](https://skincare.allwomenstalk.com/simple-ways-to-fight-sensitive-skin-that-is-prone-to-redness/)
+- [Stop Putting on Foundation to Cover Your Sunburn](https://skincare.allwomenstalk.com/stop-putting-on-foundation-to-cover-your-sunburn/)
+- [13 Summer Shaving Hacks to Prevent Rashes and Bumps](https://skincare.allwomenstalk.com/summer-shaving-hacks-to-prevent-rashes-and-bumps/)
+- [Video Guide for an Amazing Night Time Skin Care Routine](https://skincare.allwomenstalk.com/video-guide-for-an-amazing-night-time-skin-care-routine/)
+- [How to Keep Your Hands Looking Young](https://skincare.allwomenstalk.com/how-to-keep-your-hands-looking-young/)
 - [advice for acne](https://skincare.allwomenstalk.com/of-the-best-tips-for-dealing-with-acne/)
-- [9 Tricks from Dermatologists to Look Younger ...](https://skincare.allwomenstalk.com/tricks-from-dermatologists-to-look-younger/)
-- [5 Facial Exercises That Can Take Years off Your Fa...](https://beauty.allwomenstalk.com/facial-exercises-that-can-take-years-off-your-face/)
-- [How to Keep Your Hands Looking Young ...](https://skincare.allwomenstalk.com/how-to-keep-your-hands-looking-young/)
-- [This is How to Be Kind to Your Skin in Summer ...](https://skincare.allwomenstalk.com/this-is-how-to-be-kind-to-your-skin-in-summer/)
-- [Stop Putting on Foundation to Cover Your Sunburn ....](https://skincare.allwomenstalk.com/stop-putting-on-foundation-to-cover-your-sunburn/)
-- [Video Guide for an Amazing Night Time Skin Care Ro...](https://skincare.allwomenstalk.com/video-guide-for-an-amazing-night-time-skin-care-routine/)
-- [Self Tanner Basics: Prep ...](https://allwomenstalk.com/self-tanner-basics-prep/)
-- [How to Salvage Your Summer Skin ...](https://allwomenstalk.com/how-to-salvage-your-summer-skin/)
+- [The 10 Step Korean Skincare Routine](https://skincare.allwomenstalk.com/the-step-korean-skincare-routine/)
+- [5 Facial Exercises That Can Take Years off Your Face](https://beauty.allwomenstalk.com/facial-exercises-that-can-take-years-off-your-face/)
+- [9 Tricks from Dermatologists to Look Younger](https://skincare.allwomenstalk.com/tricks-from-dermatologists-to-look-younger/)
+- [Self Tanner Basics: Prep](https://allwomenstalk.com/self-tanner-basics-prep/)
+- [How to Salvage Your Summer Skin](https://allwomenstalk.com/how-to-salvage-your-summer-skin/)
 
 ## Site Information
 

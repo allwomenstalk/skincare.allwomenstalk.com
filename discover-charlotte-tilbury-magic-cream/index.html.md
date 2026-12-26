@@ -1,12 +1,12 @@
 ---
-title: "Ever Wondered How to Instantly Refresh Your Skin? Charlotte Tilbury Has the Answer..."
-description: "The Secret Behind Glow: From Backstage to Your Shelf; Magic Cream: A Pot of Gold for Your Skin; How It Transforms Your Makeup Game"
+title: "Ever Wondered How to Instantly Refresh Your Skin? Charlotte Tilbury Has the Answer"
+description: "The Secret Behind Glow: From Backstage to Your Shelf Picture this: you're frantically getting ready for a big night out, surrounded by a sea of makeup…"
 url: "https://skincare.allwomenstalk.com/discover-charlotte-tilbury-magic-cream/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2025-03-20"
 ---
 
-# Ever Wondered How to Instantly Refresh Your Skin? Charlotte Tilbury Has the Answer...
+# Ever Wondered How to Instantly Refresh Your Skin? Charlotte Tilbury Has the Answer
 
 ## The Secret Behind Glow: From Backstage to Your Shelf
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Easy and Effective Ways to Treat Scrapes on Your Skin ..."
-description: "Stop Bleeding; Clean It; Avoid over the Counter Cleaners; Apply Antibiotic Cream; Cover It up"
+title: "7 Easy and Effective Ways to Treat Scrapes on Your Skin"
+description: "There are many ways to treat a scrape, some better than others, so it pays to understand how to best care for this type of injury."
 url: "https://skincare.allwomenstalk.com/easy-and-effective-ways-to-treat-scrapes-on-your-skin/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Easy and Effective Ways to Treat Scrapes on Your Skin ...
+# 7 Easy and Effective Ways to Treat Scrapes on Your Skin
 
 There are many ways to treat a scrape, some better than others, so it pays to understand how to best care for this type of injury. Your skin is your body’s biggest organ so you definitely want to make sure it stays healthy and glowing your whole life through. Abrasions are an inevitable occurrence and chances are you’ll get your fair share as you go through life. But proper care afterward can help minimize scarring and leave you with gorgeous skin regardless. Here are some of the best ways to treat a scrape. I hope they help you next time you get hurt.
 
@@ -44,18 +44,18 @@ Did you learn anything new about first aid?
 
 ## Related Posts
 
+- [How Damaged is Your Skin?](https://skincare.allwomenstalk.com/how-damaged-is-your-skin/)
+- [7 Simple Ways to Protect Your Skin during and after a Workout](https://skincare.allwomenstalk.com/simple-ways-to-protect-your-skin-during-and-after-a-workout/)
+- [7 Eczema Triggers Lurking in Your House](https://skincare.allwomenstalk.com/eczema-triggers-lurking-in-your-house/)
+- [Healthy Habits That Will Transform Your Complexion](https://skincare.allwomenstalk.com/ways-to-transform-your-complexion/)
 - [signs that you have sensitive skin](https://skincare.allwomenstalk.com/important-things-to-know-if-you-have-sensitive-skin/)
-- [How Damaged is Your Skin? ...](https://skincare.allwomenstalk.com/how-damaged-is-your-skin/)
-- [7 Skincare Conditions That Affect Your Feet ...](https://skincare.allwomenstalk.com/skincare-conditions-that-affect-your-feet/)
-- [does junk food cause acne](https://skincare.allwomenstalk.com/things-that-definitely-dont-cause-acne/)
-- [What's Your Skin Telling You about Your Health? .....](https://skincare.allwomenstalk.com/things-your-skin-says-about-your-health/)
-- [Healthy Habits That Will Transform Your Complexion...](https://skincare.allwomenstalk.com/ways-to-transform-your-complexion/)
-- [7 Simple Ways to Protect Your Skin during and afte...](https://skincare.allwomenstalk.com/simple-ways-to-protect-your-skin-during-and-after-a-workout/)
-- [7 Eczema Triggers Lurking in Your House ...](https://skincare.allwomenstalk.com/eczema-triggers-lurking-in-your-house/)
 - [clean as teen skin](https://teen.allwomenstalk.com/tips-for-teens-keeping-clean-skin/)
-- [7 Unexpected Ways to Get Rid of Chicken Pox Scars ...](https://skincare.allwomenstalk.com/unexpected-ways-to-get-rid-of-chicken-pox-scars/)
-- [7 Ways to Soothe Skin Irritations ...](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
-- [7 Easy Tips for Better Looking Skin ...](https://skincare.allwomenstalk.com/easy-tips-for-better-looking-skin/)
+- [7 Unexpected Ways to Get Rid of Chicken Pox Scars](https://skincare.allwomenstalk.com/unexpected-ways-to-get-rid-of-chicken-pox-scars/)
+- [What's Your Skin Telling You about Your Health?](https://skincare.allwomenstalk.com/things-your-skin-says-about-your-health/)
+- [does junk food cause acne](https://skincare.allwomenstalk.com/things-that-definitely-dont-cause-acne/)
+- [7 Skincare Conditions That Affect Your Feet](https://skincare.allwomenstalk.com/skincare-conditions-that-affect-your-feet/)
+- [7 Ways to Soothe Skin Irritations](https://allwomenstalk.com/7-ways-to-soothe-skin-irritations/)
+- [7 Easy Tips for Better Looking Skin](https://skincare.allwomenstalk.com/easy-tips-for-better-looking-skin/)
 
 ## Site Information
 

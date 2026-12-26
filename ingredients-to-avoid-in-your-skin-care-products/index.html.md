@@ -24,7 +24,7 @@ If you’re living a vegetarian or vegan lifestyle, then you’ll want to avoid 
 
 ## 4. Petrochemicals
 
-OK, bear with me here, because this is going to get a little counter-intuitive. Petrochemicals are oil-based chemicals, which makes them a natural for including in lip gloss and moisturizer, right? Wrong. These products actually interfere with your body���s own moisture system, and, in combination with sun, can actually cause skin chapping and dehydration. So why would petrochemicals be found in lip gloss and lip balm? So you’ll keep applying it… and use it up faster… then buy more… see?
+OK, bear with me here, because this is going to get a little counter-intuitive. Petrochemicals are oil-based chemicals, which makes them a natural for including in lip gloss and moisturizer, right? Wrong. These products actually interfere with your body’s own moisture system, and, in combination with sun, can actually cause skin chapping and dehydration. So why would petrochemicals be found in lip gloss and lip balm? So you’ll keep applying it… and use it up faster… then buy more… see?
 
 ## 5. Phthalates
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Soothe a Sunburn ..."
-description: "Aloe Vera; Cool Water; Green Tea; Hydrocortisone Cream; Cucumbers"
+title: "7 Things to Soothe a Sunburn"
+description: "Things to soothe a sunburn are great to have on hand, especially now that summer is fully upon us."
 url: "https://skincare.allwomenstalk.com/things-to-soothe-a-sunburn/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Soothe a Sunburn ...
+# 7 Things to Soothe a Sunburn
 
 Things to soothe a sunburn are great to have on hand, especially now that summer is fully upon us. Getting a little (or a lot) red during warm weather months is something that we all have to worry about from time to time. While it’s never a good idea to go outside without sunscreen at all anytime, there are probably instances when you let it slide. Just to be clear, that does increase your risk of skin cancer if you do it all the time. In the meantime, stock up on these things to soothe a sunburn so you’re comfortable the next time it happens.
 
@@ -42,18 +42,18 @@ How do you treat a sunburn? I try to always wear sunscreen so I don’t get one,
 
 ## Related Posts
 
-- [7 Tips for Supplementing with Enzymes ...](https://health.allwomenstalk.com/tips-for-supplementing-with-enzymes/)
-- [9 Wonderful Ways to Fight Foot Odor in Hot Weather...](https://health.allwomenstalk.com/wonderful-ways-to-fight-foot-odor-in-hot-weather/)
-- [7 Ways to Combat Swelling in Pregnancy ...](https://parenting.allwomenstalk.com/ways-to-combat-swelling-in-pregnancy/)
-- [7 Steps to Getting Rid of Poison Ivy ...](https://gardening.allwomenstalk.com/steps-to-getting-rid-of-poison-ivy/)
-- [How to Get Relief from Plantar Fasciitis ...](https://health.allwomenstalk.com/effective-remedies-for-plantar-fasciitis/)
-- [7 Ways to Relieve Bunions ...](https://shoes.allwomenstalk.com/ways-to-relieve-bunions/)
-- [9 Holistic Ways to Combat Seasonal Allergies ...](https://health.allwomenstalk.com/holistic-ways-to-combat-seasonal-allergies/)
-- [7 Ways to Cleanse Your System ...](https://health.allwomenstalk.com/ways-to-cleanse-your-system/)
-- [Bath Remedies That You Should Indulge in Today ...](https://health.allwomenstalk.com/amazing-bath-remedies-to-indulge-in/)
-- [How an Apple a Day Really Does Keep the Doctor Awa...](https://health.allwomenstalk.com/ways-to-use-apples-to-enhance-your-health/)
-- [7 Ways to Repair Sun Damage ...](https://skincare.allwomenstalk.com/ways-to-repair-sun-damage/)
-- [7 Foods to Protect from Sun Damage ...](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
+- [7 Tips for Supplementing with Enzymes](https://health.allwomenstalk.com/tips-for-supplementing-with-enzymes/)
+- [9 Wonderful Ways to Fight Foot Odor in Hot Weather](https://health.allwomenstalk.com/wonderful-ways-to-fight-foot-odor-in-hot-weather/)
+- [7 Steps to Getting Rid of Poison Ivy](https://gardening.allwomenstalk.com/steps-to-getting-rid-of-poison-ivy/)
+- [9 Holistic Ways to Combat Seasonal Allergies](https://health.allwomenstalk.com/holistic-ways-to-combat-seasonal-allergies/)
+- [How an Apple a Day Really Does Keep the Doctor Away](https://health.allwomenstalk.com/ways-to-use-apples-to-enhance-your-health/)
+- [How to Get Relief from Plantar Fasciitis](https://health.allwomenstalk.com/effective-remedies-for-plantar-fasciitis/)
+- [Bath Remedies That You Should Indulge in Today](https://health.allwomenstalk.com/amazing-bath-remedies-to-indulge-in/)
+- [7 Ways to Cleanse Your System](https://health.allwomenstalk.com/ways-to-cleanse-your-system/)
+- [7 Ways to Relieve Bunions](https://shoes.allwomenstalk.com/ways-to-relieve-bunions/)
+- [7 Ways to Combat Swelling in Pregnancy](https://parenting.allwomenstalk.com/ways-to-combat-swelling-in-pregnancy/)
+- [7 Ways to Repair Sun Damage](https://skincare.allwomenstalk.com/ways-to-repair-sun-damage/)
+- [7 Foods to Protect from Sun Damage](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Contagious Skincare Conditions That Need Treatment ASAP ..."
-description: "Impetigo; MRSA; Scabies; Ringworm; Athlete’s Foot"
+title: "7 Contagious Skincare Conditions That Need Treatment ASAP"
+description: "There are plenty of contagious skincare conditions and treating them can make you infinitely more comfortable and can cut down on the ick factor at the…"
 url: "https://skincare.allwomenstalk.com/contagious-skincare-conditions-that-need-treatment-asap/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Contagious Skincare Conditions That Need Treatment ASAP ...
+# 7 Contagious Skincare Conditions That Need Treatment ASAP
 
 There are plenty of contagious skincare conditions and treating them can make you infinitely more comfortable and can cut down on the ick factor at the same time. If you come down with one of these contagious skincare conditions, it’s also important to have them checked out by a doctor so you don’t spread them to other people. Your skin is never something you should leave untreated – no matter what condition you have, talk to your dermatologist ASAP.
 
@@ -42,18 +42,18 @@ Have you ever had one of these conditions? How did you treat it?
 
 ## Related Posts
 
+- [paris palette maximalist eyeshadow amber](https://skincare.allwomenstalk.com/tips-on-buying-and-applying-sunscreen/)
+- [i need to freshen up](https://skincare.allwomenstalk.com/ways-to-freshen-up-your-skin-when-you-dont-have-time-for-a-shower/)
+- [skin problems in summer](https://skincare.allwomenstalk.com/skin-problems-that-get-worse-during-summer/)
 - [unexpected places to check for skin cancer](https://skincare.allwomenstalk.com/weird-places-you-need-to-check-for-skin-cancer/)
+- [moisturizers for women in 30s](https://skincare.allwomenstalk.com/skincare-tips-for-women-in-their-30s/)
+- [how to moisturize dry face overnight](https://skincare.allwomenstalk.com/ways-to-moisturize-your-skin-overnight/)
 - [reasons for skin rashes](https://skincare.allwomenstalk.com/possible-causes-of-skin-rashes/)
 - [reasons to go to a dermatologist](https://skincare.allwomenstalk.com/reasons-to-visit-your-dermatologist/)
-- [i need to freshen up](https://skincare.allwomenstalk.com/ways-to-freshen-up-your-skin-when-you-dont-have-time-for-a-shower/)
-- [This is How Girls with Gorge Skin do Their Home Fa...](https://skincare.allwomenstalk.com/essential-tips-for-getting-the-most-out-of-a-home-facial/)
-- [paris palette maximalist eyeshadow amber](https://skincare.allwomenstalk.com/tips-on-buying-and-applying-sunscreen/)
-- [moisturizers for women in 30s](https://skincare.allwomenstalk.com/skincare-tips-for-women-in-their-30s/)
-- [skin problems in summer](https://skincare.allwomenstalk.com/skin-problems-that-get-worse-during-summer/)
-- [how to moisturize dry face overnight](https://skincare.allwomenstalk.com/ways-to-moisturize-your-skin-overnight/)
+- [This is How Girls with Gorge Skin do Their Home Facials](https://skincare.allwomenstalk.com/essential-tips-for-getting-the-most-out-of-a-home-facial/)
 - [dermalmd blemish serum](https://skincare.allwomenstalk.com/facts-about-whiteheads-that-will-help-you-treat-them/)
-- [7 Bad Habits That Affect Your Skin ...](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
-- [7 Signs That Your Skin Needs More Care ...](https://allwomenstalk.com/7-signs-that-your-skin-needs-more-care/)
+- [7 Bad Habits That Affect Your Skin](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
+- [7 Signs That Your Skin Needs More Care](https://allwomenstalk.com/7-signs-that-your-skin-needs-more-care/)
 
 ## Site Information
 

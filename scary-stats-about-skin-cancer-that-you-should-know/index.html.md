@@ -1,12 +1,12 @@
 ---
-title: "7 Scary Stats about Skin Cancer That You Should Know ..."
-description: "New Cases; Deadly Melanoma; Commonality; Death; Tanning Beds"
+title: "7 Scary Stats about Skin Cancer That You Should Know"
+description: "There are unlimited numbers of stats about skin cancer, but some of them are much more sobering than others."
 url: "https://skincare.allwomenstalk.com/scary-stats-about-skin-cancer-that-you-should-know/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Scary Stats about Skin Cancer That You Should Know ...
+# 7 Scary Stats about Skin Cancer That You Should Know
 
 There are unlimited numbers of stats about skin cancer, but some of them are much more sobering than others. One of the best tools you have against skin cancer is knowledge. Once you understand the condition, what causes it and how to prevent it, you have all the power. That being said, stats about skin cancer are a great way to learn more about the issue and build your knowledge base so you’re ready for anything.
 
@@ -42,18 +42,18 @@ There, I’m getting off my soapbox now. The point is that skin cancer is a very
 
 ## Related Posts
 
-- [7 Food and Drug Interactions to Be Aware of ...](https://health.allwomenstalk.com/food-and-drug-interactions-to-be-aware-of/)
-- [7 Things You Need to Know about Self-Breast Exams ...](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
-- [Every Woman Should Be Aware of These Heart Attack ...](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
-- [Debunking Common Misconceptions about Obsessive-Co...](https://health.allwomenstalk.com/misconceptions-about-obsessive-compulsive-disorder/)
-- [7 Things You Need to Know about ALS ...](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
-- [7 Things You Should Know before Going Vegan ...](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
-- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
-- [The Most Important Facts You Should Know about Ath...](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Food and Drug Interactions to Be Aware of](https://health.allwomenstalk.com/food-and-drug-interactions-to-be-aware-of/)
+- [Debunking Common Misconceptions about Obsessive-Compulsive Disorder](https://health.allwomenstalk.com/misconceptions-about-obsessive-compulsive-disorder/)
 - [things urine can tell about health](https://health.allwomenstalk.com/things-your-urine-can-tell-you-about-your-health/)
+- [7 Things You Need to Know about ALS](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
+- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
+- [7 Things You Should Know before Going Vegan](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
 - [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
-- [7 Things You Didn't Know about Sunscreen ...](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
-- [7 Younger-Looking Skin Tips You Should Know ...](https://skincare.allwomenstalk.com/younger-looking-skin-tips-you-should-know/)
+- [The Most Important Facts You Should Know about Athlete's Foot](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Need to Know about Self-Breast Exams](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [Every Woman Should Be Aware of These Heart Attack Symptoms](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
+- [7 Things You Didn't Know about Sunscreen](https://skincare.allwomenstalk.com/things-you-didnt-know-about-sunscreen/)
+- [7 Younger-Looking Skin Tips You Should Know](https://skincare.allwomenstalk.com/younger-looking-skin-tips-you-should-know/)
 
 ## Site Information
 

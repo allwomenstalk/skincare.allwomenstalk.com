@@ -1,12 +1,12 @@
 ---
-title: "6 Unusual but Natural Ways to Soothe Your Sunburn ..."
-description: "Castor Oil; Lavender Oil; Strawberries; Cucumber; Green Tea"
+title: "6 Unusual but Natural Ways to Soothe Your Sunburn"
+description: "It’s crazy mad when the British Met Office issues a heatwave warning and has us all looking for ways to soothe sunburn."
 url: "https://skincare.allwomenstalk.com/unusual-but-natural-ways-to-soothe-your-sunburn/"
 category: "skincare"
-last_updated: "2026-12-20"
+last_updated: "2023-07-13"
 ---
 
-# 6 Unusual but Natural Ways to Soothe Your Sunburn ...
+# 6 Unusual but Natural Ways to Soothe Your Sunburn
 
 It’s crazy mad when the British Met Office issues a heatwave warning and has us all looking for ways to soothe sunburn. If you are anything like me right now, then you will be suffering from your fair share of sunburn! The heatwave is getting to us all, some more than others, so much so that you might be considering turning to natural remedies to see if the old-fashioned alternatives might be able to provide you with a little more relief than you are getting from that old bottle of after sun! Some of these work better than others, but they are all rooted in successful healing. Here are six unusual but **natural ways to help soothe your sunburn**!
 
@@ -36,18 +36,18 @@ When you need something more drastic and full on, then jump into a nice cold bat
 
 ## Related Posts
 
-- [6 Natural Ways to Whiten Teeth ...](https://beauty.allwomenstalk.com/natural-ways-to-whiten-teeth/)
-- [11 Easy Ways to Protect Yourself from Getting a Ur...](https://health.allwomenstalk.com/easy-ways-to-protect-yourself-from-getting-a-urinary-tract-infection/)
+- [Ways to Avoid a Yeast Infection](https://health.allwomenstalk.com/ways-to-avoid-a-yeast-infection/)
+- [Here's How to Make Your Period Suck Less](https://health.allwomenstalk.com/heres-how-to-make-your-period-suck-less/)
 - [what is good for bad breath](https://diy.allwomenstalk.com/video-guide-on-how-to-cure-bad-breath/)
+- [6 Natural Ways to Whiten Teeth](https://beauty.allwomenstalk.com/natural-ways-to-whiten-teeth/)
+- [8 Helpful Hacks for Menstrual Cup Users](https://health.allwomenstalk.com/helpful-hacks-for-menstrual-cup-users/)
 - [dark circles potato remedy](https://beauty.allwomenstalk.com/the-best-natural-remedies-that-will-help-you-get-rid-of-those-ugly-dark-circles/)
-- [Simple Pressure Point Techniques to Relieve Pain ....](https://health.allwomenstalk.com/simple-pressure-point-techniques-to-relieve-pain/)
-- [8 Helpful Hacks for Menstrual Cup Users ...](https://health.allwomenstalk.com/helpful-hacks-for-menstrual-cup-users/)
+- [Simple Pressure Point Techniques to Relieve Pain](https://health.allwomenstalk.com/simple-pressure-point-techniques-to-relieve-pain/)
+- [9 Practical Ways to Drink More Water](https://health.allwomenstalk.com/practical-ways-to-drink-more-water/)
 - [herbs for hangovers](https://health.allwomenstalk.com/herbs-to-cure-hangovers-naturally/)
-- [Ways to Avoid a Yeast Infection ...](https://health.allwomenstalk.com/ways-to-avoid-a-yeast-infection/)
-- [9 Practical Ways to Drink More Water ...](https://health.allwomenstalk.com/practical-ways-to-drink-more-water/)
-- [Here's How to Make Your Period Suck Less ...](https://health.allwomenstalk.com/heres-how-to-make-your-period-suck-less/)
-- [7 Ways to Treat a Sunburn ...](https://skincare.allwomenstalk.com/ways-to-treat-a-sunburn/)
-- [7 Ways to Repair Sun Damage ...](https://skincare.allwomenstalk.com/ways-to-repair-sun-damage/)
+- [11 Easy Ways to Protect Yourself from Getting a Urinary Tract Infection](https://health.allwomenstalk.com/easy-ways-to-protect-yourself-from-getting-a-urinary-tract-infection/)
+- [7 Ways to Treat a Sunburn](https://skincare.allwomenstalk.com/ways-to-treat-a-sunburn/)
+- [7 Ways to Repair Sun Damage](https://skincare.allwomenstalk.com/ways-to-repair-sun-damage/)
 
 ## Site Information
 
